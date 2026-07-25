@@ -1,0 +1,24 @@
+{
+  "T_values": [
+    8.0,
+    16.0,
+    32.0,
+    64.0
+  ],
+  "config": {
+    "adapt_every_time": 1.0,
+    "burn_in_time": 100.0,
+    "dim": 16,
+    "dt": 0.01,
+    "iat_coords": 8,
+    "max_eig": null,
+    "min_eig": null,
+    "normalize_trace": false,
+    "projections": 4,
+    "ridge": 0.0,
+    "seed": 1234,
+    "shrinkage": 0.0,
+    "total_time": 400.0
+  },
+  "replicates": 3
+}

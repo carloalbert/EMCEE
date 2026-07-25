@@ -8,4 +8,8 @@ tmp/
 scratch/
 outputs/**/raw_traces/
 outputs/**/checkpoints/
+outputs/adaptive_ou/runs/**/min_eigenvalue_trace.csv
+outputs/archive/
 reference/rendered/
+__pycache__/
+*.pyc
