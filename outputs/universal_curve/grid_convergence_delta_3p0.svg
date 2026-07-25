@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='920' height='620' viewBox='0 0 920 620'>
+<rect width='100%' height='100%' fill='white'/>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.axis{stroke:#222;stroke-width:1.4}.grid{stroke:#ddd;stroke-width:1}.curve{fill:none;stroke-width:2.7}</style>
+<line class='grid' x1='92.0' y1='54.0' x2='888.0' y2='54.0'/><text x='82.0' y='59.0' text-anchor='end' font-size='13'>1.102</text>
+<line class='grid' x1='92.0' y1='152.0' x2='888.0' y2='152.0'/><text x='82.0' y='157.0' text-anchor='end' font-size='13'>1.101</text>
+<line class='grid' x1='92.0' y1='250.0' x2='888.0' y2='250.0'/><text x='82.0' y='255.0' text-anchor='end' font-size='13'>1.101</text>
+<line class='grid' x1='92.0' y1='348.0' x2='888.0' y2='348.0'/><text x='82.0' y='353.0' text-anchor='end' font-size='13'>1.1</text>
+<line class='grid' x1='92.0' y1='446.0' x2='888.0' y2='446.0'/><text x='82.0' y='451.0' text-anchor='end' font-size='13'>1.1</text>
+<line class='grid' x1='92.0' y1='544.0' x2='888.0' y2='544.0'/><text x='82.0' y='549.0' text-anchor='end' font-size='13'>1.099</text>
+<line class='grid' x1='92.0' y1='54.0' x2='92.0' y2='544.0'/><text x='92.0' y='568.0' text-anchor='middle' font-size='13'>48.0</text>
+<line class='grid' x1='251.2' y1='54.0' x2='251.2' y2='544.0'/><text x='251.2' y='568.0' text-anchor='middle' font-size='13'>140.8</text>
+<line class='grid' x1='410.4' y1='54.0' x2='410.4' y2='544.0'/><text x='410.4' y='568.0' text-anchor='middle' font-size='13'>233.6</text>
+<line class='grid' x1='569.6' y1='54.0' x2='569.6' y2='544.0'/><text x='569.6' y='568.0' text-anchor='middle' font-size='13'>326.4</text>
+<line class='grid' x1='728.8' y1='54.0' x2='728.8' y2='544.0'/><text x='728.8' y='568.0' text-anchor='middle' font-size='13'>419.2</text>
+<line class='grid' x1='888.0' y1='54.0' x2='888.0' y2='544.0'/><text x='888.0' y='568.0' text-anchor='middle' font-size='13'>512.0</text>
+<line class='axis' x1='92.0' y1='544.0' x2='888.0' y2='544.0'/><line class='axis' x1='92.0' y1='54.0' x2='92.0' y2='544.0'/>
+<polyline class='curve' stroke='#1f4e79' points='92.0,54.0 133.17241379310343,236.6903458163058 174.3448275862069,326.9519084212643 215.51724137931035,380.76683451920246 339.0344827586207,461.0128087290029 448.82758620689657,494.28109109645465 668.4137931034483,527.451430246492 888.0,544.0'/>
+<line x1='675' y1='54.0' x2='705' y2='54.0' stroke='#1f4e79' stroke-width='3'/><text x='715' y='59.0' font-size='14'>Theta</text>
+<text x='460.0' y='28' text-anchor='middle' font-size='20' font-weight='bold'>Grid convergence, delta=3.0</text>
+<text x='460.0' y='602' text-anchor='middle' font-size='16'>quadrature grid size</text>
+<text transform='translate(24 310.0) rotate(-90)' text-anchor='middle' font-size='16'>Theta(q)</text></svg>

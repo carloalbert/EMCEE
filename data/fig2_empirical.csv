@@ -1,0 +1,14 @@
+# Replace empty cells with the authors' raw Fig. 2 values.
+# Do not enter unverified values digitized from the PDF.
+delta_draft,tau_DE_over_d,tau_SM_over_d32,se_DE,se_SM
+0.03,,,,
+0.05,,,,
+0.1,,,,
+0.2,,,,
+0.3,,,,
+0.5,,,,
+1.0,,,,
+2.0,,,,
+5.0,,,,
+10.0,,,,
+50.0,,,,

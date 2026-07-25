@@ -1,0 +1,11 @@
+Dimensionless operator: Hhat = H/gamma^2
+Theta(q) = <1,Hhat^-1 1> (one-sided dimensionless IAT)
+Manuscript convention: tau = 1 + 2 sum_{lag>=1} R(lag)
+DE: z=ell/sqrt(2d), acceptance=2Phi(-ell/2)
+ell=2.38
+a_DE=0.23404639204621752
+tau_DE/d factor=3.0172001913589703
+stretch_a=2.0
+tau_SM/d^(3/2) semi-analytic factor=1.7268638196596995
+fitted DE vertical factor=NaN
+fitted SM vertical factor=NaN

@@ -1,0 +1,11 @@
+.DS_Store
+Rplots.pdf
+*.jl.cov
+*.jl.*.cov
+Manifest.toml
+work/
+tmp/
+scratch/
+outputs/**/raw_traces/
+outputs/**/checkpoints/
+reference/rendered/
