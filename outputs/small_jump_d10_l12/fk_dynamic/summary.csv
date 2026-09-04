@@ -1,0 +1,2 @@
+delta_draft,d,L,n_centered,rectangularity,npaths,eig_dt,fk_dt,eigen_speed,tmax,theta_dynamic,theta_dynamic_se,theta_dynamic_median,theta_static_mean,theta_static_median,mean_final_acf,mean_mala_acceptance,mean_initial_lambda_min,mean_path_lambda_min,mean_path_trace,target_mean_trace
+0.2,10,12,11,1,512,0.001,0.01,1.0,30.0,2.327283053657134,0.02188376063885121,2.238930957585778,5.863401792756228,2.941847913634972,0.0030950853915892207,0.9706466796874988,0.014929678419708343,0.016382274140074482,0.9153485184739044,0.9166666666666666

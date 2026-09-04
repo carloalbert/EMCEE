@@ -1,0 +1,4 @@
+model_comparison=direct discrete DE vs reversible finite-d dynamic spectral FK closure
+acf_normalization=unit at lag zero; pre-normalization variance ratio is reported
+clock_mapping=t_FK=gamma^2*sweeps_DE
+iat_convention=one-sided trapezoidal continuum-style integral

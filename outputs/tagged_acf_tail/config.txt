@@ -1,0 +1,9 @@
+observable=mean of exact-mean-zero individual-walker ACFs
+acf_normalization=each supplied aggregate divided by its lag-zero value
+clock_free_time=lag/linearly_interpolated_half_decay_lag
+noise=1.4826*MAD over the final half of supplied lags
+local_exponent=log-log OLS over multiplicative lag window [t/1.25,1.25t]
+fit_weighting=approximately uniform in log lag
+fit_residual=RMSE in log ACF
+common_test_window=scaled lag 5 to 8
+resolved_test_window=scaled lag 6 to 12

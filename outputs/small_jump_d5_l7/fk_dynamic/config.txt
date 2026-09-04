@@ -1,0 +1,11 @@
+model=reversible finite-d Wishart eigenvalue diffusion + dynamic FK weights
+d=5
+deltas=0.4
+npaths=512
+eig_dt=0.001
+fk_dt=0.01
+eigen_speed=1.0
+tmax_factor=6.0
+tmax_min=20.0
+seed=20260726
+julia_threads=8

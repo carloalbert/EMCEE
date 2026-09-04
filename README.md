@@ -1,4 +1,4 @@
-# Particle-system field theory
+# EMCEE
 
 This repository studies how empirical covariance degeneracy controls the
 dynamics of high-dimensional ensemble samplers and related adaptive Gaussian
@@ -22,6 +22,11 @@ window. Both mechanisms produce small mobility eigenvalues, broad relaxation
 times, and nontrivial integrated autocorrelation-time (IAT) scaling.
 
 ## Research overview
+
+For a complete derivation of the analytical population-mean approximation,
+from the covariance-matrix SDE through the Feynman--Kac equation and the final
+spectral diagonalization, see
+[`docs/fk-derivation/README.md`](docs/fk-derivation/README.md).
 
 ### Ensemble-MCMC / Feynman--Kac work
 

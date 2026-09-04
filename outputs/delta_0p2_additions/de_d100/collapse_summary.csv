@@ -1,0 +1,3 @@
+subset,npoints,weighted_mean_simulation_over_FK,weighted_mean_se,chi_square_to_parameter_free_unity,dof_parameter_free,chi_square_about_fitted_ratio,dof_fitted_ratio
+all,1,1.0189027384464828,0.04559112903239512,0.1719050977298155,1,0.0,0
+delta_L_ge_1,0,nan,inf,0.0,0,0.0,-1

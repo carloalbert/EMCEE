@@ -1,0 +1,2 @@
+d,L,z,ell,nreps_de,nsweeps_de,acceptance_de,variance_ratio_to_exact,gamma_theory,gamma_acceptance_heuristic,gamma_acf_fit,gamma_acf_fit_over_z,acf_fit_rmse,acf_fit_points,de_one_sided_iat_sweeps,de_positive_cutoff_lag,fk_theta_one_sided,fk_theta_se,gamma_iat_match,gamma_iat_match_over_z
+10,12,0.09999999999999999,0.4472135954999579,128,150000,0.8276070833333333,0.9997437478634711,0.09999999999999999,0.09097291263520879,0.090628324420759,0.90628324420759,0.004515721891583739,230,279.03412076413736,3342,2.327283053657134,0.02188376063885121,0.0913263177108896,0.913263177108896

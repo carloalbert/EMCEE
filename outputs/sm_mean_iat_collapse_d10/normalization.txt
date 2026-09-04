@@ -1,0 +1,12 @@
+move=Goodman-Weare stretch move, sequential in-place updates
+stretch_scaling=alpha_d=1+rho/sqrt(d)
+observable=one coordinate of the population average
+target_mean=exact zero; no empirical mean subtraction
+exact_variance=1/L
+one recorded step=one ordered sequential population sweep
+iat_simulation=1+2*sum_{lag=1}^M R(lag)
+window_rule=M>=8.0*tau(M)
+Theta_FK=<1,Hhat^-1 1>, one-sided continuous-time
+mobility=m(rho)=E[u^2*accept(u)], u=sqrt(d)*(z-1)
+gamma_SM^2=m(rho)/d
+asymptotic_rescaling=Theta_hat=tau*m(rho)/(2d)

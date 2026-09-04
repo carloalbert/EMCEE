@@ -8,8 +8,9 @@ export AnalysisConfig, SpectrumResult, sample_wishart_spectrum,
        mp_quantile_spectrum, killed_label_operator, analyze_spectrum,
        log_energy_grid, aggregate_curves, local_log_slope,
        run_static_analysis, write_results, make_plots,
-       ContinuumResult, continuum_operator, solve_continuum,
+       ContinuumResult, continuum_operator, solve_continuum, continuum_acf,
        delta_grid, de_acceptance, de_clock_factor, sm_clock_factor,
+       sm_scaled_acceptance, sm_scaled_mobility, sm_scaled_clock_factor,
        read_empirical_csv, fit_vertical_factor, interpolate_curve,
        run_universal_curve, write_universal_curve
 
@@ -105,6 +106,17 @@ function solve_continuum(q::Real; ngrid::Int=160,
                     abs(sum(op.weights)-1), ngrid)
 end
 
+"""Normalized deterministic MP continuum ACF at dimensionless times."""
+function continuum_acf(q::Real, times::AbstractVector{<:Real}; ngrid::Int=160,
+                       angular_prefactor::Real=4.0)
+    all(t -> t >= 0, times) || throw(ArgumentError("times must be nonnegative"))
+    op = continuum_operator(q; ngrid=ngrid,
+                            angular_prefactor=angular_prefactor)
+    decomposition = eigen(op.S)
+    overlaps2 = abs2.(decomposition.vectors' * op.sqrtweights)
+    [sum(overlaps2 .* exp.(-decomposition.values .* Float64(t))) for t in times]
+end
+
 """Logarithmic manuscript-grid delta_draft=L/d-1, with optional anchors."""
 function delta_grid(; lo::Real=0.03, hi::Real=50.0, n::Int=90,
                     anchors::AbstractVector{<:Real}=Float64[])
@@ -149,6 +161,54 @@ function sm_clock_factor(a::Real=2.0; two_sided::Bool=true,
     acceptance_integral = 32 / (9sqrt(3.0)) * sqrt(2/pi)
     mobility = g1 * acceptance_integral
     base = inv(mobility)
+    Float64(global_factor) * (two_sided ? 2base : base)
+end
+
+"""
+Large-`d` mean acceptance of the stretch move when
+`a_d = 1 + rho/sqrt(d)`.  In this limit `u=sqrt(d)(z-1)` is uniform on
+`[-rho,rho]`, and its conditional acceptance is
+`erfc(sqrt(3/8)*abs(u))`.
+"""
+function sm_scaled_acceptance(rho::Real=1.0)
+    rho = Float64(rho)
+    rho > 0 || throw(ArgumentError("scaled stretch range rho must be positive"))
+    b = sqrt(3.0 / 8.0)
+    x = b * rho
+    y = x^2
+    complementary = ccall(:erfc, Cdouble, (Cdouble,), x)
+    complementary - expm1(-y) / (x * sqrt(pi))
+end
+
+"""
+Large-`d` stretch-move mobility numerator for
+`a_d = 1 + rho/sqrt(d)`:
+
+`m(rho) = E[u^2 alpha(u)]`, with `u` uniform on `[-rho,rho]`.
+
+The common-covariance diffusion has `gamma^2=m(rho)/d`.
+"""
+function sm_scaled_mobility(rho::Real=1.0)
+    rho = Float64(rho)
+    rho > 0 || throw(ArgumentError("scaled stretch range rho must be positive"))
+    b = sqrt(3.0 / 8.0)
+    x = b * rho
+    y = x^2
+    complementary = ccall(:erfc, Cdouble, (Cdouble,), x)
+    tail = if y < 1e-4
+        y^2 * (1/2 - y/3 + y^2/8 - y^3/30)
+    else
+        -expm1(-y) - y * exp(-y)
+    end
+    rho^2 * complementary / 3 +
+        tail / (3b^3 * sqrt(pi) * rho)
+end
+
+
+"""Factor in `tau_SM/d = factor*Theta` for `a_d=1+rho/sqrt(d)`."""
+function sm_scaled_clock_factor(rho::Real=1.0; two_sided::Bool=true,
+                                global_factor::Real=1.0)
+    base = inv(sm_scaled_mobility(rho))
     Float64(global_factor) * (two_sided ? 2base : base)
 end
 

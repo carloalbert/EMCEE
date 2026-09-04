@@ -63,6 +63,13 @@ end
     @test r.spectral_relative_error < 1e-10
     @test r.delta_draft ≈ 0.25
     @test r.delta_frac ≈ 0.2
+    times = collect(range(0.0, 40.0; length=4001))
+    acf = continuum_acf(0.8, times; ngrid=56)
+    integral = (times[2]-times[1]) *
+               (0.5acf[1] + sum(@view acf[2:end-1]) + 0.5acf[end])
+    @test acf[1] ≈ 1 atol=1e-13
+    @test all(diff(acf) .<= 0)
+    @test integral ≈ r.theta rtol=2e-5
 end
 
 @testset "Continuum asymptotics and clocks" begin
@@ -75,6 +82,20 @@ end
           4/(2.38^2*de_acceptance(2.38))
     @test de_clock_factor(2.38; two_sided=true) ≈
           2de_clock_factor(2.38; two_sided=false)
+end
+
+
+@testset "Dimension-scaled stretch clock" begin
+    rho = 1.0
+    @test sm_scaled_acceptance(rho) ≈ 0.6745821631837152 atol=2e-14
+    @test sm_scaled_mobility(rho) ≈ 0.17384897256448026 atol=2e-14
+    @test sm_scaled_clock_factor(rho; two_sided=false) ≈
+        inv(sm_scaled_mobility(rho))
+    @test sm_scaled_clock_factor(rho; two_sided=true) ≈
+        2inv(sm_scaled_mobility(rho))
+    @test sm_scaled_acceptance(1e-5) ≈ 1 rtol=1e-5
+    @test sm_scaled_mobility(1e-5) ≈ 1e-10 / 3 rtol=1e-5
+    @test_throws ArgumentError sm_scaled_mobility(0.0)
 end
 
 include(joinpath(@__DIR__, "test_dynamic_hard_edge_fk.jl"))
