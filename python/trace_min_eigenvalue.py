@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -241,11 +242,20 @@ def main() -> None:
         type=Path,
         default=Path("outputs/adaptive_ou/runs/eigenvalue_trace"),
     )
+    parser.add_argument(
+        "--trace-dir", type=Path,
+        help="Raw CSV destination; default is simulation_data/adaptive_ou/runs/<output-dir name>.",
+    )
     args = parser.parse_args()
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     rows = trace_min_eigenvalue(args)
-    csv_path = args.output_dir / "min_eigenvalue_trace.csv"
+    data_root = Path(os.environ.get(
+        "EMCEE_SIMULATION_DATA", Path(__file__).resolve().parents[1] / "simulation_data"
+    ))
+    trace_dir = args.trace_dir or data_root / "adaptive_ou/runs" / args.output_dir.name
+    trace_dir.mkdir(parents=True, exist_ok=True)
+    csv_path = trace_dir / "min_eigenvalue_trace.csv"
     svg_path = args.output_dir / "min_eigenvalue_trace.svg"
     write_csv(csv_path, rows)
     make_svg_plot(

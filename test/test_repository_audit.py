@@ -3,8 +3,11 @@
 import importlib.util
 from pathlib import Path
 import tempfile
+import sys
 import unittest
 from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 SPEC = importlib.util.spec_from_file_location(
     "audit_repository", Path(__file__).resolve().parents[1] / "scripts/audit_repository.py"
@@ -41,7 +44,7 @@ class PreservationTests(unittest.TestCase):
         source = self.base / "source"
         source.mkdir()
         (source / "trace.bin").write_bytes(b"original trace")
-        destination = self.root / "outputs/archive/import"
+        destination = self.root / "simulation_data/archive/import"
         report = self.root / "outputs/import.json"
         audit.import_tree(source, destination, report)
         audit.import_tree(source, destination, report)  # Identical imports are safe.
@@ -66,7 +69,7 @@ class PreservationTests(unittest.TestCase):
             audit.import_tree(source, self.base / "outside", report)
         (source / "linked").symlink_to(report)
         with self.assertRaisesRegex(ValueError, "symlink"):
-            audit.import_tree(source, self.root / "outputs/archive/import", report)
+            audit.import_tree(source, self.root / "simulation_data/archive/import", report)
 
 
 if __name__ == "__main__":

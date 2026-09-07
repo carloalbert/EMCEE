@@ -7,6 +7,7 @@ import csv
 from pathlib import Path
 
 import numpy as np
+from simulation_paths import simulation_input
 
 
 def self_consistent_window(acf, factor):
@@ -30,8 +31,11 @@ def main():
     parser.add_argument("--max-lag", type=int, default=32768)
     args = parser.parse_args()
 
+    args.trace = simulation_input(args.trace)
+    args.old_acf = simulation_input(args.old_acf)
+
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    traces = np.memmap(args.trace, dtype=np.float64, mode="r").reshape(
+    traces = np.memmap(args.trace, dtype="<f8", mode="r").reshape(
         (args.nsweeps, args.nrep), order="F"
     )
     max_lag = min(args.max_lag, args.nsweeps - 1)

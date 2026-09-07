@@ -7,6 +7,7 @@ import csv
 from pathlib import Path
 
 import numpy as np
+from simulation_paths import simulation_input
 
 
 def per_rep_acfs(traces, population, max_lag):
@@ -110,6 +111,11 @@ def main():
     parser.add_argument("--gamma-hi", type=float, default=0.14)
     parser.add_argument("--output-dir", type=Path, required=True)
     args = parser.parse_args()
+
+    args.trace = simulation_input(args.trace)
+    args.metadata = simulation_input(args.metadata)
+    args.fk_acf = simulation_input(args.fk_acf)
+    args.fk_summary = simulation_input(args.fk_summary)
 
     traces = np.loadtxt(args.trace, delimiter=",")
     if traces.ndim == 1:

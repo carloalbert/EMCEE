@@ -3,12 +3,17 @@
 from pathlib import Path
 import csv
 import math
+import os
 
 import numpy as np
+from simulation_paths import simulation_input, simulation_root
 
 ROOT = Path(__file__).resolve().parents[1]
-TRACE_DIR = ROOT / "work" / "de_dynamic_traces"
-OUT = ROOT / "outputs"
+TRACE_DIR = simulation_input(os.environ.get(
+    "EMCEE_DE_TRACE_DIR", simulation_root() / "archive/de_dynamic_traces"
+))
+OUT = Path(os.environ.get("EMCEE_ANALYSIS_OUT", ROOT / "outputs"))
+OUT.mkdir(parents=True, exist_ok=True)
 DELTAS = (0.1, 1.0, 10.0)
 D = 20
 ELL = 2.38

@@ -1,6 +1,7 @@
 options(stringsAsFactors=FALSE)
 
 root <- normalizePath(".", mustWork=TRUE)
+simulation_data <- Sys.getenv("EMCEE_SIMULATION_DATA", file.path(root, "simulation_data"))
 out <- file.path(root, "outputs", "dynamic_hard_edge_fk")
 dir.create(out, recursive=TRUE, showWarnings=FALSE)
 
@@ -38,7 +39,7 @@ dyn$sm_dynamic_residual <- dyn$sm_empirical_d20 - dyn$sm_prediction_dynamic
 write.csv(dyn, file.path(out, "comparison.csv"), row.names=FALSE)
 
 read_speed <- function(path, label) {
-  z <- read.csv(file.path(root, path, "summary.csv"))
+  z <- read.csv(file.path(simulation_data, "archive", "dynamic_hard_edge_runs", path, "summary.csv"))
   data.frame(delta_draft=z$delta_draft, eigen_speed=z$eigen_speed,
              theta_dynamic=z$theta_dynamic, theta_dynamic_se=z$theta_dynamic_se,
              label=label)
@@ -47,21 +48,21 @@ speeds <- rbind(
   data.frame(delta_draft=dyn$delta_draft, eigen_speed=1,
              theta_dynamic=dyn$theta_dynamic, theta_dynamic_se=dyn$theta_dynamic_se,
              label="production"),
-  read_speed("work/hard_edge_speed4", "speed sensitivity"),
-  read_speed("work/hard_edge_speed16", "speed sensitivity")
+  read_speed("hard_edge_speed4", "speed sensitivity"),
+  read_speed("hard_edge_speed16", "speed sensitivity")
 )
 write.csv(speeds, file.path(out, "eigenvalue_speed_sensitivity.csv"), row.names=FALSE)
 
 read_conv <- function(path, name) {
-  z <- read.csv(file.path(root, path, "summary.csv"))
+  z <- read.csv(file.path(simulation_data, "archive", "dynamic_hard_edge_runs", path, "summary.csv"))
   data.frame(scheme=name, delta_draft=z$delta_draft, eig_dt=z$eig_dt,
              fk_dt=z$fk_dt, npaths=z$npaths, theta_dynamic=z$theta_dynamic,
              theta_dynamic_se=z$theta_dynamic_se, acceptance=z$mean_mala_acceptance)
 }
 conv <- rbind(
-  read_conv("work/hard_edge_conv_coarse", "coarse"),
-  read_conv("work/hard_edge_conv_standard", "standard"),
-  read_conv("work/hard_edge_conv_fine", "fine")
+  read_conv("hard_edge_conv_coarse", "coarse"),
+  read_conv("hard_edge_conv_standard", "standard"),
+  read_conv("hard_edge_conv_fine", "fine")
 )
 write.csv(conv, file.path(out, "timestep_convergence.csv"), row.names=FALSE)
 

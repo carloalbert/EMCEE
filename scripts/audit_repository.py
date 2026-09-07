@@ -12,9 +12,10 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+from simulation_paths import simulation_input, simulation_root
 
 ROOT = Path(__file__).resolve().parents[1]
-PROTECTED = ("data", "outputs", "reference")
+PROTECTED = ("data", "outputs", "reference", "simulation_data")
 LOOSE_RESULTS = ("Rplots.pdf",)
 REPORTS = {"outputs/repository_inventory.csv", "outputs/housekeeping_preservation.json"}
 
@@ -50,7 +51,10 @@ def verify(snapshot):
     for relative, expected in snapshot.items():
         path = ROOT / relative
         if not path.is_file():
-            raise RuntimeError(f"Missing preserved result: {relative}")
+            try:
+                path = simulation_input(path, root=ROOT, data_root=simulation_root())
+            except FileNotFoundError:
+                raise RuntimeError(f"Missing preserved result: {relative}") from None
         if path.stat().st_size != expected["bytes"] or digest(path) != expected["sha256"]:
             raise RuntimeError(f"Changed preserved result: {relative}")
     print(f"Verified {len(snapshot)} existing result files byte-for-byte.")
@@ -59,7 +63,7 @@ def verify(snapshot):
 def import_tree(source, destination, report):
     source = source.resolve(strict=True)
     destination = destination.resolve()
-    destination.relative_to(ROOT / "outputs")  # Imports belong under outputs only.
+    destination.relative_to(ROOT / "simulation_data")  # Local-only data has one home.
     if source == destination or source in destination.parents:
         raise ValueError("Source and destination trees must be separate")
     entries = []
@@ -92,7 +96,7 @@ def inventory(destination):
         cwd=ROOT).decode().split("\0"))
     snapshot = records()
     with destination.open("w", newline="") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["path", "bytes", "sha256", "git_status_at_audit"])
         for path, item in snapshot.items():
             status = "tracked" if path in tracked else "ignored-local-only" if path in ignored else "untracked"

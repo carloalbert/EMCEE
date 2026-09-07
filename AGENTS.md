@@ -15,6 +15,12 @@ silently promote their older claims over the current README.
 
 - Keep simulation results, author data, and all FK results, including ignored
   local raw traces. Ask the user before deleting possible legacy material.
+- All local-only simulation payloads live in `simulation_data/`, optionally
+  relocated through `EMCEE_SIMULATION_DATA`. Tracked summaries stay in `outputs/`.
+  Python raw-data readers use `scripts/simulation_paths.py` for legacy aliases.
+- `data/simulation_data_manifest.json` maps old paths to portable paths with
+  SHA-256 hashes. ZIP64 transfer archives and archive checksums live in
+  ignored `transfers/`; never add raw trajectories or ZIPs to Git accidentally.
 - Keep one current README at the repository root. Archive superseded notes
   with provenance instead of maintaining competing mathematical summaries.
 - The baseline `outputs/housekeeping_preservation.json` records pre-cleanup

@@ -13,7 +13,8 @@ const NREPS = parse(Int, get(ENV, "NREPS", "8"))
 const SEED = parse(Int, get(ENV, "SEED", "20260719"))
 const UPDATE_INPLACE = lowercase(get(ENV, "UPDATE_INPLACE", "true")) in ("1", "true", "yes")
 const ROOT = normpath(joinpath(@__DIR__, ".."))
-const OUTDIR = get(ENV, "OUTDIR", joinpath(ROOT, "work", "de_dynamic_traces"))
+const DATA_ROOT = get(ENV, "EMCEE_SIMULATION_DATA", joinpath(ROOT, "simulation_data"))
+const OUTDIR = get(ENV, "OUTDIR", joinpath(DATA_ROOT, "new_runs", "de_dynamic_traces"))
 
 """Draw an index uniformly from 1:L except i."""
 @inline function partner_except(rng, L::Int, i::Int)

@@ -8,7 +8,7 @@ questions as of **2026-09-07**. Read it before interpreting an old plot.
 superseded here. Reports beside saved results are historical experiment records.
 
 We study how the population-mean autocorrelation time of Gaussian-target
-differential evolution (DE) and stretch-move (SM) samplers grows as the number
+differential evolution (DE) and stretch-whemove (SM) samplers grows as the number
 of walkers approaches the dimension. Our main approximation is a killed
 spectral-label process, with a deterministic Marchenko–Pastur (MP) spectrum in
 the large-dimension, fixed-population-ratio limit.
@@ -633,12 +633,15 @@ do **not** replace the exact `4q` and `4/L` factors. See the
 ## 9. Data, result inventory, and implementation
 
 No simulation result, author dataset, FK result, or experiment report was
-deleted in consolidation. Existing result paths remain because drivers refer
-to them. The per-file size, SHA-256, and Git/local status inventory is
+deleted in consolidation. Git-tracked results retain their paths; all 190
+local-only simulation/result files (12.835 GB) now live in **`simulation_data/`**.
+The per-file size, SHA-256, and Git/local status inventory is
 [repository_inventory.csv](outputs/repository_inventory.csv); the pre-cleanup
 snapshot is [housekeeping_preservation.json](outputs/housekeeping_preservation.json).
 The baseline covers the original `data/`, `outputs/`, and `reference/` files;
-the inventory additionally records the untouched loose root `Rplots.pdf`.
+the inventory additionally records the former loose `Rplots.pdf`, now under
+`simulation_data/loose/`. The baseline audit resolves relocated paths without
+changing the original checksum record.
 
 | Material | Location |
 |---|---|
@@ -657,18 +660,44 @@ the inventory additionally records the untouched loose root `Rplots.pdf`.
 | Digitized figures, angular fits, d20 diagnostics | `outputs/fig2_*`, `effective_angular_*`, `finite_d20_*`, `de_dynamic_d20_*` |
 | Distribution bundles | `outputs/*.zip` (retained, not presumed redundant) |
 | Adaptive-OU simulations | [outputs/adaptive_ou/runs/](outputs/adaptive_ou/runs/) |
-| Earlier raw DE/FK archives | [outputs/archive/](outputs/archive/) |
-| Rescued temporary DE/SM traces and DE benchmark | [outputs/archive/rescued_2026-09-07/](outputs/archive/rescued_2026-09-07/) |
+| All local-only data (raw traces, run metadata and archived FK results) | [simulation_data/](simulation_data/) |
+| Earlier raw DE/FK archives | [simulation_data/archive/](simulation_data/archive/) |
+| Rescued temporary DE/SM traces and DE benchmark | [simulation_data/archive/rescued_2026-09-07/](simulation_data/archive/rescued_2026-09-07/) |
+| Adaptive-OU raw eigenvalue traces | [simulation_data/adaptive_ou/runs/](simulation_data/adaptive_ou/runs/) |
+| Raw small-jump and reference-reproduction DE traces | `simulation_data/{small_jump_d5_l7,small_jump_d10_l12,de_d10_l12_ell238}/` |
 | Former chat-only HTML plots | [outputs/interactive_plots/](outputs/interactive_plots/) |
 | Copy provenance and checksums | [outputs/preservation_imports/](outputs/preservation_imports/) |
 
-**Local preservation is not a GitHub backup.** Large traces in
-`outputs/archive/`, `de_traces*`, `raw_traces`, and adaptive-OU minimum-eigenvalue
-CSVs are ignored by Git. Fourteen extant temporary DE/SM run trees and nine chat
-plots were copied into the repo; their external originals remain untouched. A push
-does not upload ignored raw traces. Off-machine backup needs a separate policy.
+**Local preservation is not a GitHub backup.** `simulation_data/` and
+`transfers/` are ignored by Git. The complete local-only payload is packaged in
+[EMCEE-simulation-data-2026-09-07.zip](transfers/EMCEE-simulation-data-2026-09-07.zip),
+with an adjacent `.zip.sha256` checksum. This ZIP64 archive contains one
+`simulation_data/` folder, including `MANIFEST.json` and `TRANSFER.txt`.
+Each payload is checked by SHA-256 before packaging and again after decompression
+from the ZIP. The archive includes no `.git`, credentials, caches or code.
 
-SM `.bin` streams contain native-endian Float64 values, column-major
+The tracked [simulation_data_manifest.json](data/simulation_data_manifest.json)
+maps each old location to its new relative path. Raw DE/SM metadata and FK
+configs remain alongside their data. The 14 rescued temporary run trees are
+now inside this folder; external `/tmp` copies are untouched. Tracked reports
+and the nine interactive plots remain in `outputs/` and travel with Git.
+
+On another computer, use the **updated repository code from this consolidation**
+(not just the earlier commit recorded as data provenance). From a fresh checkout
+without an existing `simulation_data/` folder:
+
+```bash
+python3 -m zipfile -e /path/to/EMCEE-simulation-data-2026-09-07.zip .
+python3 scripts/package_simulation_data.py verify
+```
+
+Alternatively extract elsewhere and set `EMCEE_SIMULATION_DATA` to the extracted
+`simulation_data` directory. Python readers, the R FK analysis and the DE raw
+writer honor that setting. Old `outputs/...`, `work/de_dynamic_traces`, and
+known rescued `/tmp/...` input paths resolve to the new folder, with relocated
+data preferred over stale temporary copies. No compatibility symlinks are needed.
+
+The archived SM `.bin` streams contain **little-endian Float64** values, column-major
 `(nsweeps,nrep)`, with `metadata.csv` carrying dimensions, seeds and settings.
 Read metadata rather than guessing from filenames. Other historical formats
 vary; use their corresponding reader/configuration.
@@ -689,10 +718,13 @@ vary; use their corresponding reader/configuration.
 | Digitization and exploratory fits | `scripts/digitize_fig2.py`, `scripts/fit_effective_angular.jl`, R analysis/plot drivers |
 | Adaptive feedback | [adaptive_ou.py](python/adaptive_ou.py), [trace_min_eigenvalue.py](python/trace_min_eigenvalue.py) |
 | Regression tests | [runtests.jl](test/runtests.jl), [test_dynamic_hard_edge_fk.jl](test/test_dynamic_hard_edge_fk.jl) |
-| Preservation utility | [audit_repository.py](scripts/audit_repository.py) |
+| Preservation / portable inputs / ZIP64 packaging | [audit_repository.py](scripts/audit_repository.py), [simulation_paths.py](scripts/simulation_paths.py), [package_simulation_data.py](scripts/package_simulation_data.py) |
 
-Some historical scripts hardcode paths or use `/tmp`; inspect them before
-rerunning. The rho-scan analysis chooses a reference from sampled values, so
+Raw-data readers use the portable paths above. Historical reports retain their
+original path strings as provenance. The separate digitization script still
+requires `work/fig2_vector/page7.svg`, an intermediate generated from the tracked
+manuscript PDF; that SVG was already absent before data consolidation and is
+not simulation data in the ZIP. The rho-scan analysis chooses a reference from sampled values, so
 do not assume a rho=1 reference if it is absent. Its `1-acf[1]` initial
 decrement also differs from `acf[0]-acf[1]` under finite-sample known-variance
 normalization. Historical outputs are preserved as produced, not recomputed.
@@ -718,6 +750,9 @@ History-dependent feedback does **not automatically** preserve it, and Euler
 discretization can add bias. These experiments address history-length scaling,
 covariance collapse and regularization, not exact validation of the reversible
 ensemble SDE. All configs, summaries, plots and long eigenvalue traces remain.
+The minimum-eigenvalue simulator now writes its raw CSV to
+`simulation_data/adaptive_ou/runs/<output-directory-name>/` by default, while
+the SVG stays in `--output-dir`; `--trace-dir` can override the raw destination.
 
 ## 11. Reproduction and maintenance
 
@@ -729,6 +764,7 @@ requirements. Use fresh output directories to avoid overwriting results.
 ```bash
 julia --project=. test/runtests.jl
 python3 -m unittest discover -s test -p test_repository_audit.py
+python3 -m unittest discover -s test -p test_simulation_transfer.py
 julia --project=. scripts/run_universal_curve.jl \
   --ngrid 144 --ndelta 72 --out outputs/new_universal_curve
 julia --project=. scripts/run_static_analysis.jl \
@@ -748,9 +784,9 @@ Example direct SM run at `d=10,L=20,rho=1`, and its analysis:
 
 ```bash
 julia --project=. --threads=8 scripts/simulate_sm_stream.jl \
-  10 20 1.0 32768 128 16 20260907 outputs/new_sm/raw_traces/rho_1.0
+  10 20 1.0 32768 128 16 20260907 simulation_data/new_runs/sm/rho_1.0
 python3 scripts/analyze_sm_rho_scan.py \
-  --input-dir outputs/new_sm/raw_traces --output-dir outputs/new_sm/analysis
+  --input-dir simulation_data/new_runs/sm --output-dir outputs/new_sm/analysis
 ```
 
 Direct streams start from independent product-Gaussian populations and record
@@ -787,8 +823,9 @@ convergence and observable overlaps. Do not promote window fits to asymptotics.
 ### Historical material retained pending review
 
 The previous root overview, derivation, project context and adaptive-OU notes
-are in [docs/history/](docs/history/), not competing current READMEs. The loose
-`Rplots.pdf`, editor settings and distribution ZIPs have not been removed.
+are in [docs/history/](docs/history/), not competing current READMEs.
+`Rplots.pdf` is retained in `simulation_data/loose/`; editor settings and
+historical distribution ZIPs have not been removed.
 With user approval on 2026-09-07, the empty `docs/fk-derivation/.Rhistory` and
 the two PDF-inspection images `tmp/pdfs/chen_sm/page-08.png` and `page-09.png`
 were moved to macOS Trash, where they remain recoverable until Trash is emptied.

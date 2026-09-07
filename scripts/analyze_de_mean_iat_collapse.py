@@ -8,6 +8,7 @@ import math
 from pathlib import Path
 
 import numpy as np
+from simulation_paths import simulation_input
 
 
 def self_consistent_window(acf, factor):
@@ -72,6 +73,7 @@ def main():
     parser.add_argument("--window-factor", type=float, default=8.0)
     parser.add_argument("--block-size", type=int, default=2048)
     args = parser.parse_args()
+    args.trace_dir = [simulation_input(path) for path in args.trace_dir]
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     metadata = read_metadata(args.trace_dir)

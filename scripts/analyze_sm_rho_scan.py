@@ -8,6 +8,7 @@ import math
 from pathlib import Path
 
 import numpy as np
+from simulation_paths import simulation_input
 
 
 def sm_acceptance(rho):
@@ -36,7 +37,7 @@ def window_iat(acf, factor):
 
 
 def acf_from_trace(path, nsweeps, nrep, population, max_lag, groups, batch):
-    traces = np.memmap(path, dtype=np.float64, mode="r").reshape(
+    traces = np.memmap(path, dtype="<f8", mode="r").reshape(
         (nsweeps, nrep), order="F"
     )
     nfft = 1 << (2 * nsweeps - 1).bit_length()
@@ -73,6 +74,7 @@ def main():
     parser.add_argument("--fft-batch", type=int, default=32)
     parser.add_argument("--max-lag", type=int, default=16384)
     args = parser.parse_args()
+    args.input_dir = simulation_input(args.input_dir)
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     results = []

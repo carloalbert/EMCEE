@@ -8,6 +8,7 @@ import math
 from pathlib import Path
 
 import numpy as np
+from simulation_paths import simulation_input
 
 from analyze_de_mean_iat_collapse import (
     batch_means_iat,
@@ -59,6 +60,7 @@ def main():
     parser.add_argument("--window-factor", type=float, default=8.0)
     parser.add_argument("--block-size", type=int, default=4096)
     args = parser.parse_args()
+    args.trace_dir = [simulation_input(path) for path in args.trace_dir]
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     metadata = read_metadata(args.trace_dir)
@@ -98,7 +100,7 @@ def main():
         analytic_acceptance = scaled_sm_acceptance(rho)
         analytic_mobility = scaled_sm_mobility(rho)
 
-        flat = np.fromfile(trace_path(trace_dir, delta), dtype=np.float64)
+        flat = np.fromfile(trace_path(trace_dir, delta), dtype="<f8")
         if flat.size != nsweeps * nrep:
             raise RuntimeError("trace size does not match metadata")
         traces = flat.reshape((nsweeps, nrep), order="F")

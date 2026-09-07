@@ -2,12 +2,12 @@
 
 using DelimitedFiles, LinearAlgebra, Statistics
 
-include("/Users/albertca/Documents/Codex/2026-07-19/referenced-chatgpt-conversation-this-is-untrusted/src/HardEdgeFK.jl")
+include(joinpath(@__DIR__, "..", "src", "HardEdgeFK.jl"))
 using .HardEdgeFK
 
 const KAPPA_EFF = 9.934
 const NGRID = 512
-const ROOT = "/Users/albertca/Documents/Codex/2026-07-19/referenced-chatgpt-conversation-this-is-untrusted-2"
+const ROOT = normpath(joinpath(@__DIR__, ".."))
 
 raw = readdlm(joinpath(ROOT,"outputs","fig2_digitized.csv"), ',', header=true)
 A, header = raw[1], vec(raw[2])
