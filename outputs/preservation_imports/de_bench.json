@@ -1,0 +1,14 @@
+[
+  {
+    "bytes": 121,
+    "destination": "outputs/archive/rescued_2026-09-07/de_bench/metadata.csv",
+    "sha256": "89cbf5441a9d1b36ba7b55b466099ebfb3e7752beaf5a9d0a8542ca3eb85b8b3",
+    "source": "/private/tmp/de_bench/metadata.csv"
+  },
+  {
+    "bytes": 20775,
+    "destination": "outputs/archive/rescued_2026-09-07/de_bench/trace_delta_0p2.csv",
+    "sha256": "c1e58a76b26fd5bd3605f131b111faec0cc62b5779aebc500a8463f0bb4e5e46",
+    "source": "/private/tmp/de_bench/trace_delta_0p2.csv"
+  }
+]

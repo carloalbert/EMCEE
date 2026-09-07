@@ -1,0 +1,14 @@
+[
+  {
+    "bytes": 122206,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_d10_delta0p1_convergence/metadata.csv",
+    "sha256": "473d906604cdea3da78b228549ff24ea3a5f1bffb8d0dbc13f7258b0ec119f40",
+    "source": "/private/tmp/sm_d10_delta0p1_convergence/metadata.csv"
+  },
+  {
+    "bytes": 536870912,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_d10_delta0p1_convergence/trace_delta_0p1.bin",
+    "sha256": "d526241c69fc6da7f9c3623990e7162ee457f5326a4f459b3f127b0db67e9d10",
+    "source": "/private/tmp/sm_d10_delta0p1_convergence/trace_delta_0p1.bin"
+  }
+]

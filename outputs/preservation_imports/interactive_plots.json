@@ -1,0 +1,56 @@
+[
+  {
+    "bytes": 6116,
+    "destination": "outputs/interactive_plots/acf-loglog-128.html",
+    "sha256": "f46779e23ca195e41c5ef8ab483b045b8a0a5235e1d452ba2d2ffb4da2e47b63",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/acf-loglog-128.html"
+  },
+  {
+    "bytes": 6656,
+    "destination": "outputs/interactive_plots/acf-loglog-d10-l12-continuum.html",
+    "sha256": "9e521c1944b199726cc7635804a7e89cf3efaec66faa5f62889bf469de7f832d",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/acf-loglog-d10-l12-continuum.html"
+  },
+  {
+    "bytes": 7272,
+    "destination": "outputs/interactive_plots/acf-loglog-d10-l12-user.html",
+    "sha256": "480520a91a72aee52cd8b833b56da986b39874d903d13472c9a3f048da083c85",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/acf-loglog-d10-l12-user.html"
+  },
+  {
+    "bytes": 5834,
+    "destination": "outputs/interactive_plots/acf-loglog-d10-l12.html",
+    "sha256": "42d220b82ebf17018128241ff6f6841840fa2a7631e49af6666efe1ed0c3be16",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/acf-loglog-d10-l12.html"
+  },
+  {
+    "bytes": 6781,
+    "destination": "outputs/interactive_plots/acf-loglog.html",
+    "sha256": "87d735d4de4709b8842c1be49a0cdd784b99c82d27ca015a23c4400a10666002",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/acf-loglog.html"
+  },
+  {
+    "bytes": 5550,
+    "destination": "outputs/interactive_plots/de-ell238-user-comparison.html",
+    "sha256": "73c0475ec34793294811227096afef1e275c8fe474697db76ab457c5adac535e",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/de-ell238-user-comparison.html"
+  },
+  {
+    "bytes": 23619,
+    "destination": "outputs/interactive_plots/de-mean-iat-collapse.html",
+    "sha256": "dcdd93b2fbbf8d0e0af3aa52f23939c96e0d68b51a16f871d86a6f9144eedad2",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/de-mean-iat-collapse.html"
+  },
+  {
+    "bytes": 72689,
+    "destination": "outputs/interactive_plots/sm-d10-delta0p1-acf-convergence.html",
+    "sha256": "6b229df15e57f2b276db6462a98ca83d3c008a1238f5ac132de00e2f5f62afc3",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/sm-d10-delta0p1-acf-convergence.html"
+  },
+  {
+    "bytes": 17211,
+    "destination": "outputs/interactive_plots/tagged-acf-tail-test.html",
+    "sha256": "165eec77a21df130dca9eb0336f76ec94407dbc81de69d465d375b428d04fcf2",
+    "source": "/Users/albertca/.codex/visualizations/2026/07/25/019f9aaa-1ae2-73c2-8ee3-0f647d1c1339/tagged-acf-tail-test.html"
+  }
+]

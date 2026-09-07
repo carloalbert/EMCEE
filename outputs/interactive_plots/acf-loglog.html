@@ -1,0 +1,34 @@
+<div id="acf-loglog" style="width:100%; position:relative;">
+  <svg role="img" aria-labelledby="acf-log-title acf-log-desc" viewBox="0 0 736 470" style="display:block;width:100%;height:auto;overflow:visible">
+    <title id="acf-log-title">Log-log comparison of direct DE and dynamic finite-dimensional FK autocorrelation functions</title>
+    <desc id="acf-log-desc">The curves nearly coincide from one to roughly five hundred sweeps. The direct DE estimate becomes noisy in its far tail.</desc>
+    <g id="acf-log-plot"></g>
+  </svg>
+  <div id="acf-log-tooltip" class="tooltip text-small" style="position:absolute;display:none;pointer-events:none;z-index:2"></div>
+</div>
+<script>
+(() => {
+  const root = document.getElementById('acf-loglog');
+  const plot = document.getElementById('acf-log-plot');
+  const tip = document.getElementById('acf-log-tooltip');
+  const data = [[1,.991361,.009864,.992273],[2,.982897,.009861,.984623],[3,.974609,.009855,.97707],[4,.966476,.009849,.969614],[5,.958509,.009844,.962263],[6,.950698,.00984,.955023],[7,.943035,.009841,.947893],[8,.935521,.00984,.940877],[9,.928157,.009842,.933978],[10,.920935,.009844,.927178],[11,.913841,.009848,.920475],[12,.906864,.009851,.913842],[13,.900005,.009854,.907288],[14,.893257,.009858,.900821],[15,.886617,.00986,.894442],[16,.880091,.009862,.888153],[17,.873668,.009866,.881951],[18,.867355,.009869,.875825],[19,.861134,.009871,.869775],[20,.854999,.009871,.863812],[21,.84896,.00987,.857919],[22,.842999,.009868,.852088],[23,.837149,.009868,.846324],[25,.825732,.009868,.835024],[26,.82016,.009866,.829497],[28,.809235,.009861,.818659],[29,.803891,.009857,.813338],[31,.793407,.009844,.802873],[33,.783247,.009834,.792645],[35,.773353,.009822,.782627],[37,.763737,.009813,.772841],[39,.754357,.009805,.763291],[41,.745204,.009793,.753925],[43,.736217,.009781,.744745],[46,.723125,.009758,.731332],[49,.710493,.009731,.718332],[51,.702325,.009703,.709896],[54,.69037,.009659,.697569],[58,.674998,.009594,.681781],[61,.663888,.009548,.670361],[64,.653077,.009507,.659278],[68,.639126,.009445,.644972],[72,.625662,.009389,.631208],[76,.612642,.009321,.617932],[81,.597121,.009255,.602096],[85,.585192,.009211,.589852],[90,.570834,.009168,.575005],[96,.554274,.009145,.557892],[101,.541045,.009136,.544224],[107,.525837,.009128,.528481],[113,.511226,.00912,.513388],[120,.494699,.009088,.496633],[127,.478927,.009042,.480712],[134,.464023,.009032,.465614],[142,.448054,.009049,.4492],[150,.432834,.00905,.43369],[159,.416557,.009028,.417106],[168,.401289,.008994,.401302],[177,.386926,.008958,.386444],[188,.37036,.008896,.369389],[199,.354757,.00884,.353423],[210,.339804,.008853,.338442],[222,.324441,.008899,.323124],[235,.309177,.00891,.307713],[249,.293885,.008875,.292234],[263,.279579,.008767,.277735],[278,.265505,.00859,.263291],[294,.251586,.00838,.248938],[311,.237497,.008151,.23486],[330,.223367,.008016,.220451],[349,.210857,.007966,.207234],[369,.199943,.00777,.194446],[390,.189553,.007495,.182104],[413,.179168,.007518,.169662],[437,.168738,.007567,.157995],[462,.158379,.007511,.146876],[489,.148388,.007377,.135981],[517,.139007,.00721,.125757],[547,.127448,.007162,.116002],[579,.116169,.006909,.106621],[612,.106895,.006632,.097901],[648,.098489,.006436,.089513],[685,.090418,.006276,.081739],[725,.082335,.006074,.074233],[767,.07542,.006158,.067313],[811,.068826,.006303,.060989],[858,.063586,.006029,.05493],[908,.058126,.006111,.049303],[960,.055039,.005847,.044222],[1016,.050139,.005688,.039503],[1075,.046456,.005719,.035194],[1137,.041538,.005986,.031242],[1203,.037438,.006088,.027513],[1272,.03276,.006376,.024068],[1346,.025832,.006026,.020969],[1424,.019772,.005207,.018239],[1506,.015514,.005165,.015736],[1594,.016964,.005231,.013507],[1686,.018151,.004819,.011609],[1783,.019444,.004585,.009958],[1887,.016766,.003871,.008418],[1996,.009838,.004788,.007014],[2112,.00571,.005931,.005781],[2234,.005134,.005847,.004763],[2363,.005333,.004991,.004763],[2500,.0039,.005354,.004763]];
+  const NS='http://www.w3.org/2000/svg', W=736,H=470,m={l:72,r:24,t:28,b:62}, iw=W-m.l-m.r, ih=H-m.t-m.b;
+  const lx=v=>m.l+(Math.log10(v)/Math.log10(2500))*iw;
+  const ymin=.003, ly=v=>m.t+(Math.log10(1)-Math.log10(v))/(Math.log10(1)-Math.log10(ymin))*ih;
+  const el=(name,attrs={},text='')=>{const n=document.createElementNS(NS,name);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;plot.appendChild(n);return n};
+  const fg='var(--foreground)', muted='var(--muted-foreground)', grid='var(--border)', de='var(--viz-series-1)', fk='var(--viz-series-2)';
+  [1,10,100,1000,2500].forEach(v=>{const x=lx(v);el('line',{x1:x,y1:m.t,x2:x,y2:H-m.b,stroke:grid,'stroke-width':1});el('text',{x,y:H-m.b+23,fill:muted,'text-anchor':'middle','font-size':12},String(v))});
+  [1,.3,.1,.03,.01,.003].forEach(v=>{const y=ly(v);el('line',{x1:m.l,y1:y,x2:W-m.r,y2:y,stroke:grid,'stroke-width':1});el('text',{x:m.l-10,y:y+4,fill:muted,'text-anchor':'end','font-size':12},String(v))});
+  el('text',{x:m.l+iw/2,y:H-13,fill:fg,'text-anchor':'middle','font-size':13},'DE sweeps');
+  el('text',{x:18,y:m.t+ih/2,fill:fg,'text-anchor':'middle','font-size':13,transform:`rotate(-90 18 ${m.t+ih/2})`},'normalized population-mean ACF');
+  const path=(idx)=>data.map((d,i)=>(i?'L':'M')+lx(d[0]).toFixed(2)+','+ly(d[idx]).toFixed(2)).join(' ');
+  el('path',{d:path(1),fill:'none',stroke:de,'stroke-width':2.5,'stroke-linejoin':'round'});
+  el('path',{d:path(3),fill:'none',stroke:fk,'stroke-width':2.5,'stroke-dasharray':'8 5','stroke-linejoin':'round'});
+  el('line',{x1:95,y1:48,x2:130,y2:48,stroke:de,'stroke-width':2.5});el('text',{x:138,y:52,fill:fg,'font-size':12},'direct DE');
+  el('line',{x1:95,y1:70,x2:130,y2:70,stroke:fk,'stroke-width':2.5,'stroke-dasharray':'8 5'});el('text',{x:138,y:74,fill:fg,'font-size':12},'dynamic FK, γ = 0.09473');
+  const focus=el('line',{y1:m.t,y2:H-m.b,stroke:muted,'stroke-width':1,'stroke-dasharray':'3 3',visibility:'hidden'});
+  const overlay=el('rect',{x:m.l,y:m.t,width:iw,height:ih,fill:'transparent'});
+  overlay.addEventListener('mousemove',e=>{const box=root.getBoundingClientRect(), sx=(e.clientX-box.left)/box.width*W;let best=data[0];for(const d of data)if(Math.abs(lx(d[0])-sx)<Math.abs(lx(best[0])-sx))best=d;const x=lx(best[0]);focus.setAttribute('x1',x);focus.setAttribute('x2',x);focus.setAttribute('visibility','visible');tip.style.display='block';tip.textContent=`${best[0]} sweeps · DE ${best[1].toFixed(4)} · FK ${best[3].toFixed(4)}`;tip.style.left=Math.min(box.width-250,Math.max(4,x/W*box.width+8))+'px';tip.style.top=Math.max(4,ly(Math.max(best[1],best[3]))/H*box.height-34)+'px'});
+  overlay.addEventListener('mouseleave',()=>{focus.setAttribute('visibility','hidden');tip.style.display='none'});
+})();
+</script>

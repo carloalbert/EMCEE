@@ -1,0 +1,423 @@
+<div id="de-mean-collapse-7c2e" class="de-mean-collapse">
+  <h2>Population-mean IAT collapse after 0.496× SM rescaling</h2>
+  <div class="legend" aria-label="Toggle plot series"></div>
+  <div class="plots">
+    <section>
+      <h3>Analytical MP/FK curve and direct samplers</h3>
+      <div class="chart" data-kind="collapse"></div>
+    </section>
+    <section>
+      <h3>Direct sampler divided by FK prediction</h3>
+      <div class="chart" data-kind="ratio"></div>
+    </section>
+  </div>
+  <div class="tooltip" role="tooltip" aria-hidden="true"></div>
+</div>
+
+<style>
+  #de-mean-collapse-7c2e {
+    position: relative;
+    width: 100%;
+    color: var(--foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  #de-mean-collapse-7c2e h2 {
+    margin: 0 0 7px;
+    font-size: 18px;
+    font-weight: 650;
+  }
+  #de-mean-collapse-7c2e h3 {
+    margin: 7px 0 2px;
+    font-size: 13px;
+    font-weight: 620;
+  }
+  #de-mean-collapse-7c2e .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    min-height: 24px;
+  }
+  #de-mean-collapse-7c2e button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: var(--foreground);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  #de-mean-collapse-7c2e button[aria-pressed="false"] { opacity: .38; }
+  #de-mean-collapse-7c2e .swatch-line {
+    width: 19px;
+    height: 3px;
+    background: var(--series-color);
+  }
+  #de-mean-collapse-7c2e .swatch-point {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--series-color);
+  }
+  #de-mean-collapse-7c2e .swatch-square {
+    width: 9px;
+    height: 9px;
+    background: var(--series-color);
+  }
+  #de-mean-collapse-7c2e .swatch-diamond {
+    width: 8px;
+    height: 8px;
+    background: var(--series-color);
+    transform: rotate(45deg);
+  }
+  #de-mean-collapse-7c2e .swatch-triangle {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 9px solid var(--series-color);
+  }
+  #de-mean-collapse-7c2e .swatch-star {
+    color: var(--series-color);
+    font-size: 13px;
+    line-height: 9px;
+  }
+  #de-mean-collapse-7c2e .swatch-cross {
+    color: var(--series-color);
+    font-size: 14px;
+    line-height: 9px;
+  }
+  #de-mean-collapse-7c2e .plots {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    gap: 22px;
+  }
+  #de-mean-collapse-7c2e .chart { width: 100%; min-height: 315px; }
+  #de-mean-collapse-7c2e svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #de-mean-collapse-7c2e text { fill: var(--foreground); font-size: 12px; }
+  #de-mean-collapse-7c2e .tick line { stroke: var(--border); stroke-opacity: .45; }
+  #de-mean-collapse-7c2e .tick text { fill: var(--foreground); }
+  #de-mean-collapse-7c2e .domain { display: none; }
+  #de-mean-collapse-7c2e .axis-title { font-size: 12px; fill: var(--foreground); }
+  #de-mean-collapse-7c2e .tooltip {
+    position: absolute;
+    z-index: 20;
+    display: none;
+    pointer-events: none;
+    min-width: 190px;
+    padding: 7px 9px;
+    border: 1px solid var(--border);
+    background: var(--popover);
+    color: var(--popover-foreground);
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  #de-mean-collapse-7c2e .tooltip-row {
+    display: grid;
+    grid-template-columns: 8px 1fr auto;
+    align-items: center;
+    gap: 6px;
+  }
+  #de-mean-collapse-7c2e .tooltip-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--series-color);
+  }
+  @media (max-width: 650px) {
+    #de-mean-collapse-7c2e .plots { grid-template-columns: 1fr; }
+    #de-mean-collapse-7c2e .chart { min-height: 290px; }
+  }
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+(() => {
+  const root = document.getElementById("de-mean-collapse-7c2e");
+  const fkData = [[0.03,2.5001652],[0.03330423,2.45129082],[0.03697239,2.40278165],[0.04104457,2.35466173],[0.04556526,2.30695671],[0.05,2.26492259],[0.05058387,2.2596939],[0.05615522,2.21290225],[0.06234022,2.16661235],[0.06920643,2.12085641],[0.075,2.08603558],[0.0768289,2.07566822],[0.08529091,2.03108307],[0.09468494,1.98713769],[0.1,1.96443478],[0.10511364,1.94387008],[0.11669096,1.90131942],[0.12954342,1.85952583],[0.14381147,1.81853014],[0.15,1.80223464],[0.15965101,1.7783737],[0.17723514,1.73909797],[0.196756,1.70074426],[0.2,1.69482772],[0.2184269,1.6633533],[0.24248467,1.62696483],[0.26919218,1.59161718],[0.29884128,1.55734673],[0.3,1.5560986],[0.33175596,1.52418747],[0.3682959,1.49217047],[0.40886039,1.46132341],[0.45389269,1.43167007],[0.5,1.40529463],[0.5038849,1.40322992],[0.5593833,1.37601769],[0.62099435,1.35004309],[0.6893913,1.32531047],[0.75,1.30626884],[0.76532156,1.30181875],[0.84961486,1.27956127],[0.94319231,1.25852583],[1,1.24727867],[1.04707648,1.23869486],[1.16240255,1.22004561],[1.29043076,1.20255051],[1.43256012,1.18617751],[1.5,1.17931568],[1.59034376,1.17089066],[1.76550584,1.15665054],[1.95996046,1.14341489],[2,1.1409655],[2.17583251,1.13113917],[2.41548093,1.11977715],[2.68152447,1.10928148],[2.97687032,1.09960425],[3,1.09891866],[3.30474587,1.09069748],[3.66873396,1.08251357],[4.07281207,1.07500575],[4.52139575,1.06812837],[5,1.06206027],[5.01938691,1.06183722],[5.57222732,1.05608977],[6.18595813,1.05084536],[6.86728589,1.04606528],[7.62365578,1.04171293],[8.46333303,1.0377538],[9.39549319,1.03415553],[10,1.03216754],[10.43032242,1.03088785],[11.5791288,1.0279226],[12.85446589,1.0252336],[14.27026991,1.02279664],[15.84201204,1.02058933],[17.58686745,1.01859107],[19.52390302,1.01678291],[20,1.01639109],[21.67428567,1.01514747],[24.06151366,1.01366882],[26.71167339,1.01233241],[29.65372443,1.01112494],[32.91981597,1.01003428],[36.54563818,1.00904941],[40.57081215,1.00816026],[45.0393229,1.00735771],[50,1.00663347]].map(d => ({delta:d[0], theta:d[1]}));
+  const series = [
+    {id:"fk", name:"deterministic MP/FK", color:"var(--viz-series-1)", visible:true, mark:"line"},
+    {id:"d10", name:"direct DE, d=10", color:"var(--viz-series-2)", visible:true, mark:"point"},
+    {id:"d30", name:"direct DE, d=30", color:"var(--viz-series-3)", visible:true, mark:"square"},
+    {id:"d100", name:"direct DE, d=100", color:"var(--viz-series-4)", visible:true, mark:"diamond"},
+    {id:"sm10", name:"0.496× SM, d=10, rho=1", color:"var(--viz-series-5)", visible:true, mark:"triangle"},
+    {id:"sm30", name:"0.496× SM, d=30, rho=1", color:"var(--viz-series-6)", visible:true, mark:"star"},
+    {id:"sm100", name:"0.496× SM, d=100, rho=1", color:"var(--viz-series-2)", visible:true, mark:"cross"}
+  ];
+  const simSets = [
+    {
+      series:series[1], symbol:d3.symbolCircle,
+      values:[
+        {delta:.2,deltaFrac:.16666667,L:12,k:1,hardEdge:true,theta:2.08575020,se:.03339386,sysLo:2.01613036,sysHi:2.08575020,fk:1.69482772,ratio:1.23065617,ratioSe:.01970337,ratioSysLo:1.18957835,ratioSysHi:1.23065617,tau:62.931259},
+        {delta:1,deltaFrac:.5,L:20,k:9,theta:1.26696906,se:.02832017,fk:1.24727867,ratio:1.01578668,ratioSe:.022705564,tau:38.226993},
+        {delta:10,deltaFrac:.90909091,L:110,k:99,theta:1.04500177,se:.02300492,fk:1.03216754,ratio:1.01243425,ratioSe:.022287974,tau:31.529795},
+        {delta:50,deltaFrac:.98039216,L:510,k:499,theta:1.03808392,se:.02136775,fk:1.00663347,ratio:1.0312432,ratioSe:.021226942,tau:31.32107}
+      ]
+    },
+    {
+      series:series[2], symbol:d3.symbolSquare,
+      values:[
+        {delta:.1,deltaFrac:.09090909,L:33,k:2,hardEdge:true,theta:2.26037964,se:.06061057,sysLo:2.134541,sysHi:2.314911,fk:1.96443478,ratio:1.1506514,ratioSe:.030853946,ratioSysLo:1.086593,ratioSysHi:1.178411,tau:204.600536},
+        {delta:.2,deltaFrac:.16666667,L:36,k:5,hardEdge:true,theta:1.82890966,se:.04457221,sysLo:1.77543354,sysHi:1.84194701,fk:1.69482772,ratio:1.07911243,ratioSe:.02629900,ratioSysLo:1.04755989,ratioSysHi:1.08680486,tau:165.545597},
+        {delta:1,deltaFrac:.5,L:60,k:29,theta:1.26613003,se:.04493261,fk:1.24727867,ratio:1.015114,ratioSe:.036024514,tau:114.605033},
+        {delta:10,deltaFrac:.90909091,L:330,k:299,theta:1.01036747,se:.04668072,fk:1.03216754,ratio:.97887933,ratioSe:.045225914,tau:91.454428},
+        {delta:50,deltaFrac:.98039216,L:1530,k:1499,theta:.99802547,se:.03906846,fk:1.00663347,ratio:.99144872,ratioSe:.038811012,tau:90.337279}
+      ]
+    },
+    {
+      series:series[3], symbol:d3.symbolDiamond,
+      values:[
+        {delta:.1,deltaFrac:.09090909,L:110,k:9,hardEdge:true,theta:2.09810286,se:.10837517,sysLo:1.9351,sysHi:2.18145,fk:1.96443478,ratio:1.06804404,ratioSe:.0551788,ratioSysLo:.985068,ratioSysHi:1.11047,tau:633.039635},
+        {delta:.2,deltaFrac:.16666667,L:120,k:19,theta:1.72686461,se:.07726911,sysLo:1.68081930,sysHi:1.77141681,fk:1.69482772,ratio:1.01890274,ratioSe:.04559000,ratioSysLo:.99173460,ratioSysHi:1.04518990,tau:521.029622},
+        {delta:1,deltaFrac:.5,L:200,k:99,theta:1.26512616,se:.05134695,sysLo:1.24273,sysHi:1.292,fk:1.24727867,ratio:1.01430914,ratioSe:.04116719,ratioSysLo:.996349,ratioSysHi:1.03586,tau:381.713889}
+      ]
+    },
+    {
+      series:series[4], symbol:d3.symbolTriangle,
+      values:[
+        {delta:.1,deltaFrac:.09090909,L:11,k:0,hardEdge:true,clockScale:.49581437,theta:2.76819945,se:.17108071,sysLo:2.38211964,sysHi:2.98271567,fk:1.96443478,ratio:1.40915824,ratioSe:.08708903,ratioSysLo:1.21262342,ratioSysHi:1.51835821,tau:642.297356},
+        {delta:.2,deltaFrac:.16666667,L:12,k:1,hardEdge:true,clockScale:.49581437,theta:1.97170024,se:.08695174,sysLo:1.87708722,sysHi:1.97277011,fk:1.69482772,ratio:1.16336322,ratioSe:.05130418,ratioSysLo:1.10753418,ratioSysHi:1.16399457,tau:457.487934},
+        {delta:1,deltaFrac:.5,L:20,k:9,clockScale:.49581437,theta:1.21033218,se:.08318404,sysLo:1.14952467,sysHi:1.26405401,fk:1.24727867,ratio:.97037832,ratioSe:.06669242,ratioSysLo:.92162618,ratioSysHi:1.01344955,tau:280.829893},
+        {delta:10,deltaFrac:.90909091,L:110,k:99,clockScale:.49581437,theta:.98267800,se:.05899332,sysLo:.95475102,sysHi:1.00413838,fk:1.03216754,ratio:.95205280,ratioSe:.05715479,ratioSysLo:.92499617,ratioSysHi:.97284437,tau:228.007949},
+        {delta:50,deltaFrac:.98039216,L:510,k:499,clockScale:.49581437,theta:1.04160669,se:.05379501,sysLo:1.04160669,sysHi:1.06915209,fk:1.00663347,ratio:1.03474275,ratioSe:.05344051,ratioSysLo:1.03474275,ratioSysHi:1.06210664,tau:241.681005}
+      ]
+    },
+    {
+      series:series[5], symbol:d3.symbolStar,
+      values:[
+        {delta:.1,deltaFrac:.09090909,L:33,k:2,hardEdge:true,clockScale:.49581437,theta:2.32601476,se:.21049698,sysLo:2.19099817,sysHi:2.32601476,fk:1.96443478,ratio:1.18406311,ratioSe:.10715396,ratioSysLo:1.11533261,ratioSysHi:1.18406311,tau:1619.095540},
+        {delta:.2,deltaFrac:.16666667,L:36,k:5,hardEdge:true,clockScale:.49581437,theta:1.94236209,se:.14438620,sysLo:1.88504607,sysHi:1.95288620,fk:1.69482772,ratio:1.14605282,ratioSe:.08519226,ratioSysLo:1.11223754,ratioSysHi:1.15226154,tau:1352.042066},
+        {delta:1,deltaFrac:.5,L:60,k:29,clockScale:.49581437,theta:1.27906719,se:.07434583,sysLo:1.24119280,sysHi:1.35348733,fk:1.24727867,ratio:1.02548630,ratioSe:.05960643,ratioSysLo:.99512068,ratioSysHi:1.08515231,tau:890.334842},
+        {delta:10,deltaFrac:.90909091,L:330,k:299,clockScale:.49581437,theta:1.04879398,se:.05430726,sysLo:1.03081672,sysHi:1.09747177,fk:1.03216754,ratio:1.01610828,ratioSe:.05261478,ratioSysLo:.99869128,ratioSysHi:1.06326902,tau:730.045951},
+        {delta:50,deltaFrac:.98039216,L:1530,k:1499,clockScale:.49581437,theta:1.05767272,se:.05619852,sysLo:1.03325094,sysHi:1.06276305,fk:1.00663347,ratio:1.05070292,ratioSe:.05582819,ratioSysLo:1.02644207,ratioSysHi:1.05575970,tau:736.226279}
+      ]
+    },
+    {
+      series:series[6], symbol:d3.symbolCross,
+      values:[
+        {delta:.2,deltaFrac:.16666667,L:120,k:19,clockScale:.49581437,theta:1.71282502,se:.14342515,sysLo:1.61038067,sysHi:1.71976351,fk:1.69482772,ratio:1.01061896,ratioSe:.08462521,ratioSysLo:.95017367,ratioSysHi:1.01471288,tau:3974.218625}
+      ]
+    }
+  ];
+  const tooltip = d3.select(root).select(".tooltip");
+  const legend = d3.select(root).select(".legend");
+
+  legend.selectAll("button")
+    .data(series)
+    .join("button")
+    .attr("type", "button")
+    .attr("aria-pressed", "true")
+    .style("--series-color", d => d.color)
+      .html(d => `<span class="${d.mark === "line" ? "swatch-line" : d.mark === "square" ? "swatch-square" : d.mark === "diamond" ? "swatch-diamond" : d.mark === "triangle" ? "swatch-triangle" : d.mark === "star" ? "swatch-star" : d.mark === "cross" ? "swatch-cross" : "swatch-point"}">${d.mark === "star" ? "★" : d.mark === "cross" ? "✚" : ""}</span><span>${d.name}</span>`)
+    .on("click", function(event, d) {
+      d.visible = !d.visible;
+      d3.select(this).attr("aria-pressed", String(d.visible));
+      drawAll();
+    });
+
+  function positionTooltip(event) {
+    const bounds = root.getBoundingClientRect();
+    const width = tooltip.node().offsetWidth;
+    tooltip
+      .style("left", `${Math.min(bounds.width - width - 4, event.clientX - bounds.left + 12)}px`)
+      .style("top", `${Math.max(2, event.clientY - bounds.top - 18)}px`);
+  }
+
+  function interpolateLog(data, delta, field) {
+    if (delta < data[0].delta || delta > data[data.length-1].delta) return null;
+    const right = d3.bisector(d => d.delta).left(data, delta);
+    if (right === 0) return data[0][field];
+    if (right === data.length) return data[data.length-1][field];
+    if (data[right].delta === delta) return data[right][field];
+    const left = right - 1;
+    const fraction = (Math.log(delta)-Math.log(data[left].delta)) /
+      (Math.log(data[right].delta)-Math.log(data[left].delta));
+    return data[left][field] + fraction * (data[right][field]-data[left][field]);
+  }
+
+  function drawChart(node) {
+    const kind = node.dataset.kind;
+    const width = Math.max(330, node.getBoundingClientRect().width || 480);
+    const height = 315;
+    const margin = {top:20, right:18, bottom:52, left:68};
+    const innerWidth = width - margin.left - margin.right;
+    const innerHeight = height - margin.top - margin.bottom;
+    const fkVisible = series[0].visible;
+    const visibleSets = simSets.filter(d => d.series.visible);
+    const allSim = simSets.flatMap(d => d.values);
+    const xDomain = kind === "collapse" ? d3.extent(fkData, d => d.delta) : d3.extent(allSim, d => d.delta);
+    const x = d3.scaleLog().domain(xDomain).range([0, innerWidth]);
+    let yValues;
+    if (kind === "collapse") {
+      yValues = [];
+      if (fkVisible) yValues.push(...fkData.map(d => d.theta));
+      for (const dataset of visibleSets) {
+        yValues.push(...dataset.values.flatMap(d => [d.theta-d.se,d.theta+d.se,d.sysLo ?? d.theta-d.se,d.sysHi ?? d.theta+d.se]));
+      }
+    } else {
+      yValues = visibleSets.flatMap(dataset => dataset.values.flatMap(d => [d.ratio-d.ratioSe,d.ratio+d.ratioSe,d.ratioSysLo ?? d.ratio-d.ratioSe,d.ratioSysHi ?? d.ratio+d.ratioSe]));
+      yValues.push(1);
+    }
+    if (!yValues.length) yValues.push(1);
+    const extent = d3.extent(yValues);
+    const pad = Math.max((extent[1] - extent[0]) * .08, kind === "ratio" ? .008 : .04);
+    const y = d3.scaleLinear().domain([extent[0]-pad, extent[1]+pad]).range([innerHeight,0]).nice();
+
+    const svg = d3.select(node).selectAll("svg").data([null]).join("svg")
+      .attr("viewBox", `0 0 ${width} ${height}`)
+      .attr("role", "img")
+      .attr("aria-label", node.parentElement.querySelector("h3").textContent);
+    svg.selectAll("*").remove();
+    const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.top})`);
+    g.append("rect")
+      .attr("data-chart-frame", "")
+      .attr("width", innerWidth).attr("height", innerHeight)
+      .attr("fill", "none").attr("stroke", "var(--border)");
+
+    const xticks = width < 420
+      ? (kind === "collapse" ? [.03,.3,3,50] : [.1,1,10,50])
+      : (kind === "collapse" ? [.03,.1,1,10,50] : [.1,.3,1,10,50]);
+    g.append("g")
+      .attr("transform", `translate(0,${innerHeight})`)
+      .call(d3.axisBottom(x).tickValues(xticks).tickFormat(d3.format("~g")).tickSize(-innerHeight));
+    g.append("g")
+      .call(d3.axisLeft(y).ticks(width < 420 ? 4 : 5).tickSize(-innerWidth));
+    g.append("text")
+      .attr("class", "axis-title").attr("data-axis", "x")
+      .attr("x", innerWidth/2).attr("y", innerHeight+43)
+      .attr("text-anchor", "middle").text("δL = L/d − 1");
+    g.append("text")
+      .attr("class", "axis-title").attr("data-axis", "y")
+      .attr("transform", "rotate(-90)")
+      .attr("x", -innerHeight/2).attr("y", -51)
+      .attr("text-anchor", "middle")
+      .text(kind === "collapse" ? "one-sided dimensionless IAT Θ" : "Θsim / ΘFK");
+
+    if (kind === "collapse" && fkVisible) {
+      g.append("path")
+        .datum(fkData)
+        .attr("d", d3.line().x(d => x(d.delta)).y(d => y(d.theta)))
+        .attr("fill", "none")
+        .attr("stroke", series[0].color)
+        .attr("stroke-width", 2.5);
+    }
+    if (kind === "ratio" && fkVisible) {
+      g.append("line")
+        .attr("x1", 0).attr("x2", innerWidth)
+        .attr("y1", y(1)).attr("y2", y(1))
+        .attr("stroke", series[0].color)
+        .attr("stroke-dasharray", "5 4").attr("opacity", .7);
+    }
+
+    const guide = g.append("line")
+      .attr("data-chart-hover-guide", "")
+      .attr("y1", 0).attr("y2", innerHeight)
+      .attr("stroke", "var(--foreground)").attr("stroke-dasharray", "3 3")
+      .attr("opacity", 0);
+    const hoverMarker = g.append("g").attr("data-chart-hover-marker", "");
+    const overlay = g.append("rect")
+      .attr("data-chart-hit", "")
+      .attr("data-chart-hover-overlay", "cross-series")
+      .attr("width", innerWidth).attr("height", innerHeight)
+      .attr("fill", "transparent")
+      .style("pointer-events", fkVisible || visibleSets.length ? "all" : "none")
+      .on("pointermove", event => {
+        const [mx] = d3.pointer(event, overlay.node());
+        const delta = x.invert(mx);
+        guide.attr("x1", mx).attr("x2", mx).attr("opacity", .5);
+        hoverMarker.selectAll("*").remove();
+        const rows = [];
+        if (fkVisible) {
+          const fkValue = kind === "collapse" ? interpolateLog(fkData, delta, "theta") : 1;
+          if (fkValue !== null) {
+            hoverMarker.append("circle")
+              .attr("cx", mx).attr("cy", y(fkValue)).attr("r", 4)
+              .attr("fill", series[0].color).attr("stroke", "var(--popover)");
+            rows.push(`<div class="tooltip-row"><span class="tooltip-dot" style="--series-color:${series[0].color}"></span><span>${kind === "collapse" ? "MP/FK" : "unity"}</span><span>${d3.format(".4f")(fkValue)}</span></div>`);
+          }
+        }
+        for (const dataset of visibleSets) {
+          const field = kind === "collapse" ? "theta" : "ratio";
+          const directValue = interpolateLog(dataset.values, delta, field);
+          if (directValue === null) continue;
+          hoverMarker.append("path")
+            .attr("d", d3.symbol().type(dataset.symbol).size(65))
+            .attr("transform", `translate(${mx},${y(directValue)})`)
+            .attr("fill", dataset.series.color).attr("stroke", "var(--popover)");
+          rows.push(`<div class="tooltip-row"><span class="tooltip-dot" style="--series-color:${dataset.series.color}"></span><span>${dataset.series.id} interpolation</span><span>${d3.format(".4f")(directValue)}</span></div>`);
+        }
+        tooltip.style("display", "block").attr("aria-hidden", "false")
+          .html(`<div><strong>δL ≈ ${d3.format(".3g")(delta)}</strong></div>${rows.join("")}`);
+        positionTooltip(event);
+      })
+      .on("pointerleave", () => {
+        guide.attr("opacity", 0);
+        hoverMarker.selectAll("*").remove();
+        tooltip.style("display", "none").attr("aria-hidden", "true");
+      });
+
+    for (const dataset of visibleSets) {
+      const value = d => kind === "collapse" ? d.theta : d.ratio;
+      const error = d => kind === "collapse" ? d.se : d.ratioSe;
+      const systemLow = d => kind === "collapse" ? d.sysLo : d.ratioSysLo;
+      const systemHigh = d => kind === "collapse" ? d.sysHi : d.ratioSysHi;
+      const marks = g.append("g");
+      const groups = marks.selectAll("g")
+        .data(dataset.values).join("g");
+      groups.filter(d => d.sysLo !== undefined).append("line")
+        .attr("x1", d => x(d.delta)).attr("x2", d => x(d.delta))
+        .attr("y1", d => y(systemLow(d))).attr("y2", d => y(systemHigh(d)))
+        .attr("stroke", dataset.series.color).attr("stroke-width", 1.2)
+        .attr("stroke-dasharray", "3 3").attr("opacity", .75);
+      groups.append("line")
+        .attr("x1", d => x(d.delta)).attr("x2", d => x(d.delta))
+        .attr("y1", d => y(value(d)-error(d))).attr("y2", d => y(value(d)+error(d)))
+        .attr("stroke", dataset.series.color).attr("stroke-width", 1.7);
+      groups.append("line")
+        .attr("x1", d => x(d.delta)-5).attr("x2", d => x(d.delta)+5)
+        .attr("y1", d => y(value(d)-error(d))).attr("y2", d => y(value(d)-error(d)))
+        .attr("stroke", dataset.series.color).attr("stroke-width", 1.7);
+      groups.append("line")
+        .attr("x1", d => x(d.delta)-5).attr("x2", d => x(d.delta)+5)
+        .attr("y1", d => y(value(d)+error(d))).attr("y2", d => y(value(d)+error(d)))
+        .attr("stroke", dataset.series.color).attr("stroke-width", 1.7);
+      groups.append("path")
+        .attr("d", d3.symbol().type(dataset.symbol).size(85))
+        .attr("transform", d => `translate(${x(d.delta)},${y(value(d))})`)
+        .attr("fill", dataset.series.color)
+        .attr("stroke", "var(--popover)").attr("stroke-width", 1.5);
+      groups.filter(d => d.hardEdge).append("text")
+        .attr("x", d => x(d.delta))
+        .attr("y", d => y(systemHigh(d))-8)
+        .attr("text-anchor", "start").attr("dx", 5)
+        .text(d => `k=${d.k}`);
+      groups.append("circle")
+        .attr("data-chart-hit", "")
+        .attr("cx", d => x(d.delta)).attr("cy", d => y(value(d)))
+        .attr("r", 16).attr("fill", "transparent")
+        .style("cursor", "crosshair")
+        .on("pointerenter pointermove", (event, d) => {
+          const displayed = value(d);
+          const displayedError = error(d);
+          tooltip.style("display", "block").attr("aria-hidden", "false")
+            .html(`<div><strong>${dataset.series.id}, δL=${d.delta}, L=${d.L}, k=${d.k}</strong></div>`+
+              `<div class="tooltip-row"><span class="tooltip-dot" style="--series-color:${dataset.series.color}"></span><span>${kind === "collapse" ? "rescaled sampler" : "sampler / FK"}</span><span>${d3.format(".4f")(displayed)} ± ${d3.format(".4f")(displayedError)}</span></div>`+
+              (d.sysLo !== undefined ? `<div>window 4–12 range: ${d3.format(".4f")(systemLow(d))}–${d3.format(".4f")(systemHigh(d))}</div>` : "")+
+              (d.clockScale !== undefined ? `<div>SM multiplier: ${d3.format(".5f")(d.clockScale)}</div>` : "")+
+              (kind === "collapse" ? `<div>raw two-sided IAT: ${d3.format(".3f")(d.tau)} sweeps</div><div>FK: ${d3.format(".4f")(d.fk)}</div>` : ""));
+          positionTooltip(event);
+        })
+        .on("pointerleave", () => tooltip.style("display", "none").attr("aria-hidden", "true"));
+    }
+  }
+
+  function drawAll() {
+    root.querySelectorAll(".chart").forEach(drawChart);
+  }
+  drawAll();
+  const observer = new ResizeObserver(drawAll);
+  root.querySelectorAll(".chart").forEach(node => observer.observe(node));
+})();
+</script>

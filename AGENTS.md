@@ -6,6 +6,24 @@ This repository studies DE/SM ensemble MCMC, its small-jump Langevin limit,
 Wishart covariance spectra, and Feynman--Kac representations of population-mean
 autocorrelation.
 
+Read the root `README.md` for the single current mathematical account,
+observable/clock conventions, result map, and qualifications to older findings.
+`docs/history/` and reports beside saved results are historical records; do not
+silently promote their older claims over the current README.
+
+## Preservation
+
+- Keep simulation results, author data, and all FK results, including ignored
+  local raw traces. Ask the user before deleting possible legacy material.
+- Keep one current README at the repository root. Archive superseded notes
+  with provenance instead of maintaining competing mathematical summaries.
+- The baseline `outputs/housekeeping_preservation.json` records pre-cleanup
+  result hashes; `scripts/audit_repository.py verify` checks them.
+- Update `outputs/repository_inventory.csv` after adding results. Ignored
+  trajectories are not backed up by a Git push; report that distinction.
+- Copy temporary trajectories needed for retained results, with metadata,
+  into a durable archive before temporary storage is cleared.
+
 ## Mathematical conventions
 
 - Use `delta_L = (L-d)/d = L/d-1` unless explicitly discussing the alternative

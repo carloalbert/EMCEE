@@ -1,0 +1,346 @@
+<div id="tagged-tail-evidence-3f7a" class="tagged-tail-viz">
+  <h2>Tagged-walker ACF tail diagnostics</h2>
+  <div class="series-controls" aria-label="Toggle datasets"></div>
+  <div class="plot-grid">
+    <section>
+      <h3>Clock-normalized ACF</h3>
+      <div class="chart" data-kind="acf"></div>
+    </section>
+    <section>
+      <h3>Local log–log exponent</h3>
+      <div class="chart" data-kind="alpha"></div>
+    </section>
+    <section class="wide-panel">
+      <h3>Compensated curve</h3>
+      <div class="chart" data-kind="compensated"></div>
+    </section>
+  </div>
+  <div class="plot-key"><span class="strong-line"></span>SNR ≥ 5 <span class="faint-line"></span>noise-sensitive</div>
+  <div class="tooltip" role="tooltip" aria-hidden="true"></div>
+</div>
+
+<style>
+  #tagged-tail-evidence-3f7a {
+    position: relative;
+    width: 100%;
+    color: var(--foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  #tagged-tail-evidence-3f7a h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 650;
+  }
+  #tagged-tail-evidence-3f7a h3 {
+    margin: 10px 0 2px;
+    font-size: 13px;
+    font-weight: 620;
+  }
+  #tagged-tail-evidence-3f7a .series-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 16px;
+    min-height: 24px;
+    margin-bottom: 2px;
+  }
+  #tagged-tail-evidence-3f7a button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: var(--foreground);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 1;
+  }
+  #tagged-tail-evidence-3f7a button[aria-pressed="false"] { opacity: .4; }
+  #tagged-tail-evidence-3f7a .swatch {
+    width: 18px;
+    height: 3px;
+    background: var(--series-color);
+  }
+  #tagged-tail-evidence-3f7a .plot-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4px 22px;
+  }
+  #tagged-tail-evidence-3f7a .wide-panel { grid-column: 1 / -1; }
+  #tagged-tail-evidence-3f7a .chart { width: 100%; min-height: 270px; }
+  #tagged-tail-evidence-3f7a .wide-panel .chart { min-height: 250px; }
+  #tagged-tail-evidence-3f7a svg { display: block; width: 100%; height: auto; overflow: visible; }
+  #tagged-tail-evidence-3f7a text { fill: var(--foreground); font-size: 12px; }
+  #tagged-tail-evidence-3f7a .tick line { stroke: var(--border); stroke-opacity: .45; }
+  #tagged-tail-evidence-3f7a .tick text { fill: var(--foreground); }
+  #tagged-tail-evidence-3f7a .domain { display: none; }
+  #tagged-tail-evidence-3f7a .axis-title { font-size: 12px; fill: var(--foreground); }
+  #tagged-tail-evidence-3f7a .plot-key {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--foreground);
+    opacity: .75;
+    margin-top: -3px;
+  }
+  #tagged-tail-evidence-3f7a .strong-line,
+  #tagged-tail-evidence-3f7a .faint-line {
+    width: 20px;
+    height: 2px;
+    background: var(--foreground);
+  }
+  #tagged-tail-evidence-3f7a .faint-line { opacity: .22; margin-left: 8px; }
+  #tagged-tail-evidence-3f7a .tooltip {
+    position: absolute;
+    z-index: 20;
+    display: none;
+    pointer-events: none;
+    min-width: 174px;
+    padding: 7px 9px;
+    border: 1px solid var(--border);
+    background: var(--popover);
+    color: var(--popover-foreground);
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  #tagged-tail-evidence-3f7a .tooltip-row {
+    display: grid;
+    grid-template-columns: 8px 1fr auto;
+    align-items: center;
+    gap: 6px;
+  }
+  #tagged-tail-evidence-3f7a .tooltip-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--series-color);
+  }
+  @media (max-width: 620px) {
+    #tagged-tail-evidence-3f7a .plot-grid { grid-template-columns: 1fr; }
+    #tagged-tail-evidence-3f7a .wide-panel { grid-column: auto; }
+    #tagged-tail-evidence-3f7a .chart,
+    #tagged-tail-evidence-3f7a .wide-panel .chart { min-height: 255px; }
+  }
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script>
+(() => {
+  const root = document.getElementById("tagged-tail-evidence-3f7a");
+  const colors = ["var(--viz-series-1)", "var(--viz-series-2)", "var(--viz-series-3)"];
+  const xGrid = [1,1.04638,1.09491,1.14569,1.19883,1.25443,1.31261,1.37349,1.43719,1.50385,1.57359,1.64658,1.72295,1.80286,1.88647,1.97396,2.06552,2.16131,2.26156,2.36645,2.4762,2.59105,2.71122,2.83696,2.96854,3.10622,3.25029,3.40103,3.55877,3.72383,3.89654,4.07726,4.26636,4.46423,4.67128,4.88793,5.11464,5.35185,5.60007,5.8598,6.13157,6.41595,6.71352,7.02489,7.35071,7.69163,8.04836,8.42164,8.81224,9.22095,9.64861,10.0961,10.5644,11.0543,11.567,12.1035,12.6649,13.2523,13.8669,14.51,15.183,15.8872,16.624,17.395,18.2018,19.046,19.9294,20.8537,21.8209,22.8329,23.8919,25];
+  const seriesData = [
+    {id:"de_d10_l12",name:"DE d=10, L=12",move:"DE",d:10,L:12,k:1,half:13.1805,noise:8.31414e-5,r:[0.5,0.486106,0.472098,0.457823,0.443562,0.429201,0.414688,0.400073,0.385447,0.370848,0.356217,0.341588,0.326983,0.312432,0.297953,0.283579,0.269416,0.255389,0.241514,0.22788,0.214509,0.201381,0.188592,0.176132,0.164003,0.152274,0.140971,0.130082,0.119626,0.109635,0.100134,0.0911115,0.0825833,0.0745672,0.0670735,0.060086,0.0536017,0.0476155,0.0421208,0.0371175,0.0325658,0.0284602,0.0247894,0.0215446,0.0186786,0.0161347,0.0138975,0.0119578,0.0102762,0.00880512,0.00752968,0.00641713,0.00546263,0.00466657,0.00399168,0.00345032,0.0029946,0.0026362,0.00232985,0.00206658,0.00182857,0.00158037,0.00131779,0.00113257,0.000963729,0.000800115,0.00069967,0.000602752,0.000509244,0.000419623,0.000364387,0.000335608],a:[null,0.65076,0.65076,0.691159,0.731265,0.771118,0.771118,0.788381,0.845252,0.884879,0.924335,0.980766,0.997738,1.03699,1.07609,1.11508,1.17088,1.18771,1.28165,1.32003,1.37477,1.41276,1.50452,1.54194,1.61161,1.6857,1.7544,1.82743,1.91539,1.96659,2.05245,2.15147,2.21953,2.31469,2.42514,2.4699,2.57442,2.68559,2.75121,2.83674,2.92281,3.00074,3.05276,3.13081,3.19216,3.2386,3.2922,3.34693,3.39158,3.43007,3.44575,3.43718,3.40123,3.32869,3.23089,3.10344,3.00152,2.97207,3.00633,3.05352,3.15515,3.27738,3.37993,3.44407,3.50267,3.56116,3.50846,3.34732,3.29251,3.77747,4.12391,3.70211]},
+    {id:"de_d20_l24",name:"DE d=20, L=24",move:"DE",d:20,L:24,k:3,half:25.8028,noise:1.81399e-5,r:[0.5,0.485961,0.47183,0.457543,0.443101,0.428605,0.413984,0.399324,0.384578,0.369831,0.355074,0.340323,0.325607,0.310953,0.296384,0.281917,0.267611,0.253458,0.239505,0.225761,0.21228,0.199076,0.186174,0.173613,0.161411,0.149588,0.138176,0.127199,0.116674,0.106618,0.0970554,0.0879867,0.0794296,0.071392,0.0638769,0.0568778,0.050398,0.0444296,0.0389638,0.0339858,0.0294767,0.0254206,0.0217943,0.018575,0.0157393,0.0132586,0.0110979,0.00922931,0.00762912,0.00627268,0.00513757,0.00419779,0.00341851,0.0027754,0.00225264,0.00181997,0.00146407,0.00118879,0.000976383,0.00079618,0.000640684,0.000517134,0.000423654,0.000356611,0.000303653,0.000254251,0.000214966,0.000171914,0.000141909,0.000116767,8.30949e-5,5.55671e-5],a:[0.621449,0.651577,0.660666,0.711501,0.732309,0.75306,0.782821,0.812523,0.853796,0.892406,0.933557,0.954089,0.992609,1.06313,1.09259,1.14252,1.17196,1.24228,1.27168,1.34193,1.40063,1.47074,1.52933,1.57894,1.66907,1.72737,1.80575,1.88388,1.97304,2.05059,2.14767,2.22446,2.32912,2.42455,2.53855,2.64056,2.75231,2.85203,2.96896,3.10186,3.22128,3.36478,3.47095,3.60735,3.74985,3.86397,3.99662,4.11207,4.22185,4.31927,4.40233,4.48338,4.54426,4.58271,4.5958,4.60505,4.61705,4.61198,4.57688,4.50538,4.39067,4.27455,4.19279,4.14666,4.10318,4.15697,4.44053,5.00404,5.76158,6.31023,6.50206,6.85043]},
+    {id:"sm_d20_l22",name:"SM d=20, L=22",move:"SM",d:20,L:22,k:1,half:125.978,noise:0.000122489,r:[0.5,0.486593,0.473038,0.45934,0.445512,0.431573,0.417533,0.403414,0.389232,0.375005,0.36075,0.346489,0.33224,0.318026,0.303874,0.289809,0.275852,0.262026,0.248359,0.234862,0.221569,0.208518,0.195729,0.183231,0.171037,0.159195,0.147725,0.136636,0.125941,0.115675,0.105875,0.0965377,0.0876813,0.0793044,0.0714313,0.0640762,0.0572314,0.0508845,0.0450252,0.0396784,0.0347955,0.030372,0.0263673,0.0227756,0.0195756,0.016751,0.0142649,0.0120422,0.0101307,0.0085305,0.00716377,0.00599895,0.0050201,0.00421061,0.00356014,0.00303806,0.00258283,0.00219543,0.00187959,0.00162873,0.00143048,0.00126219,0.00113169,0.00100152,0.000828498,0.00072736,0.000624343,0.000648419,0.000727962,0.000716647,0.000703642,0.000682114],a:[0.594754,0.618557,0.640012,0.665415,0.694735,0.72171,0.749093,0.779878,0.812802,0.843436,0.87848,0.91473,0.95218,0.991439,1.03215,1.07353,1.11641,1.163,1.2121,1.26137,1.31852,1.37312,1.4352,1.49187,1.55719,1.62332,1.69064,1.76348,1.83974,1.91956,2.00391,2.08722,2.1732,2.2626,2.35413,2.45231,2.54631,2.64463,2.74569,2.84911,2.95619,3.06166,3.17359,3.28616,3.39892,3.5016,3.59908,3.6835,3.75723,3.80815,3.82707,3.81473,3.78286,3.74393,3.68182,3.58622,3.47067,3.3383,3.16781,3.0972,3.04114,3.01397,2.93737,2.61567,2.17486,1.70666,1.19984,0.94708,0.835275,0.818042,1.1165,1.94128]}
+  ];
+
+  seriesData.forEach((series, index) => {
+    series.color = colors[index];
+    series.visible = true;
+    series.points = xGrid.map((x, i) => ({
+      x,
+      r: series.r[i],
+      alpha: series.a[i],
+      compensated: x * x * x * series.r[i],
+      snr: series.r[i] / series.noise
+    }));
+  });
+
+  const controls = d3.select(root).select(".series-controls");
+  controls.selectAll("button")
+    .data(seriesData)
+    .join("button")
+    .attr("type", "button")
+    .attr("aria-pressed", "true")
+    .style("--series-color", d => d.color)
+    .html(d => `<span class="swatch"></span><span>${d.name} · k=${d.k}</span>`)
+    .on("click", function(event, d) {
+      d.visible = !d.visible;
+      d3.select(this).attr("aria-pressed", String(d.visible));
+      drawAll();
+    });
+
+  const tooltip = d3.select(root).select(".tooltip");
+  const metric = {
+    acf: {key: "r", yTitle: "walker self-ACF R(x)", logY: true, format: d3.format(".3g")},
+    alpha: {key: "alpha", yTitle: "local exponent αeff", logY: false, format: d3.format(".2f")},
+    compensated: {key: "compensated", yTitle: "x³ R(x)", logY: false, format: d3.format(".3g")}
+  };
+
+  function drawChart(node) {
+    const kind = node.dataset.kind;
+    const spec = metric[kind];
+    const width = Math.max(330, node.getBoundingClientRect().width || 480);
+    const height = kind === "compensated" ? 250 : 270;
+    const margin = {top: 13, right: 16, bottom: 48, left: width < 420 ? 61 : 68};
+    const innerWidth = width - margin.left - margin.right;
+    const innerHeight = height - margin.top - margin.bottom;
+    const visible = seriesData.filter(d => d.visible);
+    const values = visible.flatMap(s => s.points
+      .filter(p => Number.isFinite(p[spec.key]) && p[spec.key] > (spec.logY ? 0 : -Infinity))
+      .map(p => p[spec.key]));
+    if (!values.length) values.push(0, 1);
+
+    const x = d3.scaleLog().domain([1, 25]).range([0, innerWidth]);
+    let y;
+    if (spec.logY) {
+      const extent = d3.extent(values);
+      y = d3.scaleLog().domain([extent[0] / 1.35, extent[1] * 1.2]).range([innerHeight, 0]).nice();
+    } else {
+      const extent = d3.extent(values.concat(kind === "alpha" ? [3] : []));
+      const pad = Math.max((extent[1] - extent[0]) * .1, .25);
+      y = d3.scaleLinear().domain([Math.min(0, extent[0] - pad), extent[1] + pad]).range([innerHeight, 0]).nice();
+    }
+
+    const svg = d3.select(node).selectAll("svg").data([null]).join("svg")
+      .attr("viewBox", `0 0 ${width} ${height}`)
+      .attr("role", "img")
+      .attr("aria-label", node.parentElement.querySelector("h3").textContent);
+    svg.selectAll("*").remove();
+    const g = svg.append("g").attr("transform", `translate(${margin.left},${margin.top})`);
+    g.append("rect")
+      .attr("data-chart-frame", "")
+      .attr("width", innerWidth)
+      .attr("height", innerHeight)
+      .attr("fill", "none")
+      .attr("stroke", "var(--border)");
+
+    g.append("rect")
+      .attr("x", x(5))
+      .attr("width", x(8) - x(5))
+      .attr("height", innerHeight)
+      .attr("fill", "var(--foreground)")
+      .attr("opacity", .035);
+
+    const xticks = width < 420 ? [1, 5, 10, 25] : [1, 2, 5, 10, 20];
+    const xAxis = d3.axisBottom(x).tickValues(xticks).tickFormat(d3.format("~g")).tickSize(-innerHeight);
+    const yAxis = spec.logY
+      ? d3.axisLeft(y).ticks(width < 420 ? 4 : 5, ".0e").tickSize(-innerWidth)
+      : d3.axisLeft(y).ticks(width < 420 ? 4 : 5).tickSize(-innerWidth);
+    g.append("g").attr("transform", `translate(0,${innerHeight})`).call(xAxis);
+    g.append("g").call(yAxis);
+
+    g.append("text")
+      .attr("class", "axis-title")
+      .attr("data-axis", "x")
+      .attr("x", innerWidth / 2)
+      .attr("y", innerHeight + 40)
+      .attr("text-anchor", "middle")
+      .text("scaled lag x = t / t½");
+    g.append("text")
+      .attr("class", "axis-title")
+      .attr("data-axis", "y")
+      .attr("transform", "rotate(-90)")
+      .attr("x", -innerHeight / 2)
+      .attr("y", -margin.left + 14)
+      .attr("text-anchor", "middle")
+      .text(spec.yTitle);
+
+    if (kind === "alpha") {
+      g.append("line")
+        .attr("x1", 0).attr("x2", innerWidth)
+        .attr("y1", y(3)).attr("y2", y(3))
+        .attr("stroke", "var(--foreground)")
+        .attr("stroke-dasharray", "5 4")
+        .attr("opacity", .7);
+      g.append("text")
+        .attr("x", innerWidth - 4).attr("y", y(3) - 6)
+        .attr("text-anchor", "end").text("α = 3");
+    }
+    if (kind === "acf") {
+      const ref = [{x: 4.7, y: 7.3 / Math.pow(4.7, 3)}, {x: 14, y: 7.3 / Math.pow(14, 3)}];
+      g.append("path")
+        .datum(ref)
+        .attr("d", d3.line().x(d => x(d.x)).y(d => y(d.y)))
+        .attr("fill", "none")
+        .attr("stroke", "var(--foreground)")
+        .attr("stroke-dasharray", "5 4")
+        .attr("opacity", .65);
+      g.append("text")
+        .attr("x", x(13.5)).attr("y", y(7.3 / Math.pow(13.5, 3)) - 6)
+        .attr("text-anchor", "end").text("slope −3");
+    }
+
+    const line = d3.line()
+      .defined(p => Number.isFinite(p[spec.key]))
+      .x(p => x(p.x))
+      .y(p => y(p[spec.key]));
+    visible.forEach(series => {
+      g.append("path")
+        .datum(series.points)
+        .attr("d", line)
+        .attr("fill", "none")
+        .attr("stroke", series.color)
+        .attr("stroke-width", 1.5)
+        .attr("opacity", .2);
+      g.append("path")
+        .datum(series.points.filter(p => p.snr >= 5))
+        .attr("d", line)
+        .attr("fill", "none")
+        .attr("stroke", series.color)
+        .attr("stroke-width", 2.25);
+    });
+
+    const guide = g.append("line")
+      .attr("data-chart-hover-guide", "")
+      .attr("y1", 0).attr("y2", innerHeight)
+      .attr("stroke", "var(--foreground)")
+      .attr("stroke-dasharray", "3 3")
+      .attr("opacity", 0);
+    const markerLayer = g.append("g").attr("data-chart-hover-marker", "");
+    const bisector = d3.bisector(d => d.x).center;
+    const overlay = g.append("rect")
+      .attr("data-chart-hit", "")
+      .attr("data-chart-hover-overlay", "cross-series")
+      .attr("width", innerWidth)
+      .attr("height", innerHeight)
+      .attr("fill", "transparent")
+      .style("cursor", "crosshair");
+
+    overlay.on("pointermove", event => {
+      const [mx] = d3.pointer(event, overlay.node());
+      const cursorX = Math.max(1, Math.min(25, x.invert(mx)));
+      guide.attr("x1", x(cursorX)).attr("x2", x(cursorX)).attr("opacity", .55);
+      const rows = [];
+      markerLayer.selectAll("*").remove();
+      visible.forEach(series => {
+        const index = bisector(series.points, cursorX);
+        const point = series.points[index];
+        if (!point || !Number.isFinite(point[spec.key])) return;
+        rows.push({series, point});
+        markerLayer.append("circle")
+          .attr("cx", x(point.x)).attr("cy", y(point[spec.key]))
+          .attr("r", 4).attr("fill", series.color)
+          .attr("stroke", "var(--popover)").attr("stroke-width", 1.5);
+      });
+      tooltip
+        .style("display", "block")
+        .attr("aria-hidden", "false")
+        .html(`<div><strong>x = ${d3.format(".2f")(cursorX)}</strong></div>` + rows.map(({series, point}) =>
+          `<div class="tooltip-row"><span class="tooltip-dot" style="--series-color:${series.color}"></span><span>${series.name}</span><span>${spec.format(point[spec.key])}</span></div>`
+        ).join(""));
+      const rootRect = root.getBoundingClientRect();
+      const eventX = event.clientX - rootRect.left;
+      const eventY = event.clientY - rootRect.top;
+      const tipWidth = tooltip.node().offsetWidth;
+      tooltip.style("left", `${Math.min(rootRect.width - tipWidth - 4, eventX + 12)}px`)
+        .style("top", `${Math.max(2, eventY - 16)}px`);
+    }).on("pointerleave", () => {
+      guide.attr("opacity", 0);
+      markerLayer.selectAll("*").remove();
+      tooltip.style("display", "none").attr("aria-hidden", "true");
+    });
+  }
+
+  function drawAll() {
+    root.querySelectorAll(".chart").forEach(drawChart);
+  }
+  drawAll();
+  const observer = new ResizeObserver(() => drawAll());
+  root.querySelectorAll(".chart").forEach(node => observer.observe(node));
+})();
+</script>

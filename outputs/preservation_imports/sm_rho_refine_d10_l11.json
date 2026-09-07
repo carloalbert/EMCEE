@@ -1,0 +1,182 @@
+[
+  {
+    "bytes": 60448,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_1.0/metadata.csv",
+    "sha256": "eaaf3df504040b18bba739038f00de32fd6519d77ed6779ba9d649d965c6b2c0",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_1.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_1.0/trace_delta_0p1.bin",
+    "sha256": "d86700aa6be1389d3fb7856de7778ca23a04bcee559ec6b50698ee89a8c4c34f",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_1.0/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61334,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_1.75/metadata.csv",
+    "sha256": "ba63c7367da339c63450e7406e0699982e057b50190173430d0f77a059d694f9",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_1.75/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_1.75/trace_delta_0p1.bin",
+    "sha256": "3b42db6bbc58ca2508874a36a8c5e829dd318923d133183db98aaf043c9972f5",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_1.75/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60331,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.0/metadata.csv",
+    "sha256": "eea7f6ce08921be30387166d4cce8e1cf7623045178c806673b884ba118bf779",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.0/trace_delta_0p1.bin",
+    "sha256": "8f815f6752a64061cf9c7508ebc68f571654bc631a0d2b5f45c8cfc07df2141f",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.0/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 65270,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.1363532557/metadata.csv",
+    "sha256": "0063be008e46f2bd46e12edc1ee5fba4601e6fc9985252453293cd994baf8bc6",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.1363532557/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.1363532557/trace_delta_0p1.bin",
+    "sha256": "43e12f41c407dc3ff78c64afbd66d5355dce26393da77365f72c3f38ac32ed5c",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.1363532557/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61190,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.25/metadata.csv",
+    "sha256": "1a546c831966b63f3d7e7f465e068cef30ccd7c1b29bcd9dcf089d51bcf625ea",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.25/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.25/trace_delta_0p1.bin",
+    "sha256": "f2709422320490b4f1650c4ea7f22456de161ee6ace0e88b5483a4592da85c29",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.25/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60862,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.5/metadata.csv",
+    "sha256": "51124dc8ac48fe6d0cd3b82a0837dcec4bed324d5427c49e7044d753d050fcbd",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.5/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.5/trace_delta_0p1.bin",
+    "sha256": "b8dc385a3da836305ae10b93de556e7eac48f49c25e53b22afff506451594286",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.5/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61344,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.75/metadata.csv",
+    "sha256": "9bef798ace7240ffb2869b4624353251892663ae4e6e645ae097885e5452f749",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.75/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_2.75/trace_delta_0p1.bin",
+    "sha256": "bd670c484cd19a8306ddd07c45a9c775243f13c98c3b898ea29fcc1a5937b92b",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_2.75/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60889,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.0/metadata.csv",
+    "sha256": "22878becce38f29403f9369e51c1e929d321de52a74af02270deb4bcf1a5ca18",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.0/trace_delta_0p1.bin",
+    "sha256": "b13a32ca350ea714502b6f848bbd192e9e000920d1f69507a57a43d569eea970",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.0/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61368,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.25/metadata.csv",
+    "sha256": "e159676a3fd26deeb190082581a503f64b1ee420f8e07efa09adc67597d50e0a",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.25/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.25/trace_delta_0p1.bin",
+    "sha256": "f82a985682bf3b774364a015df3176e3f0de9a29d1a75a3fd2fc8e34027aef53",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.25/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60846,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.5/metadata.csv",
+    "sha256": "07dd1d6cb01b784a7e214c259e4d36c537dd8df9a692a85d7502f6c3a94639c3",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.5/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.5/trace_delta_0p1.bin",
+    "sha256": "e7a2665108ab3d5f59dbeba9db25f3628342c1879cb254ae552c42c99b0b88d5",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.5/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61364,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.75/metadata.csv",
+    "sha256": "f55126dc622374b7d81442cf5fff5a3d9a2623c2ba3a88e0c6fdd2dc91405770",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.75/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_3.75/trace_delta_0p1.bin",
+    "sha256": "a2d4a790056e9d231dda02f4adb460f96255d78dd8ccf22c3dead174ff4c79fa",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_3.75/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60325,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_4.0/metadata.csv",
+    "sha256": "ae31c85a2ffeb48cfb9524e6b29e26078cf2e7c4a2b13432fba6173a9d32161d",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_4.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_4.0/trace_delta_0p1.bin",
+    "sha256": "cf03846b50ff6e61e1d9dbed0787b54a5c118e78a5819e6d3bbb4b8280aefa54",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_4.0/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60865,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_4.5/metadata.csv",
+    "sha256": "92840e8ac6d13d34cc57e3e8d87c1ac9652962ff18f9883f605b42427375dc5a",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_4.5/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_4.5/trace_delta_0p1.bin",
+    "sha256": "8e3967f742b0420b7df585b2265444af06204864d5a5ae947d47dd570960e0ff",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_4.5/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 60979,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_5.0/metadata.csv",
+    "sha256": "c1ac00d94eefbeda22e0f52adf7a32ef4a1ca887c82c0cbcdad6f992ffedd169",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_5.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_5.0/trace_delta_0p1.bin",
+    "sha256": "e879c24584bcde118b995bb496f7a0da9127709582a9d108c0fd01da72de5cad",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_5.0/trace_delta_0p1.bin"
+  },
+  {
+    "bytes": 61011,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_6.0/metadata.csv",
+    "sha256": "939142e955fd150e1a2e082021331be93905f262a56a3d765c95a39b04273b11",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_6.0/metadata.csv"
+  },
+  {
+    "bytes": 268435456,
+    "destination": "outputs/archive/rescued_2026-09-07/sm_rho_refine_d10_l11/rho_6.0/trace_delta_0p1.bin",
+    "sha256": "9661bde227d1711b1558fb7ee88bd9b45c51d3c5f973f3022d4fbac09327af69",
+    "source": "/private/tmp/sm_rho_refine_d10_l11/rho_6.0/trace_delta_0p1.bin"
+  }
+]

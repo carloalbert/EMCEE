@@ -1,0 +1,33 @@
+<div id="acf-loglog-128" style="width:100%; position:relative;">
+  <svg role="img" aria-labelledby="acf128-title acf128-desc" viewBox="0 0 736 470" style="display:block;width:100%;height:auto;overflow:visible">
+    <title id="acf128-title">Log-log ACF comparison using 128 direct DE replicas</title>
+    <desc id="acf128-desc">The smoother direct DE curve closely follows the dynamic finite-dimensional FK curve through its main decay and lies modestly above it in the tail.</desc>
+    <g id="acf128-plot"></g>
+  </svg>
+  <div id="acf128-tooltip" class="tooltip text-small" style="position:absolute;display:none;pointer-events:none;z-index:2"></div>
+</div>
+<script>
+(() => {
+  const root=document.getElementById('acf-loglog-128'), plot=document.getElementById('acf128-plot'), tip=document.getElementById('acf128-tooltip');
+  const data=[[1,.991423,.005316,.992412],[2,.983026,.005312,.984899],[3,.974793,.005308,.977478],[4,.966719,.005303,.97015],[5,.958811,.005299,.962921],[6,.951059,.005296,.955799],[7,.943454,.005293,.948783],[8,.935986,.005289,.941875],[9,.928663,.005286,.935091],[10,.921475,.005283,.928405],[11,.914413,.00528,.921805],[12,.907472,.005277,.915276],[13,.900649,.005274,.908821],[14,.893934,.005271,.902446],[15,.88733,.005268,.896156],[16,.880839,.005264,.889952],[17,.874451,.005261,.883837],[18,.868171,.005257,.877806],[19,.861992,.005253,.871847],[20,.855905,.005249,.865965],[21,.849913,.005245,.860151],[23,.838218,.005237,.848708],[25,.826894,.005227,.837532],[27,.815904,.005218,.826693],[30,.799981,.005202,.810924],[33,.784699,.005188,.795665],[35,.774845,.005179,.785765],[39,.755875,.005163,.766634],[43,.737809,.005149,.748282],[48,.716421,.005127,.726374],[51,.704178,.005113,.713757],[56,.684669,.005088,.693607],[63,.65905,.005054,.667144],[70,.635156,.005018,.642405],[78,.609659,.004977,.616019],[86,.585998,.004937,.591522],[96,.55867,.004903,.562739],[107,.530977,.004876,.533476],[119,.503161,.004843,.504069],[133,.473468,.004798,.472863],[148,.444554,.004746,.442659],[165,.414844,.004671,.411714],[183,.386253,.004581,.382151],[204,.35604,.00448,.351582],[227,.326584,.004438,.322016],[253,.297135,.004404,.292842],[282,.268907,.004336,.264314],[314,.242056,.004274,.236987],[350,.215695,.004268,.210827],[389,.19206,.004154,.186697],[434,.169879,.004116,.163133],[483,.149371,.004072,.141745],[537,.129435,.00394,.122286],[598,.110826,.003791,.104371],[666,.096261,.003729,.088208],[742,.081846,.003776,.073599],[826,.068897,.003562,.060977],[920,.057825,.003366,.049793],[1024,.050494,.00336,.040324],[1140,.041951,.003314,.032305],[1270,.032595,.003299,.025251],[1414,.020302,.003212,.019428],[1492,.018397,.003257,.016943],[1574,.018256,.003479,.01468],[1661,.016889,.003454,.0127],[1753,.015264,.003354,.010975],[1850,.015315,.003209,.009434],[1952,.013106,.003274,.008016],[2060,.010324,.003353,.006703],[2173,.008949,.003316,.005579],[2293,.00853,.003022,.004763],[2420,.005367,.003018,.004763],[2553,.004029,.00301,.004763],[2694,.004076,.003174,.004763],[2843,.003112,.003332,.004763]];
+  const NS='http://www.w3.org/2000/svg',W=736,H=470,m={l:72,r:24,t:28,b:62},iw=W-m.l-m.r,ih=H-m.t-m.b,xmax=3000,ymin=.003;
+  const lx=v=>m.l+Math.log10(v)/Math.log10(xmax)*iw, ly=v=>m.t+(0-Math.log10(v))/(0-Math.log10(ymin))*ih;
+  const add=(name,a={},text='')=>{const n=document.createElementNS(NS,name);Object.entries(a).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;plot.appendChild(n);return n};
+  const fg='var(--foreground)',muted='var(--muted-foreground)',grid='var(--border)',de='var(--viz-series-1)',fk='var(--viz-series-2)';
+  [1,10,100,1000,3000].forEach(v=>{const x=lx(v);add('line',{x1:x,y1:m.t,x2:x,y2:H-m.b,stroke:grid,'stroke-width':1});add('text',{x,y:H-m.b+23,fill:muted,'text-anchor':'middle','font-size':12},String(v))});
+  [1,.3,.1,.03,.01,.003].forEach(v=>{const y=ly(v);add('line',{x1:m.l,y1:y,x2:W-m.r,y2:y,stroke:grid,'stroke-width':1});add('text',{x:m.l-10,y:y+4,fill:muted,'text-anchor':'end','font-size':12},String(v))});
+  add('text',{x:m.l+iw/2,y:H-13,fill:fg,'text-anchor':'middle','font-size':13},'DE sweeps');
+  add('text',{x:18,y:m.t+ih/2,fill:fg,'text-anchor':'middle','font-size':13,transform:`rotate(-90 18 ${m.t+ih/2})`},'normalized population-mean ACF');
+  const path=i=>data.map((d,j)=>(j?'L':'M')+lx(d[0]).toFixed(2)+','+ly(d[i]).toFixed(2)).join(' ');
+  const upper=data.map((d,j)=>(j?'L':'M')+lx(d[0]).toFixed(2)+','+ly(Math.min(1,d[1]+d[2])).toFixed(2)).join(' ');
+  const lower=[...data].reverse().map(d=>'L'+lx(d[0]).toFixed(2)+','+ly(Math.max(ymin,d[1]-d[2])).toFixed(2)).join(' ');
+  add('path',{d:upper+lower+'Z',fill:de,'fill-opacity':.12,stroke:'none'});
+  add('path',{d:path(1),fill:'none',stroke:de,'stroke-width':2.5,'stroke-linejoin':'round'});
+  add('path',{d:path(3),fill:'none',stroke:fk,'stroke-width':2.5,'stroke-dasharray':'8 5','stroke-linejoin':'round'});
+  add('line',{x1:94,y1:48,x2:129,y2:48,stroke:de,'stroke-width':2.5});add('text',{x:137,y:52,fill:fg,'font-size':12},'direct DE, 128 replicas');
+  add('line',{x1:94,y1:70,x2:129,y2:70,stroke:fk,'stroke-width':2.5,'stroke-dasharray':'8 5'});add('text',{x:137,y:74,fill:fg,'font-size':12},'dynamic FK, γ = 0.09387');
+  const focus=add('line',{y1:m.t,y2:H-m.b,stroke:muted,'stroke-width':1,'stroke-dasharray':'3 3',visibility:'hidden'}),overlay=add('rect',{x:m.l,y:m.t,width:iw,height:ih,fill:'transparent'});
+  overlay.addEventListener('mousemove',e=>{const box=root.getBoundingClientRect(),sx=(e.clientX-box.left)/box.width*W;let b=data[0];for(const d of data)if(Math.abs(lx(d[0])-sx)<Math.abs(lx(b[0])-sx))b=d;const x=lx(b[0]);focus.setAttribute('x1',x);focus.setAttribute('x2',x);focus.setAttribute('visibility','visible');tip.style.display='block';tip.textContent=`${b[0]} sweeps · DE ${b[1].toFixed(4)} ± ${b[2].toFixed(4)} · FK ${b[3].toFixed(4)}`;tip.style.left=Math.min(box.width-285,Math.max(4,x/W*box.width+8))+'px';tip.style.top=Math.max(4,ly(Math.max(b[1],b[3]))/H*box.height-34)+'px'});
+  overlay.addEventListener('mouseleave',()=>{focus.setAttribute('visibility','hidden');tip.style.display='none'});
+})();
+</script>
