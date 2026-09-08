@@ -1,0 +1,6 @@
+{
+  "max_absolute_32_vs_64_directions": 1.0561752247215117e-05,
+  "max_absolute_native_independent_reference_change": 0.008278194117690194,
+  "raw_replicas": 2048,
+  "all_paired_initial_populations_verified": true
+}

@@ -485,7 +485,17 @@ A typical mode-counting estimate `sum_{j<=d}1/(k+j)~log[d/(k+1)]` concerns a
 different double-limit sector from that ultimate rare-event tail. Static tests
 excluding the lowest levels cannot decide the latter. The ACF of the smallest
 eigenvalue itself is yet another observable; its one-time density cannot fix
-its dynamical exponent. Earlier suggestions of a `3/2` exponent are unproved.
+its dynamical exponent. A [joint-operator derivation dated 2026-09-08](outputs/gaussian_acf_hard_edge_20260908/DERIVATION.md)
+identifies the isolated-smallest-eigenvalue continuum threshold
+`E_*=gamma²(L-d)²/(4L)` in the common-covariance diffusion. Regular,
+nonresonant matching with nonzero mean-observable overlap predicts a
+`t^-3/2 exp(-E_*t)` continuum contribution. An exact positive-supersolution
+bound excludes spectrum below this threshold for `L-d=1,2`; a variational
+bound puts the spectral bottom below it for `L-d>=5`. The threshold power
+still requires a scattering/matching argument, and must not be asserted
+as the leading tail for every fixed gap or for the original samplers.
+Matching a continuum-controlled tail to the collective `1/s` regime suggests
+`R(t)~d^-1 F_(L-d)(gamma²t/L)` and retains the logarithmic dimensionless IAT.
 
 At fixed positive `delta_L`, direct data support scalar-clock DE/SM
 universality subject to diffusion and finite-d corrections. At fixed `k=O(1)`,
@@ -520,7 +530,157 @@ saved CSVs and metadata retain precision and run settings.
   This local repository is EMCEE, not that codebase. Local scripts and results
   record what was tested; no current remote-code audit is implied.
 
+### Fig. 1: numerical protocol and run counts
+
+This section specifies the simulations selected for the **current local
+78-point Fig. 1**, completed on 2026-09-08. The table is taken from
+[points.csv](outputs/figure1_20260907/points.csv) and checked against every
+selected run's `config.txt`, completion marker, replica records, and raw trace
+count. It includes the longer replacement SM runs selected by
+[point_overrides.json](outputs/figure1_20260907/point_overrides.json), rather
+than the superseded shorter estimates or the older Overleaf version.
+
+**Target and initialization.** The target is the d-dimensional standard
+Gaussian, `N(0,I_d)`. Each replica starts with L independent draws from this
+target, so the population starts at exact product equilibrium. There is no
+discarded burn-in. Replicas have separate random seeds; the saved per-replica
+seed is the campaign base seed plus `1,000,003 * replica_index`.
+
+**Moves and time unit.** DE uses the difference multiplier
+`z=2.38/sqrt(2d)` with distinct ordered partner walkers, excluding the walker
+being updated. SM uses `a=1+2.151/sqrt(d)` and the standard stretch proposal
+with density proportional to `z^(-1/2)` on `[1/a,a]`, including its
+`z^(d-1)` Metropolis-Hastings Jacobian factor. A **population update**, or
+**sweep**, means one complete ordered sequential pass over all L walkers:
+exactly L proposals, including rejected proposals. It does not mean one
+single-walker proposal or one accepted move.
+
+In the table, **T is the number of population updates per replica** and
+**R is the number of independent replicas**. Thus a move's total work for
+one `(d,L)` entry is `R*T` population updates, or `R*T*L` individual-walker
+proposals. The gap is `l=(L-d)/d`; the alternative convention is
+`delta_frac=(L-d)/L=l/(1+l)` and both are saved in the configurations.
+
+| d | L | l | DE: T per replica | DE: R | SM: T per replica | SM: R |
+|---:|---:|---:|---:|---:|---:|---:|
+| 10 | 12 | 0.2 | 65,536 | 64 | 65,536 | 64 |
+| 10 | 13 | 0.3 | 65,536 | 64 | 65,536 | 64 |
+| 10 | 15 | 0.5 | 32,768 | 64 | 32,768 | 64 |
+| 10 | 20 | 1 | 32,768 | 64 | 32,768 | 64 |
+| 10 | 30 | 2 | 32,768 | 64 | 32,768 | 64 |
+| 10 | 60 | 5 | 32,768 | 64 | 131,072 | 128 |
+| 10 | 110 | 10 | 32,768 | 64 | 131,072 | 128 |
+| 20 | 22 | 0.1 | 131,072 | 64 | 131,072 | 64 |
+| 20 | 24 | 0.2 | 131,072 | 64 | 131,072 | 64 |
+| 20 | 26 | 0.3 | 131,072 | 64 | 131,072 | 64 |
+| 20 | 30 | 0.5 | 65,536 | 64 | 65,536 | 64 |
+| 20 | 40 | 1 | 65,536 | 64 | 65,536 | 64 |
+| 20 | 60 | 2 | 65,536 | 64 | 65,536 | 64 |
+| 20 | 120 | 5 | 65,536 | 64 | 65,536 | 64 |
+| 20 | 220 | 10 | 65,536 | 64 | 65,536 | 64 |
+| 30 | 33 | 0.1 | 65,536 | 64 | 65,536 | 64 |
+| 30 | 36 | 0.2 | 65,536 | 64 | 65,536 | 64 |
+| 30 | 39 | 0.3 | 65,536 | 64 | 65,536 | 64 |
+| 30 | 45 | 0.5 | 32,768 | 64 | 32,768 | 64 |
+| 30 | 60 | 1 | 32,768 | 64 | 32,768 | 64 |
+| 30 | 90 | 2 | 32,768 | 64 | 32,768 | 64 |
+| 30 | 180 | 5 | 32,768 | 64 | 32,768 | 64 |
+| 50 | 55 | 0.1 | 131,072 | 64 | 131,072 | 64 |
+| 50 | 60 | 0.2 | 131,072 | 64 | 131,072 | 64 |
+| 50 | 65 | 0.3 | 131,072 | 64 | 131,072 | 64 |
+| 50 | 75 | 0.5 | 65,536 | 64 | 65,536 | 64 |
+| 50 | 100 | 1 | 65,536 | 64 | 65,536 | 64 |
+| 50 | 150 | 2 | 65,536 | 64 | 65,536 | 64 |
+| 50 | 300 | 5 | 65,536 | 64 | 65,536 | 64 |
+| 50 | 550 | 10 | 65,536 | 64 | 65,536 | 64 |
+| 100 | 105 | 0.05 | 131,072 | 64 | 131,072 | 64 |
+| 100 | 110 | 0.1 | 131,072 | 64 | 131,072 | 64 |
+| 100 | 120 | 0.2 | 131,072 | 64 | 131,072 | 64 |
+| 100 | 130 | 0.3 | 131,072 | 64 | 131,072 | 64 |
+| 100 | 150 | 0.5 | 65,536 | 64 | 65,536 | 64 |
+| 100 | 200 | 1 | 65,536 | 64 | 65,536 | 64 |
+| 100 | 300 | 2 | 65,536 | 64 | 65,536 | 64 |
+| 100 | 600 | 5 | 65,536 | 64 | 65,536 | 64 |
+| 100 | 1100 | 10 | 65,536 | 64 | 65,536 | 64 |
+
+These selected runs total **5,120 replica trajectories**, **402,653,184
+population updates**, and **51,711,574,016 individual-walker proposals**.
+These totals exclude pilots, replay checks, older tunings, and superseded
+trajectories. In particular, SM `(d,L)=(10,60)` and `(10,110)` use only the
+128-replica, 131,072-update validation runs; they are not pooled with their
+original 64-replica, 32,768-update runs.
+
+**Recording and estimation.** Julia performs the simulation in Float64 and
+records all d coordinates of the population mean as Float32 after every
+sweep, with no thinning. The known equilibrium mean zero and variance `1/L`
+normalize each coordinate's ACF. FFT lag products are divided by the number
+of available time pairs. Coordinate ACFs are averaged **within each replica**,
+then across replicas; d coordinates are not counted as d independent runs.
+The plotted two-sided discrete IAT is `tau(W)=1+2*sum_{t=1}^W R(t)`, using
+a self-consistent window factor 16 (`W >= 16*tau(W)`). Error bars are one
+standard error across independent replica contributions at that common window.
+Window-factor and half-run diagnostics are retained separately. The run
+length T is distinct from the selected correlation window W; finite-window
+error bars do not include possible unobserved-tail bias.
+
+The plotted ordinate is `tau/(d*c_s)`, with `c_DE=1` and the single saved
+`c_SM=4.530289395983128`; this rescaling does not change the update counts.
+Its calibration and the analytical-curve quadrature checks are described
+below and in the [figure notes](outputs/figure1_20260907/FIGURE_NOTES.md).
+The driver is [simulate_figure1.jl](scripts/simulate_figure1.jl), with analysis
+in [analyze_figure1.py](scripts/analyze_figure1.py). The selected raw runs are
+under `simulation_data/figure1_20260907/`, except the two SM replacements in
+`simulation_data/figure1_validation_20260907/`. Raw traces and their hashes
+are retained locally; they are excluded from Git and are not backed up by
+a Git push.
+
 ### Mean-IAT collapse
+
+**Fig. 1 refresh, 2026-09-07.** The paper-facing figure is now in
+[outputs/figure1_20260907/](outputs/figure1_20260907/). The local revision
+completed on 2026-09-08 contains 78 fresh points for DE and SM at
+`d=10,20,30,50,100`, using the paper's notation
+`l=(L-d)/d` and SM tuning `a=1+2.151/sqrt(d)`. These SM runs must not be
+pooled with the older `rho=1` results below. The plotted analytical curve is
+`G(l)=4*Theta(l)/(2.38^2*a_DE(2.38))`, with `c_DE=1`. One empirical SM
+clock `c_SM=4.5303 +/- 0.0567` is calibrated only from matched `d=100`
+DE/SM IAT ratios at `l=1,2`, then used at every dimension and gap.
+This is a ratio of IAT clocks in `tau/(d*c_s)`, not the earlier mobility
+multiplier near one half. Lower-dimensional SM points show resolved offsets;
+one clock does not yield an exact collapse at every finite dimension.
+The added `d=100,l=5,10` points use the unchanged clock as validation.
+At `l=10`, DE gives `tau/d=3.130 +/- 0.025`, while SM gives
+`tau/(d*c_SM)=3.001 +/- 0.046`, compared with the curve value 3.114.
+The original 42-point figure and summaries are preserved in
+`outputs/figure1_20260907/baseline_42_points_20260907/`.
+The local figure replaces SM `d=10,l=5,10` with the independent longer-run
+estimates `129.623 +/- 0.991` and `126.170 +/- 0.885` sweeps. Sources are
+recorded in `point_overrides.json` and the validation campaign manifest.
+The previous 46-point version is preserved in
+`baseline_46_points_before_d10_validation_20260907/`; Overleaf still has that
+previous version, pending the user's request to upload the local update.
+The 32 added d=20,50 points use 64 replicas each, with 131072 sweeps for
+l<=0.3 and 65536 otherwise. All 46 previous point records and both clock
+factors are unchanged; their baseline is preserved in
+`baseline_46_points_before_d20_d50_20260908/`. All 32 new window-factor-16
+and factor-20 windows close. No paired 16-to-20 change exceeds two standard
+errors; three early/late checks reach 2.0--2.6 standard errors, retained in
+`d20_d50_verification.csv`. This 78-point update is LOCAL ONLY.
+
+Each point uses 64 independent stationary replicas (128 for SM d=10,l=5,10),
+32768--131072 complete
+ordered sweeps, and the coordinate average of population-mean ACFs. Coordinates
+are combined **within** a replica; all reported errors use independent replicas.
+The figure uses two-sided IATs with a self-consistent window factor 16.
+An initial factor-8 preview was replaced after a resolved 2.6% extra tail
+contribution at DE `d=100,l=0.05`; factors 4--20 are retained in the diagnostics.
+Median final relative standard errors are 0.78% (DE) and 1.66% (SM).
+They do not include unobserved-tail bias or the common SM-clock uncertainty.
+The 1024-node curve differs from the 2048-node checks by less than 0.10%
+over the checked range. Raw Float32 mean traces (Float64 simulation arithmetic)
+and per-replica ACFs are in `simulation_data/figure1_20260907/`, with a separate
+SHA-256 manifest beside the figure. The original 190-file transfer manifest
+and ZIP describe the earlier data only; they do not back up this new campaign.
 
 DE uses `ell=2.38`. The original scaled-SM collapse uses **rho=1**, not the
 later optimized tuning. Seven matched `d=10,30` points gave
@@ -761,6 +921,22 @@ Core Julia calculations use standard libraries (Julia compatibility starts at
 [requirements-python.txt](requirements-python.txt); R drivers specify their own
 requirements. Use fresh output directories to avoid overwriting results.
 
+To reproduce the new Fig. 1 (Julia, Python/NumPy, and base R; optional PNG
+rendering also requires `pypdfium2`, listed in `requirements-figures.txt`):
+
+```bash
+python3 scripts/run_figure1_campaign.py --threads 8
+julia --project=. scripts/figure1_curve.jl
+python3 scripts/collect_figure1.py
+Rscript scripts/plot_figure1.R
+python3 scripts/render_figure1.py
+```
+
+The campaign resumes completed immutable runs; it refuses to overwrite a
+partially written run. Replica ACF caches are retained with the raw data.
+The collector selects window factor 16 from the full window diagnostics;
+the individual run summaries retain the initial factor-8 analysis for provenance.
+
 ```bash
 julia --project=. test/runtests.jl
 python3 -m unittest discover -s test -p test_repository_audit.py
@@ -832,3 +1008,57 @@ were moved to macOS Trash, where they remain recoverable until Trash is emptied.
 Other material may be disposable, but none is presumed redundant
 without checking contents and obtaining approval. All adaptive-OU simulation
 results remain protected even if that branch is no longer active.
+
+### Bimodal panel reproduction, 2026-09-08
+
+A new 2D experiment uses an 80:20 mixture of unit-covariance Gaussians at
+(-4,0) and (4,0), with L=20 and the paper's DE/SM tunings. From 128 exact-start
+replicas of 262144 sweeps per move, the population-mean x1 IATs are
+31.389 +/- 0.444 (DE) and 343.610 +/- 9.690 (SM). The local
+[plot and experiment record](outputs/bimodal_20260908/EXPERIMENT_NOTES.md)
+include occupancy diagnostics, window checks, and descriptive exponential
+fits; those fits are not exact eigenmode identifications. The original Fig. 2
+parameters remain unspecified, so this is a qualitative reproduction. Raw
+traces and caches remain local-only in simulation_data/bimodal_20260908.
+
+### Narrow Rosenbrock panel exploration, 2026-09-08
+
+A [new 2D experiment](outputs/rosenbrock_20260908/EXPERIMENT_NOTES.md)
+compares DE and SM at L=10,50 for x1~N(1,1) and
+x2|x1~N(x1²,sigma2²), with sigma2=0.1 and 0.03 and the paper's tunings.
+The main figure shows population-mean x1 ACFs; a companion checks x2.
+Runs start at exact product equilibrium and use replica-based uncertainty.
+The narrower target was extended to 128 replicas of 1048576 sweeps per
+case. Signed ACFs, window diagnostics, and original shorter runs are
+preserved. This is a local qualitative exploration of Fig. 2's right panel;
+the original RB100 parameters remain unspecified. No asymptotic power-law
+fit or burn-in claim is made. Raw files remain local-only in
+simulation_data/rosenbrock_20260908.
+One narrower L=10 DE replica accepted no proposals in 1048576 sweeps.
+Exact replay and enumeration of all initial partner choices verify this
+behavior: its conditional mean wait to first acceptance is about 936227
+sweeps. This replica is retained in the ACF and uncertainty estimates.
+
+### Figure 3: Rosenbrock convergence from the mode, 2026-09-08
+
+A [new nonstationary experiment](outputs/figure3_20260908/EXPERIMENT_NOTES.md)
+uses the same Rosenbrock targets, L=10,50, and DE/SM tunings as the local Fig. 2,
+starting from paired populations centered exactly at (1,1) with 5% of the
+local Gaussian widths. Each of eight cases has 256 replicas of 262144 sweeps.
+The figure tracks pooled-particle sliced Wasserstein-2 distance to the exact
+target in standardized ridge coordinates; companions check original coordinates
+and population moments. DE spreads faster initially. SM overtakes it for both
+populations at sigma2=0.1 and for L=10 at sigma2=0.03; the narrowest L=50 case
+does not show a resolved late SM advantage. At 9752 sweeps in the narrow L=10
+case, the main distances are 0.0928 (DE) and 0.0507 (SM), with a paired difference
+of 5.33 bootstrap SEs. This is an exploratory comparison, not a universal
+burn-in or asymptotic-rate claim. Bootstrap bands resample whole populations;
+iid target distance bands indicate the finite-sample resolution limit and do
+not certify convergence of the full population law. All figures remain local.
+Raw snapshots and analysis caches are local-only in simulation_data/figure3_20260908.
+Final-population scatter companions show all particles at sweep 262144 in
+physical and standardized ridge coordinates, plus the first three individual
+replicas per setting. Exact target contours and common axes support visual
+comparison without selecting replicas by outcome. The final pooled clouds
+look broadly similar; this endpoint comparison does not show the intermediate
+relaxation differences documented by the time-dependent curves.

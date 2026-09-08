@@ -99,3 +99,7 @@ end
 end
 
 include(joinpath(@__DIR__, "test_dynamic_hard_edge_fk.jl"))
+include(joinpath(@__DIR__, "test_gaussian_mean.jl"))
+include(joinpath(@__DIR__, "test_bimodal.jl"))
+include(joinpath(@__DIR__, "test_rosenbrock.jl"))
+include(joinpath(@__DIR__, "test_figure3.jl"))

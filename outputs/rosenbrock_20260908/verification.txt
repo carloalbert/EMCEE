@@ -1,0 +1,12 @@
+2026-09-08
+Full Julia test suite: 276 assertions passed.
+Independent serial replay of longer L=50 runs, using one Julia thread:
+DE replicas 1,64,128: all saved Float32 entries equal regenerated entries.
+SM replicas 1,64,128: all saved Float32 entries equal regenerated entries.
+Replay test suite: 6/6 passed, elapsed 9.2 seconds.
+Direct-vs-FFT ACF checks are enforced by analyze_rosenbrock.py at lags
+0,1,20,500, all three observables, first replica of every uncached case.
+All 512 refined raw traces have the exact expected byte count and finite entries.
+Additional serial replay: narrow DE L=10 replica 123 matches exactly.
+Its zero acceptance is reproduced. Exhaustive initial partner enumeration
+gives P(no acceptance in 1048576 sweeps)=0.32627913413542614.

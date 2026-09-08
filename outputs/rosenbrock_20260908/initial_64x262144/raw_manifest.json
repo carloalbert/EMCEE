@@ -1,0 +1,2682 @@
+[
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/COMPLETE",
+    "bytes": 35,
+    "sha256": "89edaedb10576fa75eb9277b425bb0576a5d36d5a74b9a209d202f832365b1d8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/config.txt",
+    "bytes": 290,
+    "sha256": "cdcafd849769603fbdde0bf2f6b11af76d25b4b519acb802acba32c371e3dbe3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "4d91bd520e5c47784dea92bcd31520713b3766b2335fc81462272344d8374db5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "79ab5172c3a6bedd33db4e85de2fd5ddfbf4d7ee2204bd4781fd5810c4a1fd5e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "5afedc34f3fe8222af353b1af9c56daa150727dc6a82284ff5233c34b702c90a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "18335fbfe9bebed9aeeb8229b2dd7a70486445cd64f0bb48af076a318801b574"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "efd896c41233be619b4f5e68ade22b5cff26abdcc8bc5388af92c1a05e9211da"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "d5111a918946c59980f581af9051baacf246bad84ddd0973dde0bb45e38b28d8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "eb0156045970a6da8d2799e72500a285301e60e70353521cf4b377eaf395c26e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "906931e2adcaacb0e138ad2f4cfaa8aae73cf4bfeb63332f07762bd86fdbc77a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "6d7f417e7ce1ea53bb585e0d3a88e9442f98b098066da8f9f5bce3d771434d07"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "28ee41278573625a91a492526679670e9c9c8cb183e0f4873eb3e4a3a071dcfe"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "dcd42a9d2c70f87c875aa923fa5743760ea8fbeba6a7e104f4779bbc9c7f44b5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "b4c499196c0d6df2f79f032d78d37f95c431d72fcd663ea5097729257419b769"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "8239eec75712f21ee85a2a765919d934a2a1edc8b8bfed49502ca5d79834fd02"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "ea02f0a7d5a6235a38d1cdf306277c25ffe81f817ac6e4a66dc635ad278c2a3d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "cc52e642d1dc902e79ad0e0c871a80d156673ccaf537c689af3608ead1deb00b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "b06c7851ab86fa14f17165b03819c573e9e73a0822f8d50d1188b1482b9c1380"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "228211282511b6b31780f72a525ae66234416725b37c1e1e315a248510102b48"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "f9c7041bf82069608709246b3b9b966d45d4f2320e1a25e025fce89a6eb89075"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "fda982d24bb6b23c279b581b163dec0a15cdb2030ab1249e6aa65dabb5aca542"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "0a13dff80f004565a7c8ce7dd0891ea7daa16c6ddfff04a6efdfb6bcedd10b6b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "d5b3bc4d467ee52b8e591ca822405749d21efb177e529daa722f956fd3bf0575"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "6580998b58d51d5f03cd1a0d0358ce6dd86bcc90c8f3c491ae56d156b5772f3b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "00a87e19e0cd38b3fecb45516ea46ee66e6404577a0b8e8f20aef56230677cc4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "a3901d593adc6012ca4d41fa2a0b79e6b1b290c5e7f02cb68d5166607cf354dc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "012c438288254445a5cae6a23f74018eda25ae21ffd00da31c0fe6ee9baa6584"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "2972daf88b97ec36b2ba8f2707a6af7aa6370481d60005865a7057a2ae189525"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "d453e8ee34752b2684ae8bfadea4968d5386fc29fa23c888a8b3de25ba653260"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "4955f20b325969593eca42db53bfab3914ab5e2577d5805ab110100fb2d6691a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "4bce175cbcef23b70123f7db6d5fd68dd1f5112bc8ef267f66a183014f7c7837"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "becda27ee1698c5b053a24db2686e1276da5e88835737bc00f1e2a200e274f97"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "c5096051e4f1612f4a2af7a972a2631aac7b8325f16359f18b36f0fa797ff145"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "ee0ac57888f3711ee6f5f43b5c211da48afcf75bbf2123b0a9f45661d6e2adca"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "853c19cde2b0d00fa19536f95549e5f27ade027679e3e57fe8c0627c9e2f8a12"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "6c40bfc52a21d53f1a14214930dfca92bd4903e93571573b5dac966e5a957342"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "48e5d568a14ad3002cc251ed3f358dc6381e301f7379ccd7b2497b10916dcf15"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "a282f7e08ac75ec1148d2fee949d86db7b48c26cbc7d26d9cbaeef2126d8b070"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "79c063db59ab0a56e3e2c549cd5d7d491b68346a8f27ca5d8c3b110e87f61132"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "b129fc5f3a22f0302d38fd055194189bd2dad5686807fd5ef8b2590480e9853e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "5e9fa7f7742e54afa8ce3e244d8f8ba1413f3050759afde37a5395975d324c58"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "b2ff4e00de5ea86bdcd3dbf51d50895f7d598d9b29d19db5b25cb9df5725d930"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "116dbb76864df67db40f3ca2886698b1f5a394dd0aa19d3a9fceadc01056a912"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "f7b90bd550837c002e6ca758eaa1d758af5706aa5e3445d32ab3392a39077d4a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "bf35743b092773310d58ab88b7bd831bdaa9cd98f6108655622c0ad639b45c49"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "d4faad9a29b1b4158f8fc184d7ef2bbea43edadef93e7f57fe2b593eaccae4d0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "e6cfb662c06587e0db17a241bb44a720b9c4fcc363f4685461d31007100e0603"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "9f5732a8c78f6825075eaf02f5049ecc2e838d1cfaa2260b0d23909ef1c3ca49"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "c0e9bc3b5969559af83e08c321c19b87646d90a2cbffa60ce86f3b5618b7c228"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "c377bcf3eef385842d5835e5e633f88dc87fddf9ef9d167d2dc672b125c55d3b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "afa8e1a142193b0d78493f937573e8f4ae673f0e4bd72269e85e2ceae64dadaa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "cd0b6e80c8c6003b53bca33abc72418b7b9c23b144ebd1f1f17989662b1ccc8f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "92e1809d622525b1ac3f01b0cfcdf27f07452a4b404956445b76168fad753308"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "adb2a3086f99cfa30f909976d832c308c8f34ee9f3560330464cd91ac7739e1d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "dc369df9c6b9690499781e21fb857ec4d29be4d38d00bafe70baf75ab25778b4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "f03e6af14cf89a02ca14453b75b0873cc66b2cd47ba8c0c22e8a789eabbda331"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "2cd3afc153aa59ce3f3890cb4e5ac19f6ab83f7e0fcda6205d67c563a4e51ce4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "9a4cdcb300e1054e27d58f670a23cb80b6af780c581a1041c526714194331807"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "1309e22aa19cd7cd337da3115c8573dced0311c3946ba213285755f4de81eece"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "be272ddd69d1ad8119b4ba35953be6b6168ddeb5d3b30a5579c8cfffeefd4266"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "57f380bca7019fd4270e3e85c77bcb46f7c08af62cbb7622a2055d0ab61425bb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "211aeeeffaa65adc6a449feb9e08adbfea9c632c0d025c3a01fc2f87f9c8e38b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "ea47569aa7af5325b5556d6394333bc5b28aa0ee3815329a712bc9ebc30459d9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "fc14a753ec426b299ccfb1dc01d6fc1b300f95f0ed65ef07f1e4c90584aed6e3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "4e9a1ba1ff7fa7d348dc2bf6c711189d3730992a059b41999c541a1bef3d6f9a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "16e78d90686da1b0e493fed753a08316af8dad79541fc0f47ef702d9e09ef3c6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.03/replicas.csv",
+    "bytes": 10380,
+    "sha256": "6d478f8847d6319cc248f624b264f3d1fb14803e9f9d9cc8a7d1c55eb2dc53c5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/COMPLETE",
+    "bytes": 35,
+    "sha256": "5570f793682bc357938adf7640512562496e0ff0fa67e1b5a318a0932e8d41af"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/config.txt",
+    "bytes": 289,
+    "sha256": "1840e43354bc18928b950c9ef2240a71c593a1cc5ad1b3b0c3c1776ba503d30e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "5480ed0df54e715973a8b5b816cc1d9458a93aaeca64ddf16133de93fd49071c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "9ec1fb615f4b00574a544cb6a034591b132df35d6b6089eb610cb9add3ed5449"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "f3ebfb515c6db84bd559cb540ce7538f1f856c067e87ef870d9d731203db5d10"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "45780766e092b5ff1707d1c4a50a72c630112bd5e6df9d62ae237b0b78b47370"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "6c03edb34de7eb9a232e84d1d3c0aadde53791e471d5ae743c709f04a9ca961c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "78145d14df1f99e6d82f059433a60ac0c439bc4e1ff162bb98f5ec785c84aabd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "060c0a1ebc4422019be12adf761e3e98500521bd3350f89f82acb79cfe9e1154"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "a8c789e006b029991647b46f59e297e9ca46167fab7bfc51ea30ecefe637e94a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "e01a12723c9152cab84e0d9ea409487cab83103bc043fc5eba3ffac7a1837476"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "5552a672853df0ea90117beaa5862ed7108e26e6e696bba798be5f25dd9f211c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "ef1b54acfc885c72e957dbe2585422aaead21cbd9c0e68c4b00594a26bb9906f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "1411996706e3ac667ac78a580a15eb08b6fb60d4614b6cddca91e543b7a09535"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "b936da06ba380d7dc48e8b137b8771f7adc72541404046d8eb1f11ad707e2fe3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "2283cd597fa519037be402c76d75bf61551d4ccc0eb80e2b986790ae1ae28e29"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "32f5031a90c4a8f128efbc39785648fe74483c55b9536e9fed7c71c35dffe59a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "da6d81ed048d2902ea71958d5b836f7226faa4c1e6a7e4f07bb7df83410317a4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "6bdb656b1064558ec783ef41555cd44391f0f26a04abd839ed976e13077cdec6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "8d95011bbeb93a552f5c9ae323f8f2f3c14ebbe8f79a00b45c886ad43ba54f00"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "0b7446004e6687d1dee8ae03d8d60fbbf0bb888924275f2adb33aef011a9abc1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "d1d97117e8ae5134e6574f89d5bb1a77d5430efff76a9bbb24fe601e69346d3c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "45c2de9594cb72f286d1fdc5464e280d4374eb1da8616a1809531460a497b19e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "a008b68c28322e067812598da0c449e215505e2b25a26f83f14c71684160d7ef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "1b327c8924a8ce0005634a5297fd1e9ebcdc4336f51f4566b6a20d56df9cc41a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "1ae2377f1663aa58154612d8bfdecb753996de9732a1d552b6af4bcf2b74274b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "ca76882c36b2b36eabf3afb3212e0a717ab41101f2173d319a7712c4e7a59730"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "a672dead29845d006d7409d8db8f5cb5e3090a6165ad6e8562092e7a07a1eaf4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "7c1432901f6f25da24131e890437bf5c712a5c8a5db616fe120e9c057f61311f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "84f1fdf6cb8ffa93725ccbbb344553b221ba6d38ae556963846889f1aa7799e7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "b549ccf675cf24aa6d153a520c380405cc4cef614d053eaad57d3a572b99fc35"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "8c73ac2bbe2205b06f49b57679eb0df51f0768589a1bd3d8b6ef653bcb9efa07"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "a7842ae63b4045f37381b672fea8f4148e5708560132344e9c4168b8085cd82d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "46e81de4de6fdd4a9f470d1279d27eb3d85b12d0a9f379e32c95ebfa0467a681"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "b1879fd52020bdb7c76ec7aba8ab49637317026763a5dcba2aba74948d60f733"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "98b3d4fa4919919762105e6f39bdf090eefe86a0a509fd744cf11ecb4441ea57"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "9b0ea4a4547f3f9e7f410b55dc0bf761ecf64ba04d8eb8ceadf3f99e28e60fe1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "fcf02bae8298cd60e4aa94b34a263fb7f95e2d8065dfffd813e92d86aaa39879"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "fa92f09f3613cbdad98c78ed1491ba4fd8aede85972ffbd31386db8817d15cdd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "8e7d9ac74f32434c23f47c3b126fc0a3a89860ea776eea348dc0a18bb4c27c8b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "ba83ec33c6625da0c6b15ac35945cff1d6474897d251f46da38700a4be95bb0d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "2411ebb637a6a74cde7137061fc448d6b70af70ff34163e5065503d1911c4c17"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "d8d3f2e6296ceb0692839f882d0085428cff2a6d53a85665d07fcef9d2647845"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "4a78b03c565e8ed57acfa44baa96194029f80b00c18313823ac532286b8abf4b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "65cdc2839a49d6eba41d10fda59edc673771cf39a246ddbb14724a9ecfa61056"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "a7b50018502f0315c0668080efa0d7084fe67ab72db239dd7a2ca24fd867df3d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "5b43e821a8515ef1a6023726a492ef86d7617fc25cea34c1f66bb143891ee556"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "a9d703862772dababdee8009841fec6f16cf253ff5798d121725842b799d1414"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "4d4534200886a19a86f58e5b692eacefd00f33e7b250de3fc2cd5fa4e80a895d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "ef11ef9141cae593af7c70588d634247deb1915319f9004b47080c6b158f8938"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "da3adbbb7571d49b62615bb26795813d7a9140eb32c2aeb41418245917842866"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "defd494378df4c16c09a7c848d73eb3e69971bb1676fc1699326f4761f992ab2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "1966bc0fe71e984681b5bb56b92120536f144ef30b0056b8e686daa218a76d95"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "7a32ddc452f31386f2dc75a0d5cf2ef25a9909569fc9f7aa5b82ec765a060337"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "365d8575a0fa9ecc1b60cfa9ecd230d2e0c2d2aac25c165e96ccefd35a218f67"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "75f03367e122aec0da29fccc6ce9b49c0a85bb3366b3d2b77893a4612f2da435"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "d65cd39de85963af833ba2505b14b28057102cbd048226fbed682b85eb2ce098"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "d30fc40323e7144de50ede65ae857013abf4b6b7c2ea91ef051ef773fd235198"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "b7a20f2646cbe297b7a00b0a623f316ed03ff96ea3cac4b812e6472e52ff2e22"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "09a87b9cbd6c90e22b0f9bef0a285abd2572dbfe1d98253e592be29fdcc83377"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "2021de9dc130db13a457a7480f94a5831cf4902b0a8313aff2cde14a5ecd5d23"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "64349b3fe4b88364001406da2649ce435d05f8b1a0cc6280dadee63c843d0bc7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "d52f5136ea388ddcaa3b224d96e4b2879ac8cc6d02bc13531599355799722e8e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "da0245ce24de52e53aa8e26d59b7ce948ddfd7a9f2fb4f63deb754d616d46436"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "c78f9ce09bf0530c127a37949d6cd3edc1f3eb8778fda97be632e534be203886"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "1cbdbda8e4bd3abcbeb6fc8179acb59c8385d3ae39abfc281448469e06bc6793"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L10_sigma0.1/replicas.csv",
+    "bytes": 10392,
+    "sha256": "c5961dfeed030ef74210fc1bd9e61d8d048fad0fd849bb13049bd7f0441687f9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/COMPLETE",
+    "bytes": 35,
+    "sha256": "b4121bfbb54112147955dbf46b3b4182e4d38b5d79c8053c36724daeb1213e3e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/config.txt",
+    "bytes": 292,
+    "sha256": "70b93f0d7232f5d64260a9470198751527e780b09e4231bb443b2addfdb8a652"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "ce64fa4b0b89546c884efbf07fb7935f146ebe77e59fde62ffe32301dc5e73a5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "8849e4f134cc045270f192485c2df437bfd5c73711c4182011f28f4e75374da9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "be26ebf82a17795bde7d32c1176775ca8ca783096f3de7fe82121ca9d8ca386f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "e3cebaaf6c6c717438b42b6608a7458f1a8b4d899b58061e360f79cface6c0d0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "437e1ad2da07932ee1cf0f6c3b98cf5f0af123e458ff772763dd9a93f6a128b2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "66b09b66a022d017d238b6f80afb5a1774ada76b8c409e9f47079431653e122f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "1f61f6f63ee68100d8685d7148cf7229e300b3a339792ad37bafdf47ff2f5573"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "098f1a60977d4cea94bbd088b510c1373507215fae4b332bfbc71691c3df24fc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "19d753ae3dd5aefa88c741627e71501ffe27f5192a9a155e3071fcafe7c507b1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "81eb3d494a4adf2ccb987d9a4f5f4f53ed3fe78d06fd0d585bc4717262704bd3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "a30939686e9c0ee6864820d9a3689c3e71573a80be81e7bf2a8e67fc71adc5ac"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "cd83ebe62955960e9d18e1241bc06f97b6db20cc736d3228f17cba390e93b7a6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "6842a2e4d83b84564d509c2961f52dbccb1cdb74870591cbd7ce35de773f21ba"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "49f76142ff365fa2d5ed8942228171d9006581a002169ab2250dc1ed327ba79e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "92d95c19c42562dbdf521c0959adc5d10bf5837acd8b84f8a2002e68e1ee9d26"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "80887489db70f9b7bfa6191057ad915bdbf164570a307e05c2f3888de0c2511c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "2a83474ff604ff6139e811e1ec443d6c93929f0b086852588b3bf15dcc84f70f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "723e658f2bf6fa402189297885c3bcca3b2504adbb9ec3c7f70ff8a0ed7c5e89"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "015e955a1b6b5d8e76b96dd65523ed64becf0c88f9daf1a88c143c750f4024d1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "7e7d3f72a936d5b1f8c3897f2d53ebc930d34b2e060e98ef4a1e83649ff2bdac"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "777db3f4f12bfca3ed40c535236826a460a0e6668bfada6b534268c6ab105fe4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "ba357e3bf7bb7df65da0d5e1b7d27ddeb7f1ff59e14f1f6015437d32e1e5a646"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "3c2c643c45ce26ac45dc0fa3118331f7d83acef990647cf5c4b996f5d4713338"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "6488150cdf028178340ed4d3d4a273c434f9519fba35dd51f366bfd412795029"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "17f8a78a64e72cadd0b46a0657ecf66e1902d94991feddaf356bd71bdc5f81a4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "d0510c220bed79ae39dcf2483c82fd0ecf404aa416285ce07b0347640c1ddb0b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "4e6c04c7d90954329049bd3c0ba0d3ffe60addfc92b90e2730a547d849391a16"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "bdf3933b1c713c90a870b1e1b75e323005e2ac1e8bee81a4abd6e977eb0b1656"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "b4ef0096009cae778a34b52c1b8c6a8fcfcb752bb14228133d91dba19d03cfef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "b4c6cac31dad664f9b2537699a595594edc5be0ded2d045cb88a389712a779b2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "a75460138850c2a88e094e9fe8486d53088f26cdc59bb3afca7c38ae45a6ba68"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "dc19f706a587f71775a8329943e8ca54ded5257415310b058de62a088efdb70b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "d7c38011c84d33bb2eb448d59d15b87cf05765d8dece2d15f0651b9af2b2aba9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "406e570667e26860ce02b8f5e254c25bf5d9e38f04ad30a48879e7d47d493e6a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "2603db51c6b2a54182ca9c1b78786483545fda96f9a90b86d77742c6d8292027"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "82f06e62448d4729a094015a38377bc3f3a7d7a2cf806090588a8c0c986561ee"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "d7679f520b1739edd771300b09ee11901f4a3f612a2341a62e5c383d14ec1287"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "0182ff2b97b312d6e875eb846053114a735e6bcb3c1aa4941b70eed03747cf3c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "527a7984a3a5192ba1a3acb590d570b1968c93e732909bbd4489d6a6b83ec9fc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "bdbd77604b610790dcf002b631c4d05121ef27575445378d2c1ef67201060e4a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "be5b0b2d70a86ddf28946de7edffc2c63fdd4c9e57a9f745ecb7934450c63cef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "e78cc911290620df9a223467f412f9dac655076dbcf227d1c8cb7f2435c4d89d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "2d9dc086e8fd85c2bde1698405e895daab454cb0df80b9192746e45fd20ad71c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "6fd23d6f2840cdb56819f6133f2fa40a26d177af79eb69e16b9129fba23f6e80"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "8808126e2260264c888a2d3b818aebaa6d3fec562750f72871590b139eef44c9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "39a6919abb92ed94a181b3921ff2f2629d63a0d2d8db7ca9af1378897b884f79"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "99ba74d3400d973b1d7c5a5deb2ed33c9ee60c4438d81c33a51bdbbfecacb9da"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "5543318312a770af8dab8c72e6f463fcdfb1db66bdabe6b98916c66874868170"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "059c6d0f2c9bf0ca3418e0935bc73bb157fe3a77cfe750f33addc9b2b68486ec"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "101e139faed23bf3c525e668fd35bea7baf1330c72e7c45afc3817dee7c5aea2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "1e550ea3e46a1978b10265d6115b239dbcd8e54182326a1785c3b092ab179e98"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "e2c9294bda2b50964493b44935f54e2ad59909aa426d44efba755ec3718fcc77"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "048a06f22ab016fd09c55722e57b3e3da0e835b2ae791b4571a4bbe99cfb434c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "563b896dedd223be2ba9ca1d0f97194699d6b863c76de4d9f29bea574e8f849d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "85725ecb95aa89f78c85091dae9253cc83979b8d1daf896aad0bcd24b995fe27"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "c654b7342e6294a50e00bcb48784cf18bf28008827083e92e9c19b1839606b26"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "0a00b235bcf1cbc7dfc376f9e47c94b38cacb5786becbb8b2bec96213b9cd882"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "88fad06fab6f21259da1200f9821818266dd69b7208c278f14a71002a4f822e9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "a579ebbf75ab1041adeed4bb187d2bdb4caf08555a26c2b27ceae86ab38d5ce4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "0117627ab77a36572bb9cad0d2b850f6d8bb99748610d4f177168ec8f6dab09b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "aa28974d7a6c7512ae8feada6063a076c28d8ba13262b7c58804b6864c84ce2b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "8a9653164a2cfbbf3051efc332f63d23efc2e122c2a42542204694011e3d64be"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "cae8ca6a72b12a37e3c26a5f518e69234ee99cfee17456a655873b92b790f0d7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "872ecaa118a8c31985416c7420f8e103f212663bd0d89d10c4b9ed32775da754"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.03/replicas.csv",
+    "bytes": 10569,
+    "sha256": "f332d2f9cd549b56c0bee2d765fd9d6a17804d0a4ed11458ef3d366857ba0aa5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/COMPLETE",
+    "bytes": 34,
+    "sha256": "5fb1e73199a6864947efbead61eb4280bc641568925a8cc328574bf5ced9f3ec"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/config.txt",
+    "bytes": 291,
+    "sha256": "2071e3ae5af6b8bd49f7a3d402283af9688935cde3c4468df91a391ce026806f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "6381ae6290323babebaf7bef59c18534386433ccaddda7b6fc6e24aa2fb9a49f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "c0baef304fbf8295a08872f6c19de2e8f1b9065d4cfdae1bc27fdf27dad947c7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "4285571914be58978a7e018297770fe56809fc8bc82df8b6f96b206692c989bb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "afd1a7e55f5461d558f7f126ce84f7365d8d97eaf611ccc15945b1492a3f8a23"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "137f72de7be3310ba3b95f83eb507b069d3f406820f200a0a1720d9b30a85847"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "6aee3fe7d711d425d1127bcf10b48e36e6c3594a71ef9c55e043e58a3ef80b02"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "b1c0de55e948cfa21848d7b7d36360e9a51a35bda3ce78b697f682c03f7bfee0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "701e15a64437b8eadb8fb32931832e9b860e5437399f1749794f9df49d017f35"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "d8d11092f39cba527835ec212319116dd1f2a807ec03eade52a538aee0acce7a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "d7a0db12fec943e1f7e3480586d30dcb06522e7e6d2fe620888a392c0393fa56"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "b99d355a04537a690b2d5dbd84e5e4aa64facc5f52303e6db86936d714585748"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "2f171b9bc9eac10ece8d08beab5a08c81e656b32d932ae6c4c563a0a5e72763a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "c2a9469422d5c1b23975f2feefa40e54a8ebd6a36ceb291d4f8253b999313385"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "2d25ad4efad54131b1db41d5f4c416eb71d32e64daab5a9889b0a0cbcf8dc9e4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "c7a1df0fccf0d23dfd95c0e25ea38b9c7e2f0bd8ba8af3873b1b1ef14a4346c8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "ad46ef43ad0c7cb4f6c54dad52fbebcfebd9193fe243a5e156ff201f7074076e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "fd0444625f23a865d6bd30d43026651ae599e4d8743ea1d7c825386c1c37c40f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "043c29c04fe12e0fc9ef03e9a7781d6bbee4f56f817edf05dae6df79067ae513"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "1ce0d4528ba0b4b49ea154d067ca9066b430d90373d7f93ac1cc4510ea9b9417"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "498852b30e6f800574c367835ffe1b27fedbc4f41d25258fb91ac1d7a69426f6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "f1868c786e8bf28ff0231772b77cff1e810efe4c4c6f4c41dbc3001b688e4b6a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "7e28b61a1b029fab194feabcba61446d6fd39884b07b673b10ac0e84b9222612"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "092db3e84b99e2e0aa73484211b111771fa3ed85576ccf02810d9c6e12079299"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "58a5c2e3297605bc1b1120252edf5da78fa933937d0e13587f0893e134d0c7de"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "4b9161af4ff650f9a214966132498eb23e86cb8f053f4812df53ad283859263c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "5f1a071114ff30b7f5db5232dffd649250fa32f0cdef2825a51f8544e4fd206d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "85dcf24300a9fc2d285ca9b9bf3b73a40fc10d6f0ad0da12025e48b3793b172f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "39385ebd499f10de4a1d6f8fe8c2243f7a6fa67d16af63281183e34ec65415c9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "3f6f99081040b0ce49945b2f3831aa45afc4617fbfd2b5a47f1d7a846e8e60fa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "a3420968660b6c9f4c63081cf3cd1121a1704bab97b4fb134f1d7ee0f7afae98"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "b9890be8a84679f70cf872020b72210e51e4f878cc54bff7d02aacc0530692e7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "a0290b455ede88c60c3a442ca1d7c72125d7e64222c00f1b74ee4e4bf2ac3fe0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "fd18921b9d2a863304a4208e7d45e44a906be7a51619104c2d6b8625ba5762ef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "4789a7ed8ee641a08887d769b0691e4ed3cb2509154c16f4af13ff54bce6cbe8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "c49d39f88a016d55e746eb000a1f2dc49324e1f44544b858fd6d1d110e2c56e8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "f0b17435b364218cd99131523ee3dd45f4cdc500f898497ec6053bdef35cfa93"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "11f8831320052657b92abae6590b91391739afa0d2dcd3104587dea5eefa79c2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "1cc06dff302c9bd8fc7eea620ca7511faf6f6b245c8bf4e7df5d9d1ea5cab092"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "4f2f83b54fa23a559a90b415c32ea8db9796e7b37ea2ae917cf5ca6ee21f01d0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "1ae34f140e9fef3bf9848cd9d87f531ff0d2952cbe618a6f6ecde020291c56e7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "5d4c7da199d247b5e9def5627201e9527e9439f3977dc3c08506fec740fb4f0e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "6df563884c7d3567cc49003682bd396a4816eac6fbc7bfe292fada20899066c5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "77a20828fc3e7cf0f0bda4fac0ddc6616e2ee4b2783bf0f15d2f2931594c7b00"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "d4a075aea146ece90f3eebc8fdf3a511fcdc6ad3622a7e78056affe193f541f3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "ab9b03dd0923cbb5e0256137bcc317b9444207bff360c27de4579633d1b2898b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "49ae10fc73ccfd69dbd4c229384a16c7e672355d8bd2a90367af4a4b25c1f9ee"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "d4446979a0e47a2523a37c0525e1f68d102b07826eb83a0e284320016cba8dd8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "7d189aa0416fd22d36ec281ca5a6290feb2ed2cc26dc1d188585e6fc813fbe31"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "4fe73cd5424fad8c397999891d1a8352aa656161ba9bc4a00d9c1a8181f94bae"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "7592cb8b7c8bbf43dad29be1a790c93fa05a16e0d476290a4c7a805ae8c093bc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "ff47bc6e15c2ec7cd312216f026a112e1ffd45856db3f2001f4cb3fcdc8ce43a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "bfffd4594ff3e32bef6c4988680150a41ac27714b7abbfdca775bd9e4a21f444"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "1469218bd0c75d9db76ba947545a7e1055383cd6c4f7c9eb8522461c32b23c28"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "3cbfb66ff7642f5231860b04ee76617b6c61a066af77383c7547f073d7c53ddb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "8922a39c8694041ef5a4449a54289ae1e6b1d9e0b988f0428d5bdbf4f3228fba"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "dd7a9cabcb61c082381d9c3c1a54fa17209b0622d1eb51c367d7ff0a64746009"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "cec5ae952001f602621f4dd3bcda5bdd60728703597941437b01598033ec1c61"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "b9e566086b6037266d007b79217633e181e56d02a6846dbd00044ddf1cbae598"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "83d46d905c5fde24e8dfc99f9a7d456cf3a1f4318da75f3b7a3afa41bb8b8891"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "21363e1ed1dd34c8ad08b1ad27e43d425f108e8cdc1072408c6e0daf3491840e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "3c0fd17c96eb9cb6b1a999f216283f62a4a8d33e76b96b15ff0d66fa8c06db99"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "395a0266c5ff09332e1f8a5959f46ea28b71957c1d367d618d1aef9f13e115a6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "fc78aaf8bc9352bd426bdaf64005d5486e9b0008e57f7224eef95b69f77bf15d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "5bc65165bb6424e94f57b265c81366922e67056ed1afb677fb9c477c500ad26d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/DE_L50_sigma0.1/replicas.csv",
+    "bytes": 10610,
+    "sha256": "3abb1282816092681978abef6e47d0b81efcbcfc8e9eb9aff7ccf98deecdb7fe"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/COMPLETE",
+    "bytes": 35,
+    "sha256": "779e88b80725da304dbc96aea4021eab50611eb7c0637549e6c78df4b31107c0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/config.txt",
+    "bytes": 291,
+    "sha256": "ff44eb3ad9b74e9e43513c445755359ec6a2ae0d567e57c500e26f04506b776d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "106eeabc00479d0447e22caa9e67c852d57d96b199aade81329989106b2dc4a1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "bc34497ff7c6fe05be1f55519e6f69b510e0247828394755e99d026fc5276254"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "b056fe9b7ec8dc833a394339e44bea2d3da09b639dafdb549323e7c98f1c9b9d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "3062b05cb9e6ac234a29c925653d7ebead17c1d2bf69c92d53162d5ba4a3ec6e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "0fc1170640a7f39ca24d3f55c8f9d7ee1f533e5a375ef82680062010aa6d126d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "e829e47e6bf78aee87652ebb92402e0c34a7a30ab55d9f1202a701c3f6fb0759"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "2ea7de88fe507b47655bd99bd5c32275b7345d2d07044b7c5d2cc7ae78800c77"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "c7cb6483832fd79a3b9e9a0a05890748e872352f67e73bdaabf63e02af6008ee"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "f2db046be29812f1d1d34b75ea346c930c88c8520ad529174153b62c14a9dc61"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "3448617e1e5fd4edaff575ed1213dd8809b83ce6403426a7f881f5bb8b5fcdfb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "d9cf49465f3308e8846fa8e4f6f0626521c7188b75268785dd729b947ddb08a2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "83cc2216cdac12c15ebb2943a2457a06460d61d70f9721b3d6c06f22c5a13609"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "f4a4844ac9cb8e4b00d0301152cbcd5604af43ddcb2839350b3f3f5a2e366019"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "0ddba9162eea72200db554784c120f2610b5c3a0f47dd38c097470279bf7e177"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "e1995c2db549349593f05316e88640b05ce3017bd5fe116edd43f73f94234fa2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "79e3fd4424115615dd44005f1d6c480c74a0a9da3fd4ddfdc696c0876792b4ac"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "52eea1c3c4b7bacbb3485849aa2fbd27f103793ae8e67c19aebbcc705f0ccd21"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "6c642db954a866b40b958d032de5584ca184563b08115d1ae959d9a52e900096"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "563ed937504fdf17ff28d48d738b1cf8f1399733141b0fc5ee814728c09d7f6b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "72787fc222e1a3d2a751ebcccbd18df9671f9355d338b34367f5988817e62eaf"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "f3a2dbe561bca155fdbe9bf2d82b91aaed1125a219bdaa739a8c2df80bfac4ed"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "c1e88e6e367fe05913882af120d8b6a70bd554b729dff7fc6d423d3e8885f22b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "e73140f635f614d67c8c254b3d8a06141228020368eeee4c90f513e93b7af2b5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "8f76615131d5f1cb92b5b29116b3a30234cdbe2096e56475d26604be907f497e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "ad9abdbc805fb16feea655da14c373433047d3284289f9a8401b810aac15cee6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "ca38653cd66e418bdfbe7a7f286ac38039d72e020b2670483a5876e4b02abbfa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "33596b0025ee7da34d6dee1a937ef388e6e971b85ea1b8725aa0712248f4b87a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "b3ac7a02d07d797e9b9d1e54fa5fb8a8434366987bb5b27076379e6a0e539ebd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "d7541e7186d554ea3203a07c8bc92ab67348e25beb697114ab6e54f429ec4615"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "b0abb572cfcea37c7937f8f383a2bf28658299eddb4a7516a0d410cc093dec51"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "30e61aa4aab30f7d5f59975df1aba89b9f0d6f2ac72368e5cd2a9b0f52aa587f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "6e885aaa0ef3e4a6ce55f0de1a63200e6c36b76dd859738dddfb9a088850a01e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "7f92316289c7635b14eddb768f65134c3ebf10f1932530b9299fb5bb73700068"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "aaa6d4386bfe439d6baa68a7ad3bc6e0d5fe5263b66b07cc7c1d29629569930b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "192d673c2d284cfed172d7b3c13308fdae693c4cb16c9a3290f3ba1d13a9080d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "f3231e4e133d518eeb432f17e3a998969877348d9de86b5c382824f10024db51"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "21ff7e7b9be4e5c9ec63c77288d5fdd8456a27be23865ef99aae026712f36469"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "40ead52033bf5e2be8354284644d245f35c67566236181a0b41221185ecada0b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "31c6a63dd5948f94015589b079effd127ea80df5b009568ad7e94f541f13f47f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "f9e72d7a45e8886af88a42ce9ca0405f8567ccd757dfd28014542f0798485211"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "034abfa77914d74be8d0567557e872088e8b76093ae6921af6c486026267d179"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "5d4ef3ee11c04b40deb5fda070c302cb3389f7ca58350106326bc9b37de23fba"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "97639e98d7f562f44612c7e280e166f413c647d1aa9d0209da2448992bbac0ff"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "b6565fc74f7fae07cb60113ee2b51680d30984054f83b8c6fbdea2f95f9abdfc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "5173436a69ef2861c114c27fec7f3ec1bc674e00d555ef4e05f2473fe944c1a4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "56e0c029d13afab46887cf37beff6642d6978c15a54408b291946f4e22dfb6b8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "6d7dbea4b7df3d680c95d61c8910dac391a0894509f122255c960d2cfb1bf5d8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "1e92b3a1e4ddb0cd551a67b06bfc98144aee2e3cdab13c77d9f542358b91825e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "dba4f2ba82f31ce6eec504415959b262675bc174471f2e5153be100c8f1907ba"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "10ad0c08e144b2278788b434e01c3daf712d3ed5fe775a86ca81fa9acb76353d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "9ab00de55f548c2452b6d8d9bcdab147f7800dc988ae39dc24ebfb823e84208e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "52f28d1b978e9d693883c298e222150001a74cede6edd06ba9a9554f30b7b8f6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "2e1d98c0415500d1aa12714e1b5e43d8b478a564b438b657728b6fd80c596383"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "97f677fd9a908351a55b72d01bbb7b53d2fe66177ece80e92ff823d8c4bd203f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "f1fe677e9447f1d55c28128238a9e67d7d1d2a709acca8e32ffb8fcc2d4a6a82"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "743bb00f5bf070c3fef624c38c8ae95be72d81c60d259adbffac07b399178a65"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "79d8334761b57716a34ce7f7a56f233a752849ff1fa968a305e929b7600ff5c3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "40874fb41fc7c01352e9ab7bb414108ac484eb2ee604c82e8c0eef3842abd4a3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "79d36fa339d4049096573aa85679e52efdc8ea945c5a8d13a54c538a896cbce5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "f6f05fa79a67182ad11916ab7b45fc6272f16dea9b710b667f30899a20db6e43"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "b58d9e97135e2c12aa575030220d6b6003e9c18253f9c3ef37209b71a71808b5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "dd99f0e45872b123e0ad06528eed32a6672fede6e7867c3c71a6ebc7c5afa667"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "78fde8d5ebaa31a4719dd0015d0581e0e6353a8639dc46cc80482c045596eaef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "2675281a2eb96caabb93d51b91370b939abbf25712d3f1e69f574e59107a846e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.03/replicas.csv",
+    "bytes": 10377,
+    "sha256": "b5f34a3b29b05c573a1db0043236163cfc85f997a7d5f5f7ae9fe2dce3d76e8a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/COMPLETE",
+    "bytes": 35,
+    "sha256": "b72b3734e48c8b9ee769e563fa21c55e3a531a68c98d90029cd9090e7502312e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/config.txt",
+    "bytes": 290,
+    "sha256": "cd13f596ae1cdf414066b133a90a1fdcfd0c8aa72caa6616e4843c41bc645459"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "acd2790b031eb6499fe816637e63f860c919cb32355bd03a2528c45665800472"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "f942078e2a88e764173c70273a975ee90976037afb7ef18f86cc1e1cf29b49b0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "f4d4e77376f6d452a9754201b5c099d97125e7e5a8e8b5f41211aff12c7ec4e6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "e6722ceb9d68d5e7e194cc0233806d8bc716e883aa082903f5d42cd58e3f0912"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "568e86816e0e2b113d475593978fc3e806767b7fa64a5639f2f741e26d61231f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "f3d355f735af148c65e1d5dae4556cd3f6499169fc8b3060404dc524172f0c4b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "8e5d885432f0d9f5942eca694dc1e0c7fd559e18b2f2ae6c2597551dd48b33a3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "08ce812c41fd195bb414465577bd6b1c5cc720449f1d81470a902aa8cefb533f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "aaef237357b1b5f3c57a3fe0dfb9a770d6dd761b831d2a61e06024333955337e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "003dff3657cefce71253161719ed99e3df69ed22d388eab1869cdc25f4bbf4f5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "91d83d917ebc370800982f00361f77f3eb6ca80d60ef2fd5ed34ebcce13e7119"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "cc391b30596abdea92de79c64155afb2b444ba7f9878342bc42f102eb2077e40"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "2f55df2b6f2c957d9314b7901d7913049d3b104b4b3d5edfe8c0558009c643b3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "0171a4388f07e7eba1630eeaab6a819e3843b9bfbfe2cb622ba5f91bbf5385f5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "d9fece9262d8c424bed05026d0d1260d94fb933e958b92464d61228b160bd0ac"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "7d008114d5de5645151450a5251e71ef5e664a3d86062f3eaac06c9bacd4fe84"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "794f9e37f7c61126e534247f2b03d58822ce403ef34639517af70dc0ef7ddefa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "3c3944933634c0f6ef297ea6e3194414bb5e784ae796a0296bf0a0805555964b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "ea3d3c35c088d2baa5577b2e4d6af8f87e951382c08f919b83377ca16b421baa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "ff4fc1c78756084b521bd1e8de9eec14de8a7bcc69bc5b07bc4276b43ffe4e93"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "5bb14c3c268decff3e40ee51745e30f4dd054a9904eaa590e49a5b5013483a02"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "275cf39e48824f6ecbacd974d5ee63eb7b5720e346a483253c9061b3622c3fdd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "03c1093b1509ef15d173918a66b4e23b0cb0d880f5668ba17ec327e8e5ac4350"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "1e533dff2495ec85f4d58aed53d64140cac43e82f79fe5475d51d5d6f9e8e757"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "13947074fae2319388c37f9ce3cd44306ac80cf430fad268060b4f03b2889152"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "d4ed8162310d8a3dbb3cff66b2e977766a30efe9a1e44e6e6b97a10e3e8043b2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "3c1d4125314621e21d8e54dba04e93736c7a5c552630acbb34509b252bdd9210"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "20ac667874b4833dc6e8c3d4878cfcbc49b5d9d8a976d06242abb13cfea1e8e1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "192e792db1624ed3b2953a31018f2909fc59246559a1cb16a79cd469fb1553fc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "6ea7ca704331dece194520fee10c5466867d43046b7ad80881975ab68b9f08da"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "dd37024842fb79558587fbbe984af61a5ab5a5a4f661d07b48e180c2d45ab0b7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "7fe488fa11072a32604a6e2c2672d59443351af92cdc707768b6031f9c0558df"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "0ec22f13d0cd591058f9f6030f5d873db7c1abe370f1c4b817ea4a13476c42bb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "95723fcb6cfa6dda16e012206a6acd7bf0867f03154ba6704af1d8e3c1f283ef"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "a1cdf0aa5df0079133119752c69490a484d955970ea1fec013f8da488a6f44e5"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "c08f135e39f6d442803918fa25cab990e3fc94bdc6d7f0b98d0ef61f206ffab9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "1b20ef43be5268f3a5e76da802706ae437e62c1dfb4a84f3fcc7ee8e0f212dd4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "1770e79378d0f6a9d867a11cfb96ab5e7acc91912ac19a6658df12c3ae1ef339"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "7aa8c38a52f77f05e30065b8139c3a86012b883f8ed464dbcc9a5d138b4d1b33"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "3e939c37bfee808d879f596ea97e29c4cdfb6537eb3e2a32cbac966124e6727f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "70fd36405d308f11ec5fa704202b47b853ad64200c1ebe67cac5f69b5dc0f861"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "bbfdb6899fd4da3001b6d5aeaa816a8e8762b69945fa78ffe7f7798990f91304"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "2d24a4367a480cfba633e508993a4ae558cae29dee596e039378f64497927024"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "7809bbba40fb9f1e55d97f93d45e558f14305126c9d2487476765d8db8d94c8c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "dcdddc065fdc79b290946efa7cd1f5825fa0395a807dd4aa8843c33c5cc31075"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "faffeb5a1bc8bdb145b564103083fb8aaeb17b1550db78949744d290a134851a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "b3420a52e23dc02a157a5813fa84553e23a4e2149f9152b08ea38d15579212a1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "81841704289a03c7ec59e5cad8b2d840de9ae281312ee20a2b00a8db4caa1c63"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "df13a399ca4243aeb000f352752d3735092b422edb407f573e798cd425520aac"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "ea311c0015024832691e931da29807551248608a6b2886a93f8de7151f41ba4e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "ddfac0cabd3b71cb243530c114072e1a9e16c755222f56c7f1122e66915cad70"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "05a800c9d8e3afb4b1de9cec2f450c5a659e43a1f1875a82fe3180d871f869e1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "4b1cbbb963d53a3f05e4a2f9fcf3c982498ff6ec5433a1ff781f7553bc67af7f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "8aa62c5e7fa6b2cefa37faabbe77e8a99b345781132566bb1c2776ef2c78480c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "1dd8c7473031bbe46b51af4cf3565bba0d4f27898890a72d2cedb972027a453c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "1aac9b3e1b1a92206c8432aa2b87bb0083e1b8d415d86f3021521fc7366fe70f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "1ef5c24e893eadbd2ec823b12dce6012a6a68f59650fb95bb6ad0783f17f03bf"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "e2af71b11e7d6d46bc9c0904d923ccfe0f9d0af0784d1a99ac989ce6d4360aaf"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "c9a16b13024b021bd86c42bcf5802264ac88b4c45d1013db3f09a91567d0fc51"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "47c9d9da78d0c4893f607ff21b086c4fa6bf70b780833b52097d0850624c53a1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "c9fd9307e30222edfe7ae86ded6fa2fce2fe264b86fa645a760177d5ddc283a3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "9af7358dc133bd8e60a13025be874a5d2c84ecf12500014308d3b3e8535ec6cd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "2a7ad8c020162837d46e54eec7db79afdc41f244f16354bc6f24027687eebd74"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "47c77738add2cf433891daac7f8abb2f1312f4ec950e79cae08d9aab5e94efcb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L10_sigma0.1/replicas.csv",
+    "bytes": 10391,
+    "sha256": "0682658ea9e5a7b33a20a34d1d7460edbfbb7966cfb0c4f9aa0c562b95bd802f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/COMPLETE",
+    "bytes": 34,
+    "sha256": "219a41d1c7d2a7d166eb758550d8d4ef9094a987bb399cdabdc407a49b167871"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/config.txt",
+    "bytes": 293,
+    "sha256": "6c9e32a24b011827186b7a4531e63db0944aed5e3b6323f14fc9389825be364f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "e35e0488f1cd7fac34fb6c12babdd237a45e108a1d1cba94b4144a7391bbee4f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "0110054fe80a021c6713330b95027e33c2bd5d774f3050bbec4f2a9c2ca000f8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "6f1f56e283ac98f97666cd1130cf240a123cc81a92b7c844df492602a9d8a940"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "7137badf82e79579054f609d58b2c63404c93d73c4195ca057a1f0d57f4eff2d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "3798f23f2c26b35f48a32aae8eb059d76d305fff2db2b7cc6037ba1b767b11bc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "be85aa3096cd680b82d5a4e7c1f20ec3e952efcb1589f18ff2c14cbd9a38c62c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "e0e1b95270faf317eb315913e7735731bfa56ef9a3e358f17f8e5cf5f60651cf"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "5d1e125ac42e809969f80bf61182b312f14433b72b5fe4e58b34cd0dab33949d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "71f55dcfdeea242818d8aceff8b6c2bc3cb7263e76f7b2142825356fa3105e4b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "61947a7cf2bae15c24502ee67f65fbdbcd90aea943fa3dd47877f90ab3fd3a77"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "93f1c56f5892020c8b9ade7f01eb57d33405c7a9286f4b5b8f34fd3c0fb50ce1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "eecd665a54ad8bda279fcd35d1f747576dd3c2047e8aad990dae0cd32b46726d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "13a915a7cc0e79afbb8d0802bbbfa7dc1479544267ffb9cd1e64779dd4bd8692"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "6a99f8777f86ae1b8d401ccd65730d4ce76cfe475b942df1880549481e752357"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "54599c19e4720d76bc600bfa6b8d5a7eed30a6f6dd91792a33d3c9d05f1a2945"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "e5cf618f3e14654c3fa3ea80cefa55a4238b7fc79caebf4a1dcabd538afe39d9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "7d01adca75067f53aaad349a3908330a875907922565675f921492377ba28a27"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "84bfa133509c38b6ad2997f44138915996c8c65a230bae7cf06484c29e850725"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "86606dea5d4e2e4cc90609f4bd958b8618ebbd6a8abd6cff3e8a81b53844c89f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "7fe8efed1d3134413f11517bfdbda2c8f124d9663f24e235b424a456e400997b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "79022e96c508af807a1ba232dfa262ae7c44a865ac0ac9c05a3541880bb32414"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "11781e232895aaab06ee78a7c0e981b6f65c0c57696879051686aba6de28bf17"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "69a274cedfaf05c1345c8c7e0e12377ef33d1d4889cc36fd2391a7b76fae9b4b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "790eefb6979b1cad4d263bc2692b1a0250be248a24177a0bfdf1f032880c5294"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "da45eb087185ba6025910a4e89de93a153b58989bae21be9e58b5d7a2e711ee9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "e3f395ecf7363bbbc1bc1dab643ae7eeed8b00ee7e1d83c5c9bdbb8b4dbb9e10"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "35845697e8e7d68a623067f6d994ba82fcb7d68826d5f17257706bb4b5791df9"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "83736bc3a10d4713d5a5328949ce4eb1eeea0b22d9a1f932348dbc18ab51c47b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "85b5e4c861c1db116259a9b0eb3b8207bf4fd7aa74883e949b9e773dc04ba60f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "06b101e02559e75c0777588540310c10a0e83c2cded117b61d809dbd90408206"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "033dd990be3475e96b7e1daa6771b8bed4fd53acd658d11e38721eefefe2015e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "a052db4b5e6ae015695c0cc16395e6c703615b8f1fa11db1486536512fda83ce"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "cad9a3b3d31b15b79c155c98a8a02fe10e78878603f4c0bf38ad3ed9ea8a8ba6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "63d3ec83251564bd3c34249447be5efee8245934f7f6fc062836a03b3b3ad90b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "8c1aa82b41d8ffc97b44cea7aceec53086b791b59d756326cf707435997cd9ee"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "0487c8f1e2c0cce73a7f3bb53579fb8fd92d18b4d8871e9bcb813f53dff6eaeb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "96a967e364498c27ab11d6847b3a35100be1d92825604dec68a09b1494771f4b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "ae4f87e75e0401e9cfce344aab011834053fbc19d56244e75e1f021bca4b9883"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "1a4214a426a9811fd997ea0c8db0f9da73ea0915e668350a43d69e853d50d361"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "0a7cd798adc4c4682e7aa1cb6be110e943e423ce1cc6222a94ae56ae14c16d2a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "0fb667a4e6a66d6dfd0c63866a63538a60aafa917e5cda735a629def317d387a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "e2ee53b53fa109eabf22484435bc3260fdb00ef15f1ae5c2cb7c3d2b18f4e4b6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "e7137b306f885fa3e96aef3317b084cf93776f4761dcff21d4aee89d48e4f4f0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "1c7a669a194af7bf94c4c4b7eb4bebd2dbbc739c930d6824b9f715b7687c48ae"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "0134a1ee80aad7a33bcd5436b90bf8cd13bc28f213b9e705432446a809e379af"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "f204800addd223929da28633fe500bdcdc68780686b5bf0f0e3ef4747c70cac3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "d2f38e4d576ffd8cfcd4942b12516f83d68743fa76fc95e9bb3322fdf8f0be2d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "57dabf931dade4d79c7724e16f54f1265e1806a2fbae0e6bb18e96f2049b122b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "4c1c8445d1c9f449e24e3461100bfb3f5fe3064da4aca512df0466b3961e35c7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "91a721f344d839b0e327b34e0e52995626534c47aa6f345fd1ed9698ba1c5349"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "75a2b32935a3c0563a54f669a359d622877d8ebb88acf4b744e5b79526c16d6c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "b1ca6576d63a699a113b1c67b9152bc4042147ff75762491278f80d0e11624aa"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "f4c8fd18bd0646e1df454b9ed3bd7c10992e81b902b2df051adaf3214f60fb17"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "be2103a460896752a275999d10835cffdb6cd2ef2fcdcf8d7d882b716f52e72a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "42bfa7223e75acf2649b0d076e7cedbf7229480755c11cae037dcc166e83d773"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "3f99590acdc6f12caebe553cca1067590233b26eb83566233900423b527ba32f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "23849a1055918e4e91ab0d508c272e0e3ed1a750ae502e442ff3284bee644d10"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "5412eb9b90ebce703f8a64935915f2d5d9d55c5b0c4aec967bfd89a04bb5add1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "1181009cd6bf6dc5f40a72dc10539518d6692a7170a66b7930918087da177171"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "7532bd8e466e56ba4e9b16ef05640671643ed1706831f450fcb44b880743f07c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "94a69aaa173d77b307b69b0bd953757085a99131e7e6cd78e9eaab2d4ec5dfdd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "ba25f68514fb6a0e542a3bbcfa7f2732ceaff9ddb7a2609f524666ed848bf22f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "4f2dce4cee861228d35784a801db07b685e41fc55299cef7da5b5076223aef6e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "7fd12a20464569a20ddfb10d6a50a74c0ec826bfdb3a86631970db2e32167926"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.03/replicas.csv",
+    "bytes": 10617,
+    "sha256": "4827fcb4153ca3d97073dab2f81389dc4a338bf0efae8f5fe963fecea33de9b4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/COMPLETE",
+    "bytes": 34,
+    "sha256": "48fce1b6e0652380acb156b501515787f190a09f5aea9cc5e1927ceb6b39933c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/config.txt",
+    "bytes": 292,
+    "sha256": "1a02fc4e99f3c12bc1a3aca2fed33cdc325150c89ac2572d4c03a94e8d5145eb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0001.bin",
+    "bytes": 3145728,
+    "sha256": "61522a89403972d8fb103b3cc393c4d36d091c09656ac80706de2829f2949a39"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0002.bin",
+    "bytes": 3145728,
+    "sha256": "14fdc0336ce0e04ac985bbc329fbb8f017ee3f38777bdfcc9542560a1bfc9a8f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0003.bin",
+    "bytes": 3145728,
+    "sha256": "7d8627536d29c21f19c731372fe9710462da80a33c2f771c61c51b444f4177b3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0004.bin",
+    "bytes": 3145728,
+    "sha256": "904157a77ded7af1329a3aed91ed0665db1599624d52d86d9d7fdbe470403017"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0005.bin",
+    "bytes": 3145728,
+    "sha256": "5d74f1f3b43613c779525b3c7bbffc3a31fed844ac90a6950e921bc2bfcef469"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0006.bin",
+    "bytes": 3145728,
+    "sha256": "313db4a9f69ad27f54f1711355b685f51c9841904ebb8357407730a1099a3ef3"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0007.bin",
+    "bytes": 3145728,
+    "sha256": "8043511beb1d74886e7a9f93127f9267afc49266f8da8f9f497e3a2f51ce8206"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0008.bin",
+    "bytes": 3145728,
+    "sha256": "6e58fba6e2ff76a1a18e2425779b45b7ee472569cf043d4223f1c24b9b4dca7d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0009.bin",
+    "bytes": 3145728,
+    "sha256": "43e8950ea42fdb19a389ac461ec9927a90b2d506309e1a083400b22e74f41e67"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0010.bin",
+    "bytes": 3145728,
+    "sha256": "360651cf71ecaeb1ab30a8b82204d475a5cda3a0b0ed1dbe2d584978a93b2927"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0011.bin",
+    "bytes": 3145728,
+    "sha256": "c64ccb95569ab0907fd2e1c494ec48787f41ffac177ee2dc502aee0b564d51b1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0012.bin",
+    "bytes": 3145728,
+    "sha256": "17e69b233ae8bdf260223a56e4987752a350a685566c3bee64c0c827cd3b6821"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0013.bin",
+    "bytes": 3145728,
+    "sha256": "d898ad687344151cff29f0ad2abf479350e1e674d327db365cbcfafbc13e733a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0014.bin",
+    "bytes": 3145728,
+    "sha256": "752c18db754689cf0af08b890f9c27aa9a5cea63387d93f0a0c4fb289aeead36"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0015.bin",
+    "bytes": 3145728,
+    "sha256": "a87b79608527a741a1e9204bb28e44dab588d635675c360390af3422f66c509d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0016.bin",
+    "bytes": 3145728,
+    "sha256": "5eaf28f6d18718636f491678498e8a52e2de7ff03164ec969bed1ca59961cb3c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0017.bin",
+    "bytes": 3145728,
+    "sha256": "e7fc712b232465ad876998e569686195a110abc93dcb3429a028252998c58bf4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0018.bin",
+    "bytes": 3145728,
+    "sha256": "f07b5bf538a2769de886af6c652a5f93d299d0f8659b34728e3642d7a5567d6a"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0019.bin",
+    "bytes": 3145728,
+    "sha256": "a5a7ca10f6895ebc4983128465d459cabd01ae6ef49c1891c61ea778ea1916dd"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0020.bin",
+    "bytes": 3145728,
+    "sha256": "98b94c2000f412f8587f2714d278fb520d494bd343bffb8f7f20d040281c3717"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0021.bin",
+    "bytes": 3145728,
+    "sha256": "c5cce1441272f3a6e7996f9bec028039e4002596100528971350c6a3f8286b8f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0022.bin",
+    "bytes": 3145728,
+    "sha256": "2b8d59e18f693441d91562bd7bd289e5c4cf94e0dd40360ce30aae22353a79d1"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0023.bin",
+    "bytes": 3145728,
+    "sha256": "35a0d6cb31f3d9cc67f44fc420e8c26a5d38310537f50ad53ea14f0af0719c1b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0024.bin",
+    "bytes": 3145728,
+    "sha256": "f084fe4722ea91229d7dc287fd0eacbcefbf8702f9c48cf91b78b10b2c73912d"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0025.bin",
+    "bytes": 3145728,
+    "sha256": "90af74a1b9b9281199c649986d2d16f32fbfa811825fbfbe577af617ea3417c8"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0026.bin",
+    "bytes": 3145728,
+    "sha256": "a40f4e97bdadc1999c52832552158cc18c21cbd11ea74d1a47f4731af536bc98"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0027.bin",
+    "bytes": 3145728,
+    "sha256": "030c47653f356253d37f851cb133e6a8a7952a4fcf4a64f85f74511815a9551c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0028.bin",
+    "bytes": 3145728,
+    "sha256": "4bee56c6a24753173ccb1bc05b7bb13acebd5553373b58b56cfeda09ea5f688b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0029.bin",
+    "bytes": 3145728,
+    "sha256": "688fba9de62086671b99c2e15368a21486bf9480170c27dfcdfb3661478fd860"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0030.bin",
+    "bytes": 3145728,
+    "sha256": "7753c580a2925aedd9cbdefe51a5b86525d243c7621241a8cf568256e343015b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0031.bin",
+    "bytes": 3145728,
+    "sha256": "d0f4daea4c4d671e717a41147274ed61d120d18f7b14fbf13cfc590d4507477b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0032.bin",
+    "bytes": 3145728,
+    "sha256": "923f04a021f1cd2f62fa9df05080799e6b7c6ace5e61a618ade8cdfc1ba5def7"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0033.bin",
+    "bytes": 3145728,
+    "sha256": "e1c4f056c21d41ee88a02c82e665c753956ea3ee51fe7a3aa799f8859d2c4c7e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0034.bin",
+    "bytes": 3145728,
+    "sha256": "cf0e4f30732ef551e9d2b2839cf66aea78f8f435adecb4d67c75641082b14904"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0035.bin",
+    "bytes": 3145728,
+    "sha256": "de0195053752ae711adc6edbdcac377c881f6f6bfeb2dc73780f25fb6de23ed6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0036.bin",
+    "bytes": 3145728,
+    "sha256": "5ac04235d3ffd9a75fc6f40c053a5a68e0462be70ebde46ae941431ac10d1f97"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0037.bin",
+    "bytes": 3145728,
+    "sha256": "5cdea1f0a426d66f3aa863e7bd72fb480a79907076c4b15c7a1e627ddba3051c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0038.bin",
+    "bytes": 3145728,
+    "sha256": "7c66f448c512c12a1b64211008a79b4b9d545ab24f7c229155818a4f516e59cf"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0039.bin",
+    "bytes": 3145728,
+    "sha256": "17ca5aa1b6cf0942e6d2a2b40c5f28cf529083c4128c03d765d955b0abeb844f"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0040.bin",
+    "bytes": 3145728,
+    "sha256": "d108918f147a0ca56127d81e5ad773db1ef9ffae617a166d93acc7a5d65bb8c2"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0041.bin",
+    "bytes": 3145728,
+    "sha256": "325b6ab907eb91ebbe17fc6e44c7eadec4f450502c5efa871240f571120258d6"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0042.bin",
+    "bytes": 3145728,
+    "sha256": "d185e892aaa9758bd5d32b8a59d475c25da8df81b704a9ec5fb1aa0c5322124e"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0043.bin",
+    "bytes": 3145728,
+    "sha256": "aaf6d25746a608c294ec9b2a98ca6906c792ad6fb094c0b5620dbbef80a56444"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0044.bin",
+    "bytes": 3145728,
+    "sha256": "82b6b64d8f443db48f45d4091f81bd5ed0ff8f7b329d641111d3196b13263ed4"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0045.bin",
+    "bytes": 3145728,
+    "sha256": "326174517f408e328f205e5316317f477bfc4ab99af25b8269eeba111ffb1363"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0046.bin",
+    "bytes": 3145728,
+    "sha256": "9058daf9beb4176848e0167f8d6b18f1ef5a0695372e6def2823a442edd90c37"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0047.bin",
+    "bytes": 3145728,
+    "sha256": "871cdda565a2af234cc527cc2c8d9b82b229c6db975c090b6fbf648d622e3259"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0048.bin",
+    "bytes": 3145728,
+    "sha256": "da26dee078a7cbf680f79d4b4a4117e241eefae203c539fc3815c1527d635256"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0049.bin",
+    "bytes": 3145728,
+    "sha256": "211b6fbc9e83d6fe6542c0a108647c153d9c3ab11af9cd8a283f9fec67874253"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0050.bin",
+    "bytes": 3145728,
+    "sha256": "0aca3be77a02146c1b9e2e77174f25315107cb6c604a4ec951c643d1bc2e5785"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0051.bin",
+    "bytes": 3145728,
+    "sha256": "ea9badc2d2aa76b2ec7952295325c3e4c6f22dbb01a2c8c34a4794076221c2f0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0052.bin",
+    "bytes": 3145728,
+    "sha256": "8dca4b754ab33352443a0619c6bb22f7cee40075b1613888e680f2bb75eb1f03"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0053.bin",
+    "bytes": 3145728,
+    "sha256": "638126526e44dfed736efdd6eecebce8217c5f28f16682cf30c37f1e3f3cb06b"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0054.bin",
+    "bytes": 3145728,
+    "sha256": "400d8d5cbcfa76b27520ebd1dca03c03318a81d615d1aee2de399c27ac4d29d0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0055.bin",
+    "bytes": 3145728,
+    "sha256": "a47d04f4e7c3a5bf72a824288f135f32c30a8b61c5b034a9ed364d8d3e20c594"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0056.bin",
+    "bytes": 3145728,
+    "sha256": "1111b96787d10653b7cb6c536f41a7d4539c8c35300e3bc778bfff6a56d182eb"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0057.bin",
+    "bytes": 3145728,
+    "sha256": "0e8c92586c3afc2a18ccd8a79283bfe5942bf246a9a743390711de8e11dd89ca"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0058.bin",
+    "bytes": 3145728,
+    "sha256": "abb1e15c5d1903987d0cf3feaf02d18e02281f518d139215b4fdd837bd0b637c"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0059.bin",
+    "bytes": 3145728,
+    "sha256": "e4bd67ff38b6bc014c30b7014a84155838588d0f1d3f000224aee5311087a128"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0060.bin",
+    "bytes": 3145728,
+    "sha256": "69c028547ae80e15687948a4f61523f2ffb501d6e0aa952b39827ee5ce427f51"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0061.bin",
+    "bytes": 3145728,
+    "sha256": "da9a66b4520712fab566d84c23cefac86eb4c3da9b17d1ac2489eeaf2f6a6271"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0062.bin",
+    "bytes": 3145728,
+    "sha256": "23b4fb5594d987b2a9e9997ce7866be7bc88f53a74a943a9719aa8aa1597bb41"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0063.bin",
+    "bytes": 3145728,
+    "sha256": "c8e4644263687b9ae4bba5f1eae5bf0c39bf356728cdacc1d971b5d9e01663bc"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/rep_0064.bin",
+    "bytes": 3145728,
+    "sha256": "7e0f38ef4ee9d66b0c893496a8d3a7f45caaf6e5159309de17496cc9fe6dc2f0"
+  },
+  {
+    "path": "simulation_data/rosenbrock_20260908/SM_L50_sigma0.1/replicas.csv",
+    "bytes": 10562,
+    "sha256": "e3cb9d96c5ad8f25114e7879ca953e12c6a2e18bad118716ce95d835c1864256"
+  }
+]

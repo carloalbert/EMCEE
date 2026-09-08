@@ -16,3 +16,4 @@ __pycache__/
 *.pyc
 simulation_data/
 transfers/
+/EMCEE-simulation-data-*.zip

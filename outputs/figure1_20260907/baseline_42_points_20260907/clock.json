@@ -1,0 +1,15 @@
+{
+  "c_DE": 1.0,
+  "c_SM": 4.530289395983128,
+  "c_SM_se": 0.056657865764893296,
+  "calibration_d": 100,
+  "calibration_l_min": 1.0,
+  "calibration_points": 2,
+  "method": "inverse-variance mean of independent matched SM/DE IAT ratios; no small-l calibration",
+  "SM_rho": 2.151,
+  "DE_ell": 2.38,
+  "completed_points": 42,
+  "planned_points": 42,
+  "error_bars": "one standard error across independent replicas; coordinate averaging within each replica",
+  "clock_uncertainty": "common multiplicative uncertainty, excluded from individual error bars"
+}

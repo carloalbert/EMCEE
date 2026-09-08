@@ -1,0 +1,129 @@
+{
+  "target": {
+    "left_mass": 0.8,
+    "separation": 8,
+    "sigma": 1,
+    "mean_x": -2.4,
+    "var_x": 11.24,
+    "right_half_mass": 0.20001900274509987,
+    "expected_collapsed_fraction": 0.01152373911349945
+  },
+  "runs": [
+    {
+      "move": "DE",
+      "config": {
+        "move": "DE",
+        "d": "2",
+        "L": "20",
+        "nsweeps": "262144",
+        "nrep": "128",
+        "seed": "902609080000",
+        "tuning": "2.38",
+        "separation": "8.0",
+        "sigma": "1.0",
+        "left_mass": "0.8",
+        "columns": "mean_x,mean_y,right_fraction",
+        "dtype": "float32_little_endian",
+        "initialization": "independent_exact_product_mixture",
+        "recording": "every_ordered_sequential_sweep"
+      },
+      "statistics": {
+        "acceptance": {
+          "mean": 0.27268603444099426,
+          "se": 3.9179616895799647e-05
+        },
+        "crossing_rate": {
+          "mean": 0.03044019639492035,
+          "se": 1.571221242950765e-05
+        },
+        "collapsed_fraction": {
+          "mean": 0.011290669441223145,
+          "se": 0.0002445116106150109
+        },
+        "right_fraction": {
+          "mean": 0.20000821948050224,
+          "se": 8.888090213735034e-05
+        },
+        "x_second_moment": {
+          "mean": 17.000258017183874,
+          "se": 0.0009467473996807046
+        },
+        "y_second_moment": {
+          "mean": 0.9999178325721553,
+          "se": 0.0001554823621779258
+        },
+        "total_collapse_episodes": 5818,
+        "longest_collapse_sweeps": 663,
+        "mean_observed_collapse_length": 65.11722241320041
+      },
+      "lag_zero": [
+        0.9985996572335992,
+        1.0005142766878607,
+        0.9980993151625387
+      ],
+      "lag_zero_se": [
+        0.0012119815882127918,
+        0.0005342668400613979,
+        0.0012885411781039197
+      ]
+    },
+    {
+      "move": "SM",
+      "config": {
+        "move": "SM",
+        "d": "2",
+        "L": "20",
+        "nsweeps": "262144",
+        "nrep": "128",
+        "seed": "903609080000",
+        "tuning": "2.151",
+        "separation": "8.0",
+        "sigma": "1.0",
+        "left_mass": "0.8",
+        "columns": "mean_x,mean_y,right_fraction",
+        "dtype": "float32_little_endian",
+        "initialization": "independent_exact_product_mixture",
+        "recording": "every_ordered_sequential_sweep"
+      },
+      "statistics": {
+        "acceptance": {
+          "mean": 0.49979854226112364,
+          "se": 0.00015376360132744263
+        },
+        "crossing_rate": {
+          "mean": 0.002743266522884369,
+          "se": 2.9575711263215413e-06
+        },
+        "collapsed_fraction": {
+          "mean": 0.01142767071723938,
+          "se": 0.00019570498553337759
+        },
+        "right_fraction": {
+          "mean": 0.200354678928842,
+          "se": 0.00029658296660210753
+        },
+        "x_second_moment": {
+          "mean": 16.99910676837539,
+          "se": 0.00118052266693725
+        },
+        "y_second_moment": {
+          "mean": 1.000138203582825,
+          "se": 0.00020751197661884253
+        },
+        "total_collapse_episodes": 14106,
+        "longest_collapse_sweeps": 325,
+        "mean_observed_collapse_length": 27.18339713597051
+      },
+      "lag_zero": [
+        1.000765337628079,
+        1.0015444176696087,
+        1.0014723466579307
+      ],
+      "lag_zero_se": [
+        0.00326985677529847,
+        0.0010939111391176162,
+        0.0035081874610386255
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "current_clock": 4.530289395983128,
+  "objective": "Weighted least squares in raw tau/d: tau_SM/d = c_SM G(l); one scalar, no intercept",
+  "caveat": "Formal errors and chi-square use replica sampling errors only. Model discrepancies, finite windows and quadrature error are not modeled; fits reuse evaluation data.",
+  "fits": [
+    {
+      "subset": "all",
+      "n": 23,
+      "c_SM": 4.396617782607136,
+      "formal_se": 0.017312877983566715,
+      "chi2": 185.2921507987969,
+      "dof": 22,
+      "chi2_current": 244.9049950318059,
+      "rms_relative_current": 0.06207101593764331,
+      "rms_relative_fit": 0.058262449391590025
+    },
+    {
+      "subset": "l >= 1",
+      "n": 11,
+      "c_SM": 4.275458912212119,
+      "formal_se": 0.023642944231251975,
+      "chi2": 83.13575353418429,
+      "dof": 10,
+      "chi2_current": 199.30726551073815,
+      "rms_relative_current": 0.07611930808721508,
+      "rms_relative_fit": 0.047935248123024764
+    },
+    {
+      "subset": "d = 10",
+      "n": 7,
+      "c_SM": 4.1418810487240965,
+      "formal_se": 0.03207796400893524,
+      "chi2": 40.71315393938832,
+      "dof": 6,
+      "chi2_current": 187.32312833561016,
+      "rms_relative_current": 0.0934263001897459,
+      "rms_relative_fit": 0.05737815373633083
+    },
+    {
+      "subset": "d = 30",
+      "n": 7,
+      "c_SM": 4.448886956088127,
+      "formal_se": 0.037005187178768835,
+      "chi2": 37.6321631528305,
+      "dof": 6,
+      "chi2_current": 42.47109643272306,
+      "rms_relative_current": 0.05767928756496637,
+      "rms_relative_fit": 0.05811600924929016
+    },
+    {
+      "subset": "d = 100",
+      "n": 9,
+      "c_SM": 4.524747341068412,
+      "formal_se": 0.0247370558464719,
+      "chi2": 15.060576977247816,
+      "dof": 8,
+      "chi2_current": 15.110770263472652,
+      "rms_relative_current": 0.021671889065973324,
+      "rms_relative_fit": 0.021893274222475046
+    },
+    {
+      "subset": "d = 100, l >= 1",
+      "n": 4,
+      "c_SM": 4.4780325227901425,
+      "formal_se": 0.03456489097421118,
+      "chi2": 5.738023399995868,
+      "dof": 3,
+      "chi2_current": 8.023708816395924,
+      "rms_relative_current": 0.021344539126658776,
+      "rms_relative_fit": 0.018656284375206965
+    }
+  ],
+  "matched_DE_fit": {
+    "c_SM": 4.253123024254174,
+    "chi2": 224.50711909544245,
+    "chi2_current": 443.36947582591336,
+    "dof": 22
+  }
+}
