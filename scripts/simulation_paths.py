@@ -1,5 +1,6 @@
 """Portable input paths for local-only simulation data (standard library only)."""
 
+import json
 import os
 from pathlib import Path
 
@@ -27,6 +28,17 @@ def simulation_input(value, *, root=None, data_root=None):
     except ValueError:
         relative = path if not path.is_absolute() else None
     candidates = []
+    ledger = root / "data/consolidation_moves.json"
+    if relative is not None and ledger.exists():
+        mapping = json.loads(ledger.read_text()).get("paths", {})
+        for old, new in sorted(mapping.items(), key=lambda item: -len(item[0])):
+            try:
+                suffix = relative.relative_to(old)
+            except ValueError:
+                continue
+            relocated = root / new / suffix
+            if relocated.exists(): return relocated
+
     if relative is not None:
         parts = relative.parts
         if parts and parts[0] in ("outputs", "simulation_data"):
@@ -44,6 +56,8 @@ def simulation_input(value, *, root=None, data_root=None):
         except ValueError:
             continue
         candidates.append(data_root / "archive/rescued_2026-09-07" / suffix)
+    candidates += [root / "legacy/simulation_data" / c.relative_to(data_root)
+                   for c in candidates if c.is_relative_to(data_root)]
     for candidate in candidates:
         if candidate.exists():
             return candidate

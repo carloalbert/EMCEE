@@ -1,7 +1,9 @@
 #!/usr/bin/env Rscript
-out<-'outputs/figure2_20260909';dir.create(out,showWarnings=FALSE)
-b<-read.csv('outputs/bimodal_20260908/acf.csv')
-r<-subset(read.csv('outputs/rosenbrock_20260908/acf.csv'),sigma==.1 & observable=='x' & lag>=1)
+args<-commandArgs(trailingOnly=TRUE)
+base<-if(length(args)) args[1] else 'outputs'
+out<-file.path(base,'figure2_20260909');dir.create(out,showWarnings=FALSE,recursive=TRUE)
+b<-read.csv(file.path(base,'bimodal_20260908/acf.csv'))
+r<-subset(read.csv(file.path(base,'rosenbrock_20260908/acf.csv')),sigma==.1 & observable=='x' & lag>=1)
 pdf(file.path(out,'figure2.pdf'),width=10,height=4.05,family='Times',useDingbats=FALSE)
 par(mfrow=c(1,2),mar=c(3.8,4.2,.5,.6),mgp=c(2.6,.65,0),las=1)
 plot(NA,xlim=c(0,200),ylim=c(.003,1.04),log='y',axes=FALSE,

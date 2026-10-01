@@ -15,9 +15,9 @@ import subprocess
 from simulation_paths import simulation_input, simulation_root
 
 ROOT = Path(__file__).resolve().parents[1]
-PROTECTED = ("data", "outputs", "reference", "simulation_data")
+PROTECTED = ("data", "outputs", "reference", "simulation_data", "legacy")
 LOOSE_RESULTS = ("Rplots.pdf",)
-REPORTS = {"outputs/repository_inventory.csv", "outputs/housekeeping_preservation.json"}
+REPORTS = {"outputs/repository_inventory.csv", "outputs/housekeeping_preservation.json", "outputs/consolidation_verification.json"}
 
 
 def digest(path):
@@ -37,7 +37,7 @@ def records():
     for directory in PROTECTED:
         for path in sorted((ROOT / directory).rglob("*")):
             relative = path.relative_to(ROOT).as_posix()
-            if path.is_file() and relative not in REPORTS:
+            if path.is_file() and relative not in REPORTS and path.name != ".DS_Store" and "__pycache__" not in path.parts and path.suffix != ".pyc":
                 result[relative] = {"bytes": path.stat().st_size, "sha256": digest(path)}
     return result
 
@@ -49,15 +49,24 @@ def write_json(path, value):
 
 def verify(snapshot):
     for relative, expected in snapshot.items():
+        if Path(relative).name == ".DS_Store": continue  # Finder metadata is not research data.
         path = ROOT / relative
+        ledger = ROOT / "data/consolidation_moves.json"
+        if ledger.exists():
+            mapping = json.loads(ledger.read_text()).get("paths", {})
+            for old, new in sorted(mapping.items(), key=lambda item: -len(item[0])):
+                try: suffix = Path(relative).relative_to(old)
+                except ValueError: continue
+                path = ROOT / new / suffix
+                break
         if not path.is_file():
             try:
-                path = simulation_input(path, root=ROOT, data_root=simulation_root())
+                path = simulation_input(ROOT / relative, root=ROOT, data_root=simulation_root())
             except FileNotFoundError:
                 raise RuntimeError(f"Missing preserved result: {relative}") from None
         if path.stat().st_size != expected["bytes"] or digest(path) != expected["sha256"]:
             raise RuntimeError(f"Changed preserved result: {relative}")
-    print(f"Verified {len(snapshot)} existing result files byte-for-byte.")
+    print(f"Verified {sum(Path(p).name != chr(46)+'DS_Store' for p in snapshot)} result files byte-for-byte (Finder metadata excluded).")
 
 
 def import_tree(source, destination, report):

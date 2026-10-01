@@ -1,0 +1,1325 @@
+{
+  "files": [
+    {
+      "path": "simulation_data/bimodal_20260908/DE/COMPLETE",
+      "bytes": 35,
+      "sha256": "188fc405c4de3bf5b00a751f85356908574601a0d6dba7178f5753246a5e1731"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/acf_cache.npz",
+      "bytes": 578660948,
+      "sha256": "4ca49b25e3630880cc738134938fc84597354005120055579bd7b4d7fb8c617d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/config.txt",
+      "bytes": 265,
+      "sha256": "c7a0ec4825bcdf5497792bd3c730a11d92ef39865e7fb270389c0b76df6e0b10"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0001.bin",
+      "bytes": 3145728,
+      "sha256": "90dc79c4dcad3bf3e6a1a2e02ef7d5553a68abdeb93f1e423bffafb7e9a7b8d0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0002.bin",
+      "bytes": 3145728,
+      "sha256": "aa8a3a1edefa309ba064ee91ba5621bf5cf804a5e93c46a08e2d096fc868e231"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0003.bin",
+      "bytes": 3145728,
+      "sha256": "b145d4e1fbac08f57615db1320e4ceb24bb1407f79bb5491b0e71d4bad211632"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0004.bin",
+      "bytes": 3145728,
+      "sha256": "4cd4511e6dd05ee8f2dba6ec90ec53eff8b54246924a2fa74e1687eb48b5247e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0005.bin",
+      "bytes": 3145728,
+      "sha256": "e1cc7e76ac5a19b9ffe5c9357668673d0222e858925da9f0156a4765a759bd5e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0006.bin",
+      "bytes": 3145728,
+      "sha256": "00d3f964e1eb5386b9ab4528a3e29d48e8c335b91695de9452cc3a528046847e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0007.bin",
+      "bytes": 3145728,
+      "sha256": "3e9d82cd1c670d4b548fb384c0f865ede89d9423030012682994c4e2efd191d0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0008.bin",
+      "bytes": 3145728,
+      "sha256": "cbe9caa934ed4f81b98738b82363cb18b4ec109d43c7221b6c00d79cbcac4572"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0009.bin",
+      "bytes": 3145728,
+      "sha256": "944cd81fa7b8b1de25177cf851b94a8a9d17e07ea9c591612cf49cd114f862ac"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0010.bin",
+      "bytes": 3145728,
+      "sha256": "88bd683f2fd24a5e389c76e8ff4ec91cf0272da069e664db75b56f768b52d491"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0011.bin",
+      "bytes": 3145728,
+      "sha256": "42843438ba7ec206faecbf980059d220ae08d48404dd34ce3a3375067fd120b8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0012.bin",
+      "bytes": 3145728,
+      "sha256": "f4cb38a88ec38ca4bf5613c97dea845f923a23df8736bd2cdff8d0050833234f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0013.bin",
+      "bytes": 3145728,
+      "sha256": "ad3ab5474d1f44d4213ff7b3e142e7881f519925d12a6604ded4dd2b8220361d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0014.bin",
+      "bytes": 3145728,
+      "sha256": "ac27f8279d0a2febbeca4685ca89b2bd54b4e83c6ff3d090a50e11ac5b48ecdf"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0015.bin",
+      "bytes": 3145728,
+      "sha256": "45b71cfe516535db1a277aa1c55b823e875ec563ff59969076aed9798fa19028"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0016.bin",
+      "bytes": 3145728,
+      "sha256": "4ca79c4fe7998ad65d056f372c19b3b20921e3133877759217b518e15535a949"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0017.bin",
+      "bytes": 3145728,
+      "sha256": "db01b26659edaaeae6aca9953851ec331db80315a74368491c231ed82bbd8d9e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0018.bin",
+      "bytes": 3145728,
+      "sha256": "47cf6e2a6347c829f225c0e305db3f85b822e71b70e52f4d8ee7f785dc23c616"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0019.bin",
+      "bytes": 3145728,
+      "sha256": "a9ff720f2cb051995cd671eebdf036009828d6130d532bf173725e03fc7d98f5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0020.bin",
+      "bytes": 3145728,
+      "sha256": "45ea6d5546637168b0423c7d341c50d78e0aca227e399223d25b0cb931b2765c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0021.bin",
+      "bytes": 3145728,
+      "sha256": "6befbdff5d23a2737b3042a0b25fddba4101f759bb4ebe423d81a363aea4d5f8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0022.bin",
+      "bytes": 3145728,
+      "sha256": "666b38f06fc08c1643e1252da0c9bd5daf285e634073fba2a0755ce705eea865"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0023.bin",
+      "bytes": 3145728,
+      "sha256": "9ab37b1731bc1e4ed2c5b1743e8f5e6a7a3f7135cfcc1d9e29a1b0c915012b4f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0024.bin",
+      "bytes": 3145728,
+      "sha256": "bf2ac7f48463e99e5a292702ed570634bf6d29a6f0dd29b9deb6f15ff4df2093"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0025.bin",
+      "bytes": 3145728,
+      "sha256": "2bce616931f7d9710f70148e439a6a2a88cc0fbaaf5131fd6ee44469aa346518"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0026.bin",
+      "bytes": 3145728,
+      "sha256": "70e04dcf4533ccd738fe0bae7aa4779a72ccfe1e4cb9cfe6ca8ee08bbddc9bae"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0027.bin",
+      "bytes": 3145728,
+      "sha256": "458b1625466dc1393dad175cc44303ef3388f7ccf892c828fc9894e119d9afb0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0028.bin",
+      "bytes": 3145728,
+      "sha256": "7ef8cb3f7777e1fbb32d17e061901421fac4e95fa1bd10b7670d07dada911285"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0029.bin",
+      "bytes": 3145728,
+      "sha256": "fdeebadbbdb67c82f2c2caf060d2f27f099a8659bd2fb45387946739d355577a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0030.bin",
+      "bytes": 3145728,
+      "sha256": "6aefba24e99ac1e9ab38ad5a18478c66b1752d551f938fda296d27e29c3a3577"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0031.bin",
+      "bytes": 3145728,
+      "sha256": "5b122a45ad07bb2c91ce25fb9713e94de68864fa39d12f62f8b7aabea3af09fd"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0032.bin",
+      "bytes": 3145728,
+      "sha256": "f9e83e91e5879f1be75140126d7c563a21ec678489b5c7fcfc6f186cd7fa8a18"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0033.bin",
+      "bytes": 3145728,
+      "sha256": "cb7bbc0a22a6221cb76b2175431aeb859c0665a8d1cf2f74ed4d3feb15aec179"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0034.bin",
+      "bytes": 3145728,
+      "sha256": "ef10da87e3b68e108c7b53f16d937b2b2b16ff6f6bfeaee1bb6e583565ca0dd0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0035.bin",
+      "bytes": 3145728,
+      "sha256": "78d28fa7fb5c8237b75c29a108db588a4f1b13a8f1e0e3344b78f39a1beb419e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0036.bin",
+      "bytes": 3145728,
+      "sha256": "098a7fe5134fd7e4c579aa2d534d9c358e6465a65640917ba43e5c42f1f533ff"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0037.bin",
+      "bytes": 3145728,
+      "sha256": "b750f9d43613716f20162f4bb8a40308e4ce9eadcde4bf8e3dc3bec9f9966388"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0038.bin",
+      "bytes": 3145728,
+      "sha256": "aff91df1a56567bdf19a83bb00bb5ab31b2726fc9c706a50910b1028e3620979"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0039.bin",
+      "bytes": 3145728,
+      "sha256": "f8fffde99628353bc95d6916ba05451d5187b468fe0f860b4bef72644f7f7b92"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0040.bin",
+      "bytes": 3145728,
+      "sha256": "d9176533c974466fac587de1952880030faa66cf50283c01d67875c549e1cecc"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0041.bin",
+      "bytes": 3145728,
+      "sha256": "d7c36516dbc27bc139d7ebcb81d263fc49824ed995b1b48aafea9e25c497e211"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0042.bin",
+      "bytes": 3145728,
+      "sha256": "a5a6ca372dd273655cf631a4fde8543ddaec7b0943fe00ce7559b1d89154f272"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0043.bin",
+      "bytes": 3145728,
+      "sha256": "a1fb68a00b3bfc2b766135895f2588e01a94e5f862f9402851c1460faa7d9322"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0044.bin",
+      "bytes": 3145728,
+      "sha256": "5a9b520bcada526082cbfa655866125f08e4b7d8a7f3d0b32f7700cf228c3ab1"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0045.bin",
+      "bytes": 3145728,
+      "sha256": "00ecbdf8f476989a5338a9a2eba96f3b6d9650a51b79aeb37c5e1d3cbdc7c0b9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0046.bin",
+      "bytes": 3145728,
+      "sha256": "37a3c4bd7d89cf3c505070c469125c837a903ca31c4f11479bc31394b4739176"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0047.bin",
+      "bytes": 3145728,
+      "sha256": "54cf6ba57de1f57891e689186f9539d6a4fbd41d659dd5c8e825b70c4fc72aaa"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0048.bin",
+      "bytes": 3145728,
+      "sha256": "a17ca9e4b86d36d0979deb1d8c1819a6f9d4448aa90d085ccf827340cf9a27c9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0049.bin",
+      "bytes": 3145728,
+      "sha256": "f01d6633cdf1acfd85d916de557d4a0369d29e79aa8bd4d42c787670bff07fbb"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0050.bin",
+      "bytes": 3145728,
+      "sha256": "81af868437fbce95716039d2d555a843b83b7e91245b27c1898ffe3f70018397"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0051.bin",
+      "bytes": 3145728,
+      "sha256": "fe7a5ba33594c9d6c3401241bc18e05c6786f97719937ea9546a64a71310e8d0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0052.bin",
+      "bytes": 3145728,
+      "sha256": "ecadaae6433f8bbdd7b75a496fbabde8509b998a7f8fe81e664237f464b91b0a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0053.bin",
+      "bytes": 3145728,
+      "sha256": "1ab3082821e4da36410b4268f4b34b70415db82cbc6000fe7b174992c586effc"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0054.bin",
+      "bytes": 3145728,
+      "sha256": "2edc16e69f2ad9090127b469ea6632cee5a5c98331f8686c1c67c4abd62eb3b1"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0055.bin",
+      "bytes": 3145728,
+      "sha256": "731985e2262e1a7f0a15172818c0e1b97bb53a4a8f71fccec528930a52801f49"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0056.bin",
+      "bytes": 3145728,
+      "sha256": "a84e7544d83c7f472df06167306028b8c3a94be919b7350123021796ddf8b471"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0057.bin",
+      "bytes": 3145728,
+      "sha256": "8ea4790f4ca762566d69d7ec00655e95ddcfa34fb84488ef771080f7f67bdc62"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0058.bin",
+      "bytes": 3145728,
+      "sha256": "3e6c1cc2ee2649800611f46bd88afeb5e59ad5bda4c5c6e2c646fad1663de66e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0059.bin",
+      "bytes": 3145728,
+      "sha256": "3a4e2e049ed6d670507756c2042b542df5e373cccbfb2b8272f57a148d0867f7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0060.bin",
+      "bytes": 3145728,
+      "sha256": "8542ba0f9ba0f8179b9b18e16410a78fedc5bcd2e8db2eb99df3bbc2e7028ca3"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0061.bin",
+      "bytes": 3145728,
+      "sha256": "29b14fc662b7e762bf15cca085d8685c45c7350bf82c3765791ee9f375f95e56"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0062.bin",
+      "bytes": 3145728,
+      "sha256": "7ec4e59a82c9b4a35a6d1931c256b2adac1e48f4d845e9befd46a694708a0737"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0063.bin",
+      "bytes": 3145728,
+      "sha256": "248424742e88e97390ba7d0825edf372b3d757bfac9dc41026cf28e45f57a4dc"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0064.bin",
+      "bytes": 3145728,
+      "sha256": "8aa3de7d6d85901d444cb9cf6b4e12e15bab5802e10a1a050eb6fd6067f2f737"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0065.bin",
+      "bytes": 3145728,
+      "sha256": "3965fd9fb3b02a665228ec54b38eff1fa2f1046cd30e75e8805b1e18f0fba20b"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0066.bin",
+      "bytes": 3145728,
+      "sha256": "fbd3f9096d2a14d71d3393268849d46dcccf5df66c7115729541eb59fb766fa0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0067.bin",
+      "bytes": 3145728,
+      "sha256": "67c8e42d5815bf90ec5c0a0a0cd14a2e1d3ae8a874eec3bdfbf381cadd8cdfd0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0068.bin",
+      "bytes": 3145728,
+      "sha256": "1a7d661458219300a0faff4c400f4853a01667e481194d562e53c5c72ec2bc92"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0069.bin",
+      "bytes": 3145728,
+      "sha256": "2cb8a4143abd02b2d57500b06947168eb2c202b9221512dc20c88afba6ef4b9f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0070.bin",
+      "bytes": 3145728,
+      "sha256": "974da44ce63cc77ce338990ca2025fbfa7ded6b22eefddabad6ee9bf0fef6718"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0071.bin",
+      "bytes": 3145728,
+      "sha256": "7bfdbfc42ea8411fda16b4574e5cb828ab1575363be516b9c52eaaf65c7675d2"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0072.bin",
+      "bytes": 3145728,
+      "sha256": "6df61dc9186c135b392d77d3c325bb86f0adb51d49bd8af194f4d5f0872814ec"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0073.bin",
+      "bytes": 3145728,
+      "sha256": "8d6dcae4f3c5cd77755aca369a51f5d6bee721be038883738256d262d46e6fee"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0074.bin",
+      "bytes": 3145728,
+      "sha256": "57829b56450155ae3671250509e4769649bba0556d8987923c55f858e8957f76"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0075.bin",
+      "bytes": 3145728,
+      "sha256": "3c1b2ac4e40b4041419b771bbe9f640499470a9e9e4ff59cf17ba5b314b87ff8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0076.bin",
+      "bytes": 3145728,
+      "sha256": "f273af10422d503ff9aaf80d494ab11a0187f2b1bcf2d8d8d7c5ffd528f7136b"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0077.bin",
+      "bytes": 3145728,
+      "sha256": "fc3638c46f9a8e419de59a6b21169e09b1909370ff641ba2c9cc30564ef72516"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0078.bin",
+      "bytes": 3145728,
+      "sha256": "dacc25e0c8f8d98ec18e261375a6fa2e6f319f9957d004c3575dc4619025ee59"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0079.bin",
+      "bytes": 3145728,
+      "sha256": "77cd680f3ea45d045590d9d02275ebc0a861624260b0bf38127599c758c0e3d5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0080.bin",
+      "bytes": 3145728,
+      "sha256": "a6e4fd39f85fad5c5e61f2ce09aceab2b4ae6f90a81d044a4c72ad92c19443ae"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0081.bin",
+      "bytes": 3145728,
+      "sha256": "9c479c91d94388589682e92358b123ffbefa146a0edd3baf941b4b5aa858e8d4"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0082.bin",
+      "bytes": 3145728,
+      "sha256": "68f607612ebed40058f2fea100db930fd33d2a84cb4c7781aa9388b801e6f2a4"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0083.bin",
+      "bytes": 3145728,
+      "sha256": "6eecd1239643e7f00afab3b1e2d4764aaad647bd99d39052fa948ae90e42304d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0084.bin",
+      "bytes": 3145728,
+      "sha256": "72fc7eed4bb06cf1cab13dc809ca90d5e96fed4696fc312ba2bb2777314cb23f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0085.bin",
+      "bytes": 3145728,
+      "sha256": "b2473826990190eee3e13a453df97ba7fc77306462f8190801f83ad46e98c95f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0086.bin",
+      "bytes": 3145728,
+      "sha256": "b7eb322c8effe5e8d19de301a5e3475fc44e0bc9baccffbd8e0c3fd902bd01ac"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0087.bin",
+      "bytes": 3145728,
+      "sha256": "a840a51f9b09a5e4e51f3b74d28461b0d42ce57d80dc4f9742400579a6bbff09"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0088.bin",
+      "bytes": 3145728,
+      "sha256": "8b9579b8aafb24296cc62189d302b1331defc05a6e07b02dbbdba3b9302642bb"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0089.bin",
+      "bytes": 3145728,
+      "sha256": "ad16e4503abd6b76d4b7fa9c8517303e4f379b2509846dcfa6599b3c7ae7a040"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0090.bin",
+      "bytes": 3145728,
+      "sha256": "bebb6171fd758a892de5617e914a047654032974222b0d045cdddb6f0f96a889"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0091.bin",
+      "bytes": 3145728,
+      "sha256": "2eb31cc776363218c8826a2035e9aab3042e46f7dbf78beb571fa84093569a57"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0092.bin",
+      "bytes": 3145728,
+      "sha256": "1d8ef73a737b196a3c967a16075216052c3cb51bf64917e1e734c78069381b17"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0093.bin",
+      "bytes": 3145728,
+      "sha256": "8c3503ba150eb80b359abcac571a0ab0e67b56a389a9bab5ca561c3b948c60d6"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0094.bin",
+      "bytes": 3145728,
+      "sha256": "a34a8b8f8e00c72f21894bf7569221e576d63130e112b11fbfec17f67ca528db"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0095.bin",
+      "bytes": 3145728,
+      "sha256": "f192f1abcae75b2a37e8e7af7aafcb033800f0e085ade8b04eff91308a4897e5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0096.bin",
+      "bytes": 3145728,
+      "sha256": "2e003e900ab0966d617682c93ccc2c0566a478c30bcb6db2e412c17203eed4c3"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0097.bin",
+      "bytes": 3145728,
+      "sha256": "19d36ce5eab16be3575a979b834f12b4bed1c7078cb491bfaeedb55ba846c1f3"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0098.bin",
+      "bytes": 3145728,
+      "sha256": "95363b0c13425702350f326d9f5d0181faebcbd1473f3a2f9e206621d5be11d7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0099.bin",
+      "bytes": 3145728,
+      "sha256": "1a0ab1c070d87c765fb73979da85d443052dea88f1b0072a04c3b67f71c819d9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0100.bin",
+      "bytes": 3145728,
+      "sha256": "ae61f6349ad1458603a0707758ee685fd17cb78b3438dfbbb64878a7197a41bc"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0101.bin",
+      "bytes": 3145728,
+      "sha256": "787d9df8dd1476ee7f7a721ec5dd34cff923ab901336697e05d9bbfe41b63846"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0102.bin",
+      "bytes": 3145728,
+      "sha256": "2d79608823ce2887c589b6757c792cdde7cf56d40bf85b6d4c54d7629899fc8d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0103.bin",
+      "bytes": 3145728,
+      "sha256": "c630bffc65d6601225fcdd3c2aff2befde013312d16abe2d4184598bd96b6375"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0104.bin",
+      "bytes": 3145728,
+      "sha256": "8b004a1fcc51a7f1cbb6585f4904770f3a162fe2f2afa1aa7959bd43ea76b249"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0105.bin",
+      "bytes": 3145728,
+      "sha256": "8bb4f0638009f30ab7d68c030892201f8b77af3bdcf4e5cd7c78e6cea6695501"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0106.bin",
+      "bytes": 3145728,
+      "sha256": "7e7599ba1f44d993731c3f3951708aee422643cf9947ba3b72f714d914df3057"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0107.bin",
+      "bytes": 3145728,
+      "sha256": "085a952c4156979daca3d354413f201474cb479326a5112bc479816833406365"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0108.bin",
+      "bytes": 3145728,
+      "sha256": "2021f47aefd8cee8a8f1b4105275eaefd3fe2e620bae0d216fa313c93f979e7e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0109.bin",
+      "bytes": 3145728,
+      "sha256": "b37aeba6cafd0671ff2ef350ddcc3e720f13fe01805518a2c754fbd44e7e95b0"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0110.bin",
+      "bytes": 3145728,
+      "sha256": "d36be895737e2a2039917d5d38fc53b2de12564c161cc6b1c5791509beaff475"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0111.bin",
+      "bytes": 3145728,
+      "sha256": "71838ede29754f2a38d8ccc051f6d1c2aa79ecf788d44913739fd12f1b326c62"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0112.bin",
+      "bytes": 3145728,
+      "sha256": "22b9dd478c474f40d2fd1286d995a7f8c7e9b82620f3331974e5e4fdde24b953"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0113.bin",
+      "bytes": 3145728,
+      "sha256": "6d8fc1a533fdfd50b243c26f24834dc0af3715a635b21df3f62b75ffb183d1dd"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0114.bin",
+      "bytes": 3145728,
+      "sha256": "d39e6761a073f8e947cc0f9f7566a0cc42594eac3186c7a3ad5da04675586272"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0115.bin",
+      "bytes": 3145728,
+      "sha256": "5cdfabb69edc989b407edf7ac138b246f52ba71aacc247b6aaee193af12f76f3"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0116.bin",
+      "bytes": 3145728,
+      "sha256": "b3468d8ac92ce0f000a993a55704fbff53645bc7669ec00b67e33c954a4a4b1d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0117.bin",
+      "bytes": 3145728,
+      "sha256": "01e14c40d0b37aec1f5061807fcc4b7254457c793f97f2dcbdcfeb7af5c902f2"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0118.bin",
+      "bytes": 3145728,
+      "sha256": "2ef52e3dc6f882eb96e2ef9ae21258d62da09b609b3409833fb08ec7ed577726"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0119.bin",
+      "bytes": 3145728,
+      "sha256": "b2c5e4fb6cd3a087f44b81ebdf1a4e5e998e679e57957b359a6abbcf2434f25f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0120.bin",
+      "bytes": 3145728,
+      "sha256": "2b55ba0c6c3ec0c23269e009f0f93a9c487360e6621a81d0fa7504416bb6e096"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0121.bin",
+      "bytes": 3145728,
+      "sha256": "5a0f8b73197e86e5010cf7fa589a0f670a67680c0ab32fb0207dade1e27c1352"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0122.bin",
+      "bytes": 3145728,
+      "sha256": "812e5baabb2fa0ad922094b4e268b8076b8e51925532c852cdcf8e5c6ad062d8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0123.bin",
+      "bytes": 3145728,
+      "sha256": "d1e189cdf59ea25a238f0995bca22689ffd1de524f0d4a543dab21ad0133923e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0124.bin",
+      "bytes": 3145728,
+      "sha256": "a91b6fd0551ad2c412c1b3eb1ea3873629652eb3c1163d6eda51801598f7a415"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0125.bin",
+      "bytes": 3145728,
+      "sha256": "1b3acf275f331936407d2fb6b1e696305642ba00501eef5a37a234ef46506f4e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0126.bin",
+      "bytes": 3145728,
+      "sha256": "0585eb1cc83a0ab7335ce2aac67a994f2cb16951310cd0dfbccbfa5f3ed8fde6"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0127.bin",
+      "bytes": 3145728,
+      "sha256": "aafab99a3cbbc2f60a7ae74ec725555d1266936b1aa0ab376e62e9acc4ed20c9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/rep_0128.bin",
+      "bytes": 3145728,
+      "sha256": "cabfdb916cfe8ed1e608e25215e19e46c4810c2a87ce584688b2e6f99851f654"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/DE/replicas.csv",
+      "bytes": 18071,
+      "sha256": "e7bab59b6ba52f71a5325700dfad953b673ab4ac8bc6a4e90ec2c640cccfe10c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/COMPLETE",
+      "bytes": 35,
+      "sha256": "491634a2755def9a70929f87971dd6f00f95ff6de4afa76a8c6addbd31c9131a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/acf_cache.npz",
+      "bytes": 575322440,
+      "sha256": "0b6875d0b33c491deb0e9bdf71e20f37118aaa98f25a74be4758d38147220358"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/config.txt",
+      "bytes": 266,
+      "sha256": "0aa5d8e497c53125b316019d779149c755402be17f12b0213ceb93570b725fce"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0001.bin",
+      "bytes": 3145728,
+      "sha256": "6e226b049d310ac581738ef36bb34d2975eaf6e842a22045f58410367ef5df64"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0002.bin",
+      "bytes": 3145728,
+      "sha256": "6e202ed0666b94ae45f72f3ef55e010022c189973b703576e755d2a76a6f7534"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0003.bin",
+      "bytes": 3145728,
+      "sha256": "ab212ca54c63fa9c1370bc5feb7a543f81a4d24f5a673a02669e2294aaa7de09"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0004.bin",
+      "bytes": 3145728,
+      "sha256": "3be0261cb48b24d24f75351b55fd5b7d7e011dc10bef5969dd6f3f3210a999c1"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0005.bin",
+      "bytes": 3145728,
+      "sha256": "a4de3f1c05f1e004c5042168e3ca96157a86b8f1dd9aad1236448d076ff75e1f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0006.bin",
+      "bytes": 3145728,
+      "sha256": "f0fb514b629e013903b93218879cd39a2c42c9723f7aee4a66a0ade4eebdc0e5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0007.bin",
+      "bytes": 3145728,
+      "sha256": "1995ece48780153aab578e75d3cae7b51b11bd62956301f9e0caafee7a7f5db5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0008.bin",
+      "bytes": 3145728,
+      "sha256": "e3aeef0783059d65e16f59dc12f1e281d2fee7dbaa40e3d1ae03d14def7da311"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0009.bin",
+      "bytes": 3145728,
+      "sha256": "3b65f5fb0db7d12395f752653bd8815a1796036537eff08e8b6cc2cb25031010"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0010.bin",
+      "bytes": 3145728,
+      "sha256": "b3b9cb123a162f57afe736f03191e559b20e747ca80cda88942eca19d89ae478"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0011.bin",
+      "bytes": 3145728,
+      "sha256": "ca95bb85671afdfdca5e0189b7037bc98229cda903400496ba7064806654b09e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0012.bin",
+      "bytes": 3145728,
+      "sha256": "73c06b0dc2834a70533658fcc5e0e49a3057f4a4cf03d2a61cbd4e02d927322b"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0013.bin",
+      "bytes": 3145728,
+      "sha256": "e87be81a48e8edb39bbeeb330ac340ec679cfee11a379b90315dec0d81140140"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0014.bin",
+      "bytes": 3145728,
+      "sha256": "5771ec68e3d0ca19067f7eaeedac4a819f3b6365a13a06385b6a602f8adc60c8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0015.bin",
+      "bytes": 3145728,
+      "sha256": "e843793965cc0149e31aa7f6ee5ff63d09281a73102d212ea00701910c4a4ef8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0016.bin",
+      "bytes": 3145728,
+      "sha256": "b4de87f623bd44abd8f82ba88f2dfb4633de0ce4d6dedb79cefe232e7f1253e9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0017.bin",
+      "bytes": 3145728,
+      "sha256": "1ca2d7ac99fdbe1b81b4a212a795702ab2e2159a3fea9fcdb989f4399f45a634"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0018.bin",
+      "bytes": 3145728,
+      "sha256": "61a965837b1034cdd168185bfa1c5b11b954c4bcdac69a6fef8a9901e1e2c9be"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0019.bin",
+      "bytes": 3145728,
+      "sha256": "3f05cf02a2a0e3504b65b62fc8e233d95b891585596ad9a2becd4b848a01a72d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0020.bin",
+      "bytes": 3145728,
+      "sha256": "dc155b0584141685ca547c9809498dcefd3cc24f6e4323665957a7ac7af49e12"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0021.bin",
+      "bytes": 3145728,
+      "sha256": "35100d7e061a84f0e043500951efdbba6a48d73b81452c79e7e44ca2a8be07bd"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0022.bin",
+      "bytes": 3145728,
+      "sha256": "c1d285bae7862a4eb27cfa8d898f70b1a8d7f6b6ae22ea0a779402fce7dc0e8d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0023.bin",
+      "bytes": 3145728,
+      "sha256": "59ef7f4b41ced0196f0ba2fade4c1eb74241c2e3af23e3b3da55ea79adce6620"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0024.bin",
+      "bytes": 3145728,
+      "sha256": "1e1a8e7330cd3b46fd6d49344244393438b2e85a725de180d03b688ca7395bc9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0025.bin",
+      "bytes": 3145728,
+      "sha256": "a913c1ed0d8c2f18e6e20fafb29a06233b5c739436385400e8e6b1fcdc408344"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0026.bin",
+      "bytes": 3145728,
+      "sha256": "389704ec22d0616a74b51ade5be6b986d3b3607bea5f2668427b6771f103d64a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0027.bin",
+      "bytes": 3145728,
+      "sha256": "1ced9c33707b74d237bca57260c256225e87f62208603a0d335bc1b079020b2a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0028.bin",
+      "bytes": 3145728,
+      "sha256": "bcb658b4d0c5aaef95baf1698d159566c16a99742c3dfd202fcf2d23fdd6dd99"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0029.bin",
+      "bytes": 3145728,
+      "sha256": "4aad50b24a74ad6d48ad17dc89a98b77d5f06f874292a3279556ae33e82ed01c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0030.bin",
+      "bytes": 3145728,
+      "sha256": "ccbb34d29635c8a7451a070f08d39bbe72132ff428b728dfada89b8eb2d7390d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0031.bin",
+      "bytes": 3145728,
+      "sha256": "00d96e60080c7f0377400a7a96d992e0efcb2283ae1a41a2bd121a96a7c41484"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0032.bin",
+      "bytes": 3145728,
+      "sha256": "3379a88681d00201d14d5dba02300e9c44c4acd54703d2f85748703fe07bcb37"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0033.bin",
+      "bytes": 3145728,
+      "sha256": "ac797f7a8f6b913b8b7982a7c48109e9a8523d57f39ebdb73b4c47593c4724e7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0034.bin",
+      "bytes": 3145728,
+      "sha256": "adf10f0bc9f52db81a43bb241de6dd49cdd044e4dfbc9bd2abf87bd8fda7822d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0035.bin",
+      "bytes": 3145728,
+      "sha256": "1480bad85f8e4b0a2da7d25da6d882dfcb3c65446f6a0dc36321ae3aef67ddce"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0036.bin",
+      "bytes": 3145728,
+      "sha256": "0af2f3634cc11192169751fbc4999cd1de5e8d68fe59faced85598fd2428b964"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0037.bin",
+      "bytes": 3145728,
+      "sha256": "d4df633503a0985d31e96371c36f30e115a1f4303f296785314f3b6a51da5601"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0038.bin",
+      "bytes": 3145728,
+      "sha256": "a0f7da6e8bee607cf157d9c75b6ffa83801e9ac44187438ac9769f391ac5702b"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0039.bin",
+      "bytes": 3145728,
+      "sha256": "8a3820e345b60049be5a21a3e0a4f5f7cf502c6b0dc3c294e6827b27caca9f17"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0040.bin",
+      "bytes": 3145728,
+      "sha256": "5338e21c8082dc71f7937b2865a7473cc1ce6ee7ab8b11d46c4df9924e85cd02"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0041.bin",
+      "bytes": 3145728,
+      "sha256": "36f5bbf05e56fcf49ca11c86ee9a995e5e72d9f2c33fccb961be026581419599"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0042.bin",
+      "bytes": 3145728,
+      "sha256": "14b194610905b223c4122b9d5e15f4d8858bb7d0802d396382f7b4b1c5905cc8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0043.bin",
+      "bytes": 3145728,
+      "sha256": "b23c1de601b54e2778169b349d90a4fdda2febb26d022ff640301dd863f00c2e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0044.bin",
+      "bytes": 3145728,
+      "sha256": "cc6c7b0775f6e50d01c282a0377794a39f36714b5e1ef8aace99eabeda8550f8"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0045.bin",
+      "bytes": 3145728,
+      "sha256": "bf25f9a2ee15a7734fd1856bee9712ad791c2a4857017edefe651dc0b5ab32be"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0046.bin",
+      "bytes": 3145728,
+      "sha256": "8f81eb90cf5fd03b1d11cd1fec5ac7c7e3dfc1609f97fb24e333e0eff0716871"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0047.bin",
+      "bytes": 3145728,
+      "sha256": "ce0c76886acaf97e3341fec2d1c4f666f9cdc5e4ae3471764ca66ddc61c7bb92"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0048.bin",
+      "bytes": 3145728,
+      "sha256": "514f6d99c044b2091b7ccb1af8665be2a6310bc95f32f5d9ee5351f347c09221"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0049.bin",
+      "bytes": 3145728,
+      "sha256": "a2fc91ff78fc771df3e6dfb6f849ef13bb4b5e3dd9346016df89ad71109e8e9e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0050.bin",
+      "bytes": 3145728,
+      "sha256": "7ee382c3ec0f3515b7456857be41ae28b9dd14808daf38ffed6ba24c68476874"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0051.bin",
+      "bytes": 3145728,
+      "sha256": "588528999c45556c0e9568e995489f08c38ae9b2fcb4a60867093e06c98e6dbd"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0052.bin",
+      "bytes": 3145728,
+      "sha256": "7262ad98eb1a6d9fafaaf5454eaee5f4b3ebb1830776f7d66583cde2206e942f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0053.bin",
+      "bytes": 3145728,
+      "sha256": "eae52d56e2ffaff9be1cca1bb376f560e257bcd2208b40bb3c68aed991d8d59c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0054.bin",
+      "bytes": 3145728,
+      "sha256": "475546d9cb89f272e7272f76d4e08c7f2a1d73dbd765b57d7dba0d0b5b30cdf2"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0055.bin",
+      "bytes": 3145728,
+      "sha256": "7f4f34fd6d8978ac05c860eb15668ee074286576265008bf52d0c04e2de7096a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0056.bin",
+      "bytes": 3145728,
+      "sha256": "4641e7296dc47ab3964532695e8b71bdce10e842481b44ee672df3b4fc17ca83"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0057.bin",
+      "bytes": 3145728,
+      "sha256": "f83893b14426595898afafafd88f9cf79cabf26ba5635936f22c518b936d14a6"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0058.bin",
+      "bytes": 3145728,
+      "sha256": "9d40544aa024452826e2f8d312202bd18916a8499c15c35c807731a20e5df8ad"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0059.bin",
+      "bytes": 3145728,
+      "sha256": "6d09e274e4eb2ea4d1f37acbf63a87627c9220916dce1bbe0f05fa73dae0e8ab"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0060.bin",
+      "bytes": 3145728,
+      "sha256": "f584378127102a35d5a5b86e29a932d0a05af8bfd63a703f88b99edce2b3372e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0061.bin",
+      "bytes": 3145728,
+      "sha256": "dd6698e6e8f6a7ae3079a1079e818b24a3a5b1a5d095773a4666c2654bdc495c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0062.bin",
+      "bytes": 3145728,
+      "sha256": "f2c40dcb6cd9617e4ae93a1681ff8362dacad3e7d7510f454195f2eec3249430"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0063.bin",
+      "bytes": 3145728,
+      "sha256": "7487e2b3f41f476604a1568c6db694ce0f9cf4a117e8eed6a89c23c5135e522a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0064.bin",
+      "bytes": 3145728,
+      "sha256": "a1cae797239bca3c3e770dd5925f33b2b76734faf7d98f237b25c6d4d7eaa76c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0065.bin",
+      "bytes": 3145728,
+      "sha256": "494701f98a831c05eb929881d76c4e2b22250495e178b613751b87d54d5cc1e9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0066.bin",
+      "bytes": 3145728,
+      "sha256": "c6da8167fb8ff135e5e93d0833202e89dee4413f20df5cd61933994216c91a64"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0067.bin",
+      "bytes": 3145728,
+      "sha256": "1beefbb7863c097d004ddfbcb2a19bc0e1f27058bbc2c5e3bd80694087e89cb4"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0068.bin",
+      "bytes": 3145728,
+      "sha256": "fa2dbb0f11160d0d3835351d12de6987d03fd60564369729101855f4b7a5fe6a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0069.bin",
+      "bytes": 3145728,
+      "sha256": "28747ccaf504a9175eaccf90e0fa2104903e023ed4f24ba780ca8cf73208063a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0070.bin",
+      "bytes": 3145728,
+      "sha256": "3c613510c6cbb13caf67f9eba6e0e560eae31c748a37d2a8f3d515a5ab466220"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0071.bin",
+      "bytes": 3145728,
+      "sha256": "9819551644df0eccff849b08d6065a2be205ca63e999b3f27c4c9be58b725c22"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0072.bin",
+      "bytes": 3145728,
+      "sha256": "ff9362077a46951d8f5198c1d178c370d255da5f82aac6f7b64234df959cb631"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0073.bin",
+      "bytes": 3145728,
+      "sha256": "635713b9ba22de14e421b21d8fa961831b427d05b3c51cc20b4a217038999e41"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0074.bin",
+      "bytes": 3145728,
+      "sha256": "d9c0fd151315a5876f24badd49763e4cd7af8ef95399a835d1b2f93181e036c9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0075.bin",
+      "bytes": 3145728,
+      "sha256": "1f9f80d230ec785396c0788f7b4e06f268cc42ea7da2e32edffc7f93fadc26c4"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0076.bin",
+      "bytes": 3145728,
+      "sha256": "5e77932f08248f2471db28c30c787ba21e3709c2e11ad314880d21474617843a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0077.bin",
+      "bytes": 3145728,
+      "sha256": "54aadc289824c7e0f8e94ef273446471eee98088aaa0db56a37cac459c937be1"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0078.bin",
+      "bytes": 3145728,
+      "sha256": "f98a6625d4cf00c6a560e067253ebe43ed8ad11b6696ec4fcbd9314dcb182a66"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0079.bin",
+      "bytes": 3145728,
+      "sha256": "5cc56033c5b78cd5e7a9608fde3066f041d1078da9a39eba125b6e77d1e9e0cf"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0080.bin",
+      "bytes": 3145728,
+      "sha256": "79bf9a8125f49aef434a077383bdf8b4e0fd2e5b90121627cb8ea3ff212a9026"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0081.bin",
+      "bytes": 3145728,
+      "sha256": "4680dcbda93632fbf0cb4c5960b1562103510e2d5e3aa31e29746687d164cf7f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0082.bin",
+      "bytes": 3145728,
+      "sha256": "0e54ff1087faae1a51a42f22e11ddbe98a61bdc9a51346650210fde080962d3f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0083.bin",
+      "bytes": 3145728,
+      "sha256": "80865a5766007991f7b8569059f26eab5f24ad850c3d45bf602fe6c4453d0324"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0084.bin",
+      "bytes": 3145728,
+      "sha256": "0fdf1dfb9d5aac7ba8a2cf65c2feed3ddd0447ef381f0059232fe068c4b320a9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0085.bin",
+      "bytes": 3145728,
+      "sha256": "fa43e00e7d0766e9a42c28c8ce243f13c7df1e8f38872edbb9fb097e023f92d6"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0086.bin",
+      "bytes": 3145728,
+      "sha256": "867c91a57c715608e17fa46f48da713af5d0ed139ec06fbc20cad8cac26a298a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0087.bin",
+      "bytes": 3145728,
+      "sha256": "c2c3dd0eb14b8e3a0b1cc66a52530605770c71ed2b12633769bb26862899201d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0088.bin",
+      "bytes": 3145728,
+      "sha256": "49cfcfdbddec4ae2e5f2224e3f0632bc5192247f4672567f3055a2e537fa6d8f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0089.bin",
+      "bytes": 3145728,
+      "sha256": "a831036b17cb0d09b8bc2c649fca1122162d40ed2aff2915b7014e68d87ae53c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0090.bin",
+      "bytes": 3145728,
+      "sha256": "edda307d3ccbb33674b85876da2cc63a8ace94dd5121db0ccd076018adaa2e18"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0091.bin",
+      "bytes": 3145728,
+      "sha256": "e930e30bd787e0bc3f1ea0bad7a15edd2da2ba80030cca0c1393dcffae402f3e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0092.bin",
+      "bytes": 3145728,
+      "sha256": "38788c6bb910a585108787447bd05d57c51515409ed53950b17714a5c545e1a3"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0093.bin",
+      "bytes": 3145728,
+      "sha256": "b1ad2425056bc406ef27f0fbab53f9b5ead5fd4ec352c1c4f395818933558520"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0094.bin",
+      "bytes": 3145728,
+      "sha256": "c95ba77df7284af6fcef7cd8048f0b0aa42bbcd2307257bdf9f3cc015a4b7a8c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0095.bin",
+      "bytes": 3145728,
+      "sha256": "38e3c946a29fe3d3a794b69e87c173e54b3bd1a4c92948e21526e85a1ee0b7f2"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0096.bin",
+      "bytes": 3145728,
+      "sha256": "5327e18ee3eba48ebb23cf39fe08738559e0261bd22133d5585447efc52c2dd9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0097.bin",
+      "bytes": 3145728,
+      "sha256": "9fb623bb4612cbfcd68c57751afc1faedfe3626173ed1d430b51f0f0276c45a7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0098.bin",
+      "bytes": 3145728,
+      "sha256": "a96290f0cd8c3662d6a7551e9f72cdd1f9b036102a72a3ae5d6fcf8a4aec563d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0099.bin",
+      "bytes": 3145728,
+      "sha256": "1a7e273af7c69752a56a4d20776375ecb25a717874123771da8794e490f11659"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0100.bin",
+      "bytes": 3145728,
+      "sha256": "3e419a0fd991318e20094e784a577b384e1854e923fb3166a4b06d163a7e1628"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0101.bin",
+      "bytes": 3145728,
+      "sha256": "f15204b24e2d15810238e7f441955bf0a8c01f7770479e8ba2668c9501358d09"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0102.bin",
+      "bytes": 3145728,
+      "sha256": "051ed03c8f1cdb882413e215b325780378730df8496bc683afb464eedc767304"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0103.bin",
+      "bytes": 3145728,
+      "sha256": "78760709da22614a8d6fb551ffe70b1627b5ddda483d575de5b2a9e08a32dde7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0104.bin",
+      "bytes": 3145728,
+      "sha256": "6bf252a47360eb4755a670b74f5d0cae4e86e86e1244b9b82a13196a906754b1"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0105.bin",
+      "bytes": 3145728,
+      "sha256": "0bce1d95f7b364caa8f19eba77e2b5ce2ac212d7da1846de64472c108b9ed26f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0106.bin",
+      "bytes": 3145728,
+      "sha256": "ba46fc7752ff9cd357312a4891da200469264abfef9efae678e64b9db8026f80"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0107.bin",
+      "bytes": 3145728,
+      "sha256": "0e26c6985bcd43e778e4ca052574d62e7a4d727970ab834799c609db3a27cf04"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0108.bin",
+      "bytes": 3145728,
+      "sha256": "d1c6711e73c8dadaec37f5e8cc44f3a84242b1ef74dab9c3242eefe6d559367a"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0109.bin",
+      "bytes": 3145728,
+      "sha256": "774f7f6584e0a8643e92582c375890c1dc1865d873c01882893ef08510061ef5"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0110.bin",
+      "bytes": 3145728,
+      "sha256": "f0eef43f06d8a8daf851c35a97a4d3c2f720db51d522a2e5d7731aac13f6f59e"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0111.bin",
+      "bytes": 3145728,
+      "sha256": "363bdeb0d47d4558079844be481c06f84d26179080872d5ed9ca4018f5606794"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0112.bin",
+      "bytes": 3145728,
+      "sha256": "3d712582e69a87897b9be09cf2fca480fa4b572853e9c37c5d4207a9910bbfa4"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0113.bin",
+      "bytes": 3145728,
+      "sha256": "0aea017e02cd65481c7bc6f3fd079103dd6a8e4e879564a90809f0e416883765"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0114.bin",
+      "bytes": 3145728,
+      "sha256": "2aa084859911829adb634b56f84eeb837e837d8f5f2d0eba108c13ddd93f1299"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0115.bin",
+      "bytes": 3145728,
+      "sha256": "347e9dc9807d86c4673510b73e43cb46c44724064dc427df0649dcbddee12488"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0116.bin",
+      "bytes": 3145728,
+      "sha256": "d2d6c15d01fe5fdba09379b6975048fb85df18489e1fd7fdf98da22081af3b54"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0117.bin",
+      "bytes": 3145728,
+      "sha256": "382e7b2188f01d5c76ce896127dd32af5a3830721137c0ca862a952b9094252f"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0118.bin",
+      "bytes": 3145728,
+      "sha256": "37fb4ccee13e55c740a678725a3a07d5f66c3e6b9a48fb3e283b728d54129f55"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0119.bin",
+      "bytes": 3145728,
+      "sha256": "f2f87b1a9ae66f9ebcd24eddf2e22a395727f1d083e08eb5baaa760f4d60e72d"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0120.bin",
+      "bytes": 3145728,
+      "sha256": "413dce6bbf9ded5914e4cb20abd9244cd32ef0d291a5e24a61552088b46c8a20"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0121.bin",
+      "bytes": 3145728,
+      "sha256": "4523f4e444d239b6fee7fc811fa94ece565b6cdb0b4fdc3d0cd01518ace7fdd7"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0122.bin",
+      "bytes": 3145728,
+      "sha256": "cb6152d6bbcbbe7215ec1c31ed711dd1288a768859c6d2ab5c954472d6e09092"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0123.bin",
+      "bytes": 3145728,
+      "sha256": "ba2b3aeebe78a806d7557157c66e98cb1a1c5c2c0b9e7dde7e23f889d2647fbb"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0124.bin",
+      "bytes": 3145728,
+      "sha256": "79cd8b8019b93497547454913f20915af975c0cc6fd2d108ffff2a7e4d86e0ac"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0125.bin",
+      "bytes": 3145728,
+      "sha256": "2de2eeee02073d7d800bd54831605022d482b4e98f1a67fade46aea16ef949f9"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0126.bin",
+      "bytes": 3145728,
+      "sha256": "52d7ded1d6378ce0a8e152d2b72bbd9a4053fa3cf818b7bd6ac1d8a30e6bd5ba"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0127.bin",
+      "bytes": 3145728,
+      "sha256": "c0a2bdcefcf0fc79b499690b856656261dffb90763a1c2fc6d20d73759ca3e83"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/rep_0128.bin",
+      "bytes": 3145728,
+      "sha256": "b9688c185f881aa83f6156baca012b4522ac170d1d85e17d9966bf50ea6bbd5c"
+    },
+    {
+      "path": "simulation_data/bimodal_20260908/SM/replicas.csv",
+      "bytes": 18229,
+      "sha256": "faf88382ac146a2bbc00cf0d4dd10b02fd2408b8b8cd455f8604e80d970bc064"
+    }
+  ],
+  "total_bytes": 1959326657
+}

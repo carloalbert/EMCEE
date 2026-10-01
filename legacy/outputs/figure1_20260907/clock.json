@@ -1,0 +1,25 @@
+{
+  "c_DE": 1.0,
+  "c_SM": 4.530289395983128,
+  "c_SM_se": 0.056657865764893296,
+  "calibration_d": 100,
+  "calibration_l_min": 1.0,
+  "calibration_points": 2,
+  "calibration_l_values": [
+    1.0,
+    2.0
+  ],
+  "method": "inverse-variance mean of independent matched SM/DE IAT ratios at d=100,l=1,2",
+  "SM_rho": 2.151,
+  "DE_ell": 2.38,
+  "completed_points": 78,
+  "planned_points": 78,
+  "error_bars": "one standard error across independent replicas; coordinate averaging within each replica",
+  "clock_uncertainty": "common multiplicative uncertainty, excluded from individual error bars",
+  "clock_source": "outputs/figure1_20260907/baseline_46_points_before_d20_d50_20260908/clock.json",
+  "validation_l_values": [
+    5.0,
+    10.0
+  ],
+  "refitted": false
+}

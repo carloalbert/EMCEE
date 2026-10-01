@@ -17,3 +17,10 @@ __pycache__/
 simulation_data/
 transfers/
 /EMCEE-simulation-data-*.zip
+
+# Archived raw payloads and distribution ZIPs stay local-only.
+legacy/EMCEE-simulation-data-*.zip
+legacy/**/raw_traces/
+legacy/**/de_traces*/
+legacy/**/checkpoints/
+outputs/reproduced_paper/

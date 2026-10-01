@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Replica ACFs using exact target moments, half-run and window diagnostics."""
-import csv,hashlib,json,math
+import argparse,csv,hashlib,json,math
 from pathlib import Path
 import numpy as np
 from analyze_figure1 import config,mean_se,window,write_csv
@@ -8,7 +8,10 @@ from simulation_paths import simulation_root
 
 ROOT=Path(__file__).resolve().parents[1]
 raw=simulation_root()/'rosenbrock_20260908'
-out=ROOT/'outputs/rosenbrock_20260908';out.mkdir(exist_ok=True)
+parser=argparse.ArgumentParser()
+parser.add_argument('--output',type=Path,default=ROOT/'outputs/rosenbrock_20260908')
+args=parser.parse_args()
+out=args.output;out.mkdir(parents=True,exist_ok=True)
 
 def acf(x,L,means,variances,maxlag):
  n=len(x);z=np.asarray(x,dtype=float)-means;nfft=1<<(2*n-1).bit_length()
@@ -17,9 +20,9 @@ def acf(x,L,means,variances,maxlag):
  return (L*c/((n-np.arange(maxlag+1))[:,None]*variances)).T
 
 rows=[];windows=[];reports=[];manifest=[]
-for run in sorted(raw.glob('*_L*_sigma*')):
- if (raw/'refined'/run.name/'COMPLETE').exists():run=raw/'refined'/run.name
- if not (run/'COMPLETE').exists():continue
+for name in ('DE_L10_sigma0.1','DE_L50_sigma0.1','SM_L10_sigma0.1','SM_L50_sigma0.1'):
+ run=raw/name
+ if not (run/'COMPLETE').exists():raise RuntimeError(f'Missing paper run: {run}')
  cfg=config(run/'config.txt');n=int(cfg['nsweeps']);nr=int(cfg['nrep']);L=int(cfg['L'])
  sigma=float(cfg['sigma']);move=cfg['move'];means=np.array([1.,2.,0.]);variances=np.array([1.,6+sigma*sigma,1.])
  maxlag=n//4;cache=run/'acf_cache.npz'
@@ -60,7 +63,7 @@ for run in sorted(raw.glob('*_L*_sigma*')):
   h=hashlib.sha256()
   with p.open('rb') as f:
    for block in iter(lambda:f.read(8*1024*1024),b''):h.update(block)
-  manifest.append(dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=h.hexdigest()))
+  manifest.append(dict(path=str(Path('simulation_data/rosenbrock_20260908')/run.name/p.name),bytes=p.stat().st_size,sha256=h.hexdigest()))
  print(move,L,sigma,json.dumps(stats),flush=True)
 write_csv(out/'acf.csv',rows);write_csv(out/'windows.csv',windows)
 (out/'diagnostics.json').write_text(json.dumps(reports,indent=2)+'\n')

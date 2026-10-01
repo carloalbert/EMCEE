@@ -1,0 +1,9 @@
+{
+  "archive_records": 3834,
+  "date": "2026-10-01",
+  "excluded": "Python bytecode caches and macOS .DS_Store metadata; self-referential audit reports.",
+  "inventoried_bytes": 125409908119,
+  "inventoried_files": 10068,
+  "method": "Full SHA-256 reread of active and archived payloads; compared with pre-consolidation inventory and relocation ledger.",
+  "pre_consolidation_results_verified": 9939
+}

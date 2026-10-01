@@ -12,25 +12,28 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--input',type=Path,default=simulation_root()/'figure1_20260907')
+    p.add_argument('--data-root',type=Path,default=simulation_root())
+    p.add_argument('--analysis-root',type=Path,help='Read freshly recomputed Gaussian analyses from this directory')
     p.add_argument('--output',type=Path,default=ROOT/'outputs/figure1_20260907')
     p.add_argument('--clock-from',type=Path,help='Retain a previously calibrated clock unchanged')
     a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
     sources={}
-    for f in a.input.glob('*/analysis/summary.json'):
-        r=json.loads(f.read_text())
+    manifest=json.loads((ROOT/'data/paper_runs.json').read_text())
+    for entry in manifest['runs']:
+        if entry['target']!='gaussian': continue
+        run=a.data_root/entry['path']
+        if not (run/'COMPLETE').exists(): raise RuntimeError(f'Incomplete selected run: {run}')
+        analysis=(a.analysis_root/entry['path']) if a.analysis_root else run/'analysis'
+        f=analysis/'summary.json'
+        r=json.loads(f.read_text()); cfg=entry['config']
+        for name in ('d','L','nsweeps','nrep'):
+            if int(r[name])!=int(cfg[name]): raise ValueError(f'Wrong {name} in {f}')
+        if r['move']!=cfg['move'] or float(r['tuning'])!=float(cfg['tuning']):
+            raise ValueError(f'Wrong move/tuning in {f}')
         key=(r['move'],r['d'],r['L'])
         if key in sources: raise ValueError(f'Duplicate point: {key}')
         sources[key]=f
-    overrides=a.output/'point_overrides.json'
-    if overrides.exists():
-        for run in json.loads(overrides.read_text())['runs']:
-            path=ROOT/run
-            if not (path/'COMPLETE').exists(): raise RuntimeError(f'Incomplete override: {path}')
-            f=path/'analysis/summary.json'
-            r=json.loads(f.read_text());key=(r['move'],r['d'],r['L'])
-            if key not in sources: raise ValueError(f'Override has no original point: {key}')
-            sources[key]=f
+    if len(sources)!=78: raise ValueError('Expected exactly 78 selected Gaussian runs')
     rows=[]
     for f in sources.values():
         row=json.loads(f.read_text())

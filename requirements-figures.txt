@@ -1,2 +1,3 @@
 -r requirements-python.txt
 pypdfium2
+Pillow

@@ -16,7 +16,7 @@
   "planned_points": 78,
   "error_bars": "one standard error across independent replicas; coordinate averaging within each replica",
   "clock_uncertainty": "common multiplicative uncertainty, excluded from individual error bars",
-  "clock_source": "outputs/figure1_20260907/baseline_46_points_before_d20_d50_20260908/clock.json",
+  "clock_source": "legacy/outputs/figure1_20260907/baseline_46_points_before_d20_d50_20260908/clock.json",
   "validation_l_values": [
     5.0,
     10.0

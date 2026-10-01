@@ -1,0 +1,8 @@
+{
+  "reason": "Replace the two original d=10 SM large-l estimates with independent longer-run validation estimates; no pooling or clock refit.",
+  "runs": [
+    "simulation_data/figure1_validation_20260907/SM_d10_L60",
+    "simulation_data/figure1_validation_20260907/SM_d10_L110"
+  ],
+  "raw_manifest": "outputs/figure1_validation_20260907/raw_manifest.json"
+}
