@@ -1,0 +1,15 @@
+{
+  "fortran_fft_direct_max_error": 6.938893903907228e-17,
+  "julia_fft_direct_max_error": 2.220446049250313e-16,
+  "unchanged_sampler_modules": true,
+  "largest_pointwise_difference_in_se": 3.4926577554701197,
+  "note": "Pointwise SEs across independent replicas; lags are correlated, not independent tests.",
+  "exploratory_global_permutation": {
+    "lag_count": 698,
+    "permutations": 2000,
+    "max_standardized_difference": 3.0017043688061587,
+    "p_value": 0.447776111944028,
+    "seed": 20260914,
+    "method": "Whole-replica label permutation, fixed observed SE denominator, logarithmic lag grid including zero; tests finite-run ACF curve agreement."
+  }
+}

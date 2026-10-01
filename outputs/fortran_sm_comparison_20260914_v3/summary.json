@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "d": 10,
+    "L": 11,
+    "delta_L": 0.1,
+    "delta_frac": 0.09090909090909091,
+    "a": 1.6802059247022183,
+    "nsweeps": 262144,
+    "nrep": 128,
+    "mean": 0,
+    "sigma": 1,
+    "clock": "ordered in-place population sweeps",
+    "source": "/Users/albertca/Documents/montecarlo_temp",
+    "source_sha256": {
+      "drivers/main_calcAcfSum.f90": "561b617101deb66d999dbb49e03690e123a1c7c7f468fae643d81f23d2174472",
+      "utils/fft_kit.f90": "897c355885cdc4fa7aab38dff54c3cf1773621600ff1bbf68db12e0635de99bb",
+      "utils/rangen_dmsl_kit.f90": "ba85369c88d036ebb8f1242779a8b62b609854fc4f6c5043816d7498c57f06c2",
+      "utils/kinds_dmsl_kit.f90": "7e7826f0d1f2bf31c7136b5b735ba8d740fd7b5e5fcbc5e55118c1d9d7dc190a",
+      "utils/utilities_kit.f90": "d1b7dfc56abd2f34d134185dc28e2e5f39f0305b7f632be2aa43caf64b79f757",
+      "utils/uniran1_dmsl_mod.f90": "df5113b30a92e0a03d001c1028ca079f9207df698fda34917686c8473dedde53",
+      "utils/autocorrel_kit.f90": "770fc9b6b9415c59e28b65ae022202671374bd0b24373b9d581e439840421bb6",
+      "samplers/mcsamplers_wrap_kit.f90": "29f4740417044ed3a3cf9d0e24dc89a4ca648369ba93cec1cd1220e71750daba",
+      "samplers/mcsamplers_kit.f90": "ccef0457ea538046f793b658f54e433834db4a15949378b8236f1999ac91ba66",
+      "samplers/probdist_kit.f90": "e7e5bcb4c005f33b20c7cf025d45b8906485cca11adfa2bedfcd842209441c50"
+    },
+    "commands": [
+      [
+        "julia",
+        "--project=.",
+        "--threads=4",
+        "scripts/simulate_sm_stream.jl",
+        "10",
+        "11",
+        "2.151",
+        "262144",
+        "128",
+        "16",
+        "20260914",
+        "/Users/albertca/Documents/EMCEE/simulation_data/fortran_sm_comparison_20260914_v3/julia"
+      ],
+      [
+        "/Users/albertca/Documents/EMCEE/simulation_data/fortran_sm_comparison_20260914_v3/build/sm.exe",
+        "specs=1 10 \"distPar=2, 0 1\" 2 11 18 -666 F F F T -1 1 1 1 32 1 1000 1500 70000 T"
+      ],
+      [
+        "/Users/albertca/Documents/EMCEE/simulation_data/fortran_sm_comparison_20260914_v3/build/sm.exe",
+        "specs=1 10 \"distPar=2, 0 1\" 2 11 18 -666 F F F T -1 1 1 33 64 1 1000 1500 70000 T"
+      ],
+      [
+        "/Users/albertca/Documents/EMCEE/simulation_data/fortran_sm_comparison_20260914_v3/build/sm.exe",
+        "specs=1 10 \"distPar=2, 0 1\" 2 11 18 -666 F F F T -1 1 1 65 96 1 1000 1500 70000 T"
+      ],
+      [
+        "/Users/albertca/Documents/EMCEE/simulation_data/fortran_sm_comparison_20260914_v3/build/sm.exe",
+        "specs=1 10 \"distPar=2, 0 1\" 2 11 18 -666 F F F T -1 1 1 97 128 1 1000 1500 70000 T"
+      ]
+    ],
+    "compiler": "GNU Fortran (Homebrew GCC 16.2.0) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "trace_format": "little-endian Float64; Fortran one replica per file; Julia replica-major"
+  },
+  "checkpoints": [
+    {
+      "lag": 0,
+      "fortran": 0.9946190410688875,
+      "julia": 0.9985145554166289,
+      "difference_se_units": -0.988733363826239
+    },
+    {
+      "lag": 1,
+      "fortran": 0.9688237395687876,
+      "julia": 0.9727401655053987,
+      "difference_se_units": -0.9930519139775189
+    },
+    {
+      "lag": 10,
+      "fortran": 0.8253056337178553,
+      "julia": 0.8292663312623116,
+      "difference_se_units": -0.9978839330888997
+    },
+    {
+      "lag": 100,
+      "fortran": 0.33695251771847995,
+      "julia": 0.34092028001538194,
+      "difference_se_units": -0.9982089006081764
+    },
+    {
+      "lag": 1000,
+      "fortran": 0.030414219021542774,
+      "julia": 0.031871786734689794,
+      "difference_se_units": -0.5138923168252683
+    },
+    {
+      "lag": 10000,
+      "fortran": -0.0016755584131251991,
+      "julia": -0.0018293441835578557,
+      "difference_se_units": 0.06964255655283726
+    },
+    {
+      "lag": 65536,
+      "fortran": -0.00037723656761561714,
+      "julia": 0.0015688957270619506,
+      "difference_se_units": -0.710661854969538
+    }
+  ]
+}

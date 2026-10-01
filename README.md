@@ -7,6 +7,9 @@ questions as of **2026-09-07**. Read it before interpreting an old plot.
 [docs/history/](docs/history/) for provenance; their claims and links may be
 superseded here. Reports beside saved results are historical experiment records.
 
+Later experiments are recorded in dated additions below, including the
+[2026-09-14 matched Fortran–Julia SM comparison](outputs/fortran_sm_comparison_20260914_v3/REPORT.md).
+
 We study how the population-mean autocorrelation time of Gaussian-target
 differential evolution (DE) and stretch-whemove (SM) samplers grows as the number
 of walkers approaches the dimension. Our main approximation is a killed
@@ -1097,3 +1100,20 @@ replicas per setting. Exact target contours and common axes support visual
 comparison without selecting replicas by outcome. The final pooled clouds
 look broadly similar; this endpoint comparison does not show the intermediate
 relaxation differences documented by the time-dependent curves.
+
+### Matched Fortran–Julia SM comparison, 2026-09-14
+
+The [matched comparison](outputs/fortran_sm_comparison_20260914_v3/REPORT.md)
+uses a standard Gaussian target, d=10, L=11 and a=1+2.151/sqrt(10), with
+128 exact-start replicas of 262144 ordered in-place sweeps per implementation.
+Both original discrete Metropolis samplers give statistically compatible
+population-mean ACFs. A common known-mean-zero, known-variance estimator gives
+two-sided truncated IATs at cutoff 4096 of 327.82 +/- 8.96 (Fortran) and
+332.32 +/- 9.28 (Julia), with one-SE replica errors. A whole-replica permutation
+curve comparison finds no resolved discrepancy (exploratory p=0.448).
+The final tail and infinite-time IAT remain unresolved. The copied Fortran
+driver supplies explicit target/tuning parameters and exports binary mean
+traces; the sampler modules are unchanged. Raw traces, source snapshots and
+replica ACF caches are local-only under
+simulation_data/fortran_sm_comparison_20260914_v3 and are absent from the older
+transfer ZIP. Failed build snapshots are also retained.
