@@ -657,15 +657,24 @@ The local figure replaces SM `d=10,l=5,10` with the independent longer-run
 estimates `129.623 +/- 0.991` and `126.170 +/- 0.885` sweeps. Sources are
 recorded in `point_overrides.json` and the validation campaign manifest.
 The previous 46-point version is preserved in
-`baseline_46_points_before_d10_validation_20260907/`; Overleaf still has that
-previous version, pending the user's request to upload the local update.
+`baseline_46_points_before_d10_validation_20260907/`; Overleaf was subsequently
+updated to the full 78-point figure on 2026-09-09.
 The 32 added d=20,50 points use 64 replicas each, with 131072 sweeps for
 l<=0.3 and 65536 otherwise. All 46 previous point records and both clock
 factors are unchanged; their baseline is preserved in
 `baseline_46_points_before_d20_d50_20260908/`. All 32 new window-factor-16
 and factor-20 windows close. No paired 16-to-20 change exceeds two standard
 errors; three early/late checks reach 2.0--2.6 standard errors, retained in
-`d20_d50_verification.csv`. This 78-point update is LOCAL ONLY.
+`d20_d50_verification.csv`. This 78-point update was uploaded on 2026-09-09.
+
+The local styling revision of 2026-09-09 labels the curve "Marchenko-Pastur
+approx." and uses blue shades for DE and orange shades for SM, darkening with
+dimension. DE retains filled circles and SM uses smaller filled triangles; the legend pairs
+both palettes with each dimension. All point values, uncertainties, and clock
+factors are unchanged. The approved filled-triangle version was uploaded to
+Overleaf and verified on page 5 (build `1a08567225e-f3fef3cff2b8b442`). The
+previous local styling is preserved in `before_gradient_20260909/` beside the
+figure.
 
 Each point uses 64 independent stationary replicas (128 for SM d=10,l=5,10),
 32768--131072 complete
@@ -1020,8 +1029,34 @@ include occupancy diagnostics, window checks, and descriptive exponential
 fits; those fits are not exact eigenmode identifications. The original Fig. 2
 parameters remain unspecified, so this is a qualitative reproduction. Raw
 traces and caches remain local-only in simulation_data/bimodal_20260908.
+A shorter-lag companion, `outputs/bimodal_20260908/bimodal_acf_short.pdf`,
+now shows both moves at lags 0--20 and 0--200 on semilog axes. The left panel
+includes the descriptive three-exponential DE fit and the same fit with its
+fastest term omitted, highlighting the 3.65-sweep contribution. It reuses the
+same data and exposes the gentle initial SM crossover: the existing descriptive
+two-exponential fit has about 8% fast amplitude and decay times of 13 and 192
+sweeps. These are fit scales, not exact eigenmode identifications. The original
+longer-range figure remains unchanged.
+A subsequent DE early-lag check resolves additional curvature: descriptive
+three-exponential fits give a 3.5--3.7-sweep component, a roughly 13-sweep
+component, and a slower tail. Fit-range sensitivity is recorded in the bimodal
+experiment notes. These fits do not prove three isolated spectral modes;
+the user independently identifies the DE slow tail with mode collapse.
 
 ### Narrow Rosenbrock panel exploration, 2026-09-08
+
+**Overleaf Fig. 2 update, 2026-09-09:** the published figure now combines
+the bimodal 0--200-sweep comparison on the left with the sigma2=0.1 Rosenbrock
+ACFs for L=10,50 on the right. The early-lag zoom and exponential-fit overlays
+are omitted. The caption specifies the targets, replica counts, and sweep
+convention. Only the Fig. 2 environment was changed; compilation and page 8
+were verified. The [figure record](outputs/figure2_20260909/FIGURE_NOTES.md)
+contains the new PDF, source block, and previous figure block.
+The subsequent styling update uses blue for DE and orange for SM in both
+panels, with solid/dashed lines for L=50/10 on the right, and omits panel
+headers. It was uploaded and verified on page 8 (build
+`1a0856b59ea-51d8ef86c2a6ffac`). Caption edits, including its old color
+descriptions, are left to the user as requested.
 
 A [new 2D experiment](outputs/rosenbrock_20260908/EXPERIMENT_NOTES.md)
 compares DE and SM at L=10,50 for x1~N(1,1) and

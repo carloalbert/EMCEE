@@ -1,5 +1,24 @@
 # Fig. 1: analytical curve and new DE/SM data
 
+## Current local styling preview, 2026-09-09
+
+The curve label now reads "Marchenko-Pastur approx.". DE uses a blue gradient
+and SM an orange gradient, ordered light to dark for d=10,20,30,50,100. Filled
+circles (DE) are retained. SM triangles are now filled and about 14% smaller
+in linear marker size than the preceding preview, including in the legend.
+That preview is preserved in `before_filled_triangles_20260909/`. The paired legend shows
+both move colors for each dimension. The five shades interpolate evenly
+between #8CBCE0 and #084594 for DE, and #F2B277 and #A63603 for SM.
+Only rendering changed: SHA-256 checks confirm points.csv, analytical_curve.csv,
+clock.json, and point_overrides.json are unchanged. The preceding PDF, PNG,
+plotting script, and notes are retained in `before_gradient_20260909/`.
+After user approval, the filled-triangle version replaced `figures/figure1.pdf`
+on Overleaf on 2026-09-09. Compilation succeeded (build
+`1a08567225e-f3fef3cff2b8b442`); the new legend, five dimensions, gradients, and
+filled smaller triangles were visually verified on page 5. A rendered check
+is saved as `overleaf_verified_20260909.png`. No LaTeX source was changed in
+this upload. Historical local-only statements below describe earlier stages.
+
 This experiment record accompanies the current mathematical account in the
 root README. Figure files are `figure1.pdf` (vector) and `figure1.png` (rendered
 from that PDF). The figure was inserted into Overleaf as `figures/figure1.pdf`.
